@@ -4,7 +4,8 @@ import Icon from '@/components/Icon';
 import Seo from '@/components/Seo';
 import Ribbons from '@/components/Ribbons';
 import { Btn } from '@/components/Ui';
-import { POSTS, CATEGORIES, SITE } from '@/data/site';
+import { SITE } from '@/data/site';
+import { POSTS, CATEGORIES } from '@/data/blog';
 import { SOLUTIONS } from '@/data/solutions';
 
 export const fmt = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });

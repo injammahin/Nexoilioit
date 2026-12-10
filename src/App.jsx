@@ -1,4 +1,7 @@
+import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
+const Insights = lazy(() => import('@/pages/Insights'));
+const Post = lazy(() => import('@/pages/Post'));
 import Layout from '@/components/Layout';
 import Home from '@/pages/Home';
 import Services from '@/pages/Services';
@@ -6,8 +9,6 @@ import Work from '@/pages/Work';
 import Products from '@/pages/Products';
 import Industries from '@/pages/Industries';
 import Company from '@/pages/Company';
-import Insights from '@/pages/Insights';
-import Post from '@/pages/Post';
 import Contact from '@/pages/Contact';
 import Legal from '@/pages/Legal';
 import NotFound from '@/pages/NotFound';
@@ -26,8 +27,8 @@ export default function App() {
         <Route path="/work" element={<Work />} />
         <Route path="/industries" element={<Industries />} />
         <Route path="/company" element={<Company />} />
-        <Route path="/insights" element={<Insights />} />
-        <Route path="/insights/:slug" element={<Post />} />
+        <Route path="/insights" element={<Suspense fallback={null}><Insights /></Suspense>} />
+        <Route path="/insights/:slug" element={<Suspense fallback={null}><Post /></Suspense>} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/solutions" element={<SolutionsIndex />} />
         <Route path="/solutions/:slug" element={<SolutionPage />} />

@@ -154,7 +154,7 @@ export const FAQS = [
   { q: 'Who owns the code?', a: 'You do. All source code, designs and accounts are transferred to you, with documentation.' },
 ];
 
-export { POSTS, CATEGORIES } from './blog';
+
 
 export const LEGAL = {
   privacy: {
