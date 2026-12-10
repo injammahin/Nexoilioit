@@ -147,7 +147,7 @@ export function Products({ full }) {
                 <p className="mt-4 text-[17px] leading-7 text-slate">{p.text}</p>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <Btn href={p.url} variant="dark" arrow>Visit {p.name}</Btn>
-                  {!full && <Btn to={`/products#${p.slug}`} variant="ghost">Learn more</Btn>}
+                  {!full && <Btn to={`/products#${p.slug}`} variant="ghost">Learn more<span className="sr-only"> about {p.name}</span></Btn>}
                 </div>
               </div>
 

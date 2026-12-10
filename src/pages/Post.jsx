@@ -124,7 +124,7 @@ export default function Post() {
               </div>
               <div className="mt-8 flex items-start gap-4 rounded-[5px] border bg-mist p-6">
                 <img src="/apple-touch-icon.png" alt="" width="48" height="48" className="size-12 rounded-full border bg-white" />
-                <div><p className="text-ink">Written by the Nexolio IT team</p><p className="mt-1 text-sm leading-6 text-slate">We design and build websites, SaaS products and custom software for businesses in the USA, UK, Canada, Nigeria and beyond. <Link to="/company" className="text-brand-600">About us</Link></p></div>
+                <div><p className="text-ink">Written by the Nexolio IT team</p><p className="mt-1 text-sm leading-6 text-slate">We design and build websites, SaaS products and custom software for businesses in the USA, UK, Canada, Nigeria and beyond. <Link to="/company" className="text-brand-600 underline underline-offset-2">About us</Link></p></div>
               </div>
             </div>
 

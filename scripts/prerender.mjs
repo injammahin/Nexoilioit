@@ -8,7 +8,8 @@ const dist = path.resolve('dist');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const { render, routes, POSTS, SOLUTIONS, LOCATIONS, SITE: S, WORK, PRODUCTS } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
 
-const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g;
+// title/meta/canonical move to <head>; JSON-LD stays in the body where React rendered it (keeps hydration in sync)
+const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="canonical"[^>]*>/g;
 
 for (const url of [...routes, '/404']) {
   const body = await render(url);

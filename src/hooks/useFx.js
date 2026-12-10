@@ -16,7 +16,6 @@ export default function useFx(key) {
       e.target.classList.add('is-in');
       io.unobserve(e.target);
     }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    $$('[data-reveal]').forEach((el) => io.observe(el));
 
     const cio = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
@@ -25,13 +24,23 @@ export default function useFx(key) {
       requestAnimationFrame(step);
       cio.unobserve(el);
     }), { threshold: 0.6 });
-    $$('[data-count]').forEach((el) => cio.observe(el));
 
     const vio = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
       const v = e.target; v.src = v.dataset.src; v.play?.().catch(() => {}); vio.unobserve(v);
     }), { rootMargin: '300px' });
-    $$('video[data-src]').forEach((v) => vio.observe(v));
+    const seen = new WeakSet();
+    const watch = () => {
+      $$('[data-reveal]:not(.is-in), [data-count], video[data-src]').forEach((el) => {
+        if (seen.has(el)) return; seen.add(el);
+        (el.matches('[data-reveal]') ? io : el.matches('[data-count]') ? cio : vio).observe(el);
+      });
+    };
+    watch();
+    // Lazy pages mount after this effect runs: pick up their elements too.
+    const mo = new MutationObserver(watch);
+    mo.observe(document.getElementById('main') || document.body, { childList: true, subtree: true });
+    off.push(() => mo.disconnect());
 
     const speeds = $$('[data-speed]'), scalers = $$('[data-scale]'), stacks = $$('.stack-card');
     let raf = 0;
