@@ -154,41 +154,7 @@ export const FAQS = [
   { q: 'Who owns the code?', a: 'You do. All source code, designs and accounts are transferred to you, with documentation.' },
 ];
 
-export const POSTS = [
-  {
-    slug: 'core-web-vitals-revenue',
-    title: 'Why Core Web Vitals are a revenue metric, not a developer metric',
-    category: 'Performance', date: '2026-11-18', read: '5 min read', cover: '/images/blog/web-development.webp',
-    excerpt: 'Every 100ms of delay costs conversions. Here is how to turn page speed into a growth lever.',
-    body: [
-      { h: 'Speed is the first impression', p: 'Visitors decide in under three seconds whether a site feels trustworthy. A slow first paint signals an unreliable business before a single word is read.' },
-      { h: 'What to measure', p: 'Focus on Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift. Together they describe how fast a page appears, responds and stays stable.' },
-      { h: 'Quick wins', p: 'Serve modern image formats, preload your hero font, defer non-critical scripts and ship less JavaScript. Most sites can halve their load time in a week.' },
-    ],
-  },
-  {
-    slug: 'ai-automation-small-teams',
-    title: 'Five AI automations that save small teams 20 hours a week',
-    category: 'AI', date: '2026-10-29', read: '6 min read', cover: '/images/blog/ai-automation.webp',
-    excerpt: 'Practical, low-risk automations you can deploy this quarter without rebuilding your stack.',
-    body: [
-      { h: 'Start with the inbox', p: 'Classify, summarise and draft replies to inbound email and form submissions so your team only handles what needs a human.' },
-      { h: 'Automate reporting', p: 'Pull data from your CRM, ads and analytics into a weekly AI-written summary that highlights what changed and why.' },
-      { h: 'Keep humans in the loop', p: 'The best automations suggest rather than act. Approval steps keep quality high while still removing most of the manual effort.' },
-    ],
-  },
-  {
-    slug: 'landing-pages-that-convert',
-    title: 'The anatomy of a B2B landing page that converts',
-    category: 'Growth', date: '2026-10-07', read: '4 min read', cover: '/images/blog/lead-generation.webp',
-    excerpt: 'A simple structure for pages that turn paid and organic traffic into qualified leads.',
-    body: [
-      { h: 'One page, one promise', p: 'A focused headline that names the outcome, the audience and the timeframe outperforms clever copy every time.' },
-      { h: 'Proof beats claims', p: 'Show real work, numbers and named clients. Specific evidence removes doubt faster than adjectives.' },
-      { h: 'Reduce friction', p: 'Ask for the minimum information, offer a calendar link and confirm what happens next. Clarity is the best conversion tactic.' },
-    ],
-  },
-];
+export { POSTS, CATEGORIES } from './blog';
 
 export const LEGAL = {
   privacy: {

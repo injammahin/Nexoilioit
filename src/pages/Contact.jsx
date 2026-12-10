@@ -47,8 +47,9 @@ export default function Contact() {
     const msg = ['New project enquiry', ...Object.entries(f).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)].join('\n');
     window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   };
-  const svc = SERVICES.map((s) => s.title);
   const pre = params.get('service');
+  const base = SERVICES.map((s) => s.title);
+  const svc = pre && !base.includes(pre) ? [pre, ...base] : base;
 
   return (
     <>

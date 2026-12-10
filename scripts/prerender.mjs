@@ -52,6 +52,9 @@ ${PRODUCTS.map((p) => `- [${p.name}](${p.url}): ${p.text || p.headline || ''}`).
 ## Selected work
 ${WORK.map((w) => `- ${w.title} (${w.type}, ${w.country.replace(/[^\x20-\x7E]/g, '').trim()}): ${w.summary}`).join('\n')}
 
+## Guides
+${POSTS.map((p) => `- [${p.title}](${SITE}/insights/${p.slug}): ${p.description}`).join('\n')}
+
 ## Key pages
 - [Home](${SITE}/)
 - [All solutions](${SITE}/solutions)

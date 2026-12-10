@@ -2,10 +2,10 @@ import { useLocation } from 'react-router-dom';
 import { SITE } from '@/data/site';
 
 /** React 19 hoists <title>, <meta>, <link> into <head> automatically. */
-export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb }) {
+export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, keywords, article, fullTitle }) {
   const { pathname } = useLocation();
   const url = SITE.url + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''));
-  const full = title ? `${title} | Nexolio IT` : 'Nexolio IT | Web, SaaS & AI Automation Studio';
+  const full = fullTitle || (title ? `${title} | Nexolio IT` : 'Nexolio IT | Web, SaaS & AI Automation Studio');
   const img = image.startsWith('http') ? image : SITE.url + image;
   const items = [['Home', '/'], ...trail, [crumb || title, pathname]];
   const crumbs = pathname !== '/' && {
@@ -17,6 +17,14 @@ export default function Seo({ title, description = SITE.description, image = '/i
     <>
       <title>{full}</title>
       <meta name="description" content={description} />
+      {keywords && <meta name="keywords" content={keywords.join(', ')} />}
+      {article && <meta property="article:published_time" content={article.published} />}
+      {article && <meta property="article:modified_time" content={article.modified || article.published} />}
+      {article && <meta property="article:section" content={article.section} />}
+      {article?.tags?.map((t) => <meta key={t} property="article:tag" content={t} />)}
+      {article && <meta property="og:image:width" content="1200" />}
+      {article && <meta property="og:image:height" content="630" />}
+      <meta property="og:image:alt" content={full} />
       <link rel="canonical" href={url} />
       <meta property="og:title" content={full} />
       <meta property="og:description" content={description} />
