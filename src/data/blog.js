@@ -1,3 +1,4 @@
+import { AI_RAW } from './blog-ai.js';
 // Blog articles. Body markup: blank-line separated blocks; "## " = h2, "- " lines = list.
 // Each post maps to a solution page (sol) so every article ends in a relevant call to action.
 const RAW = [
@@ -1343,4 +1344,13 @@ export const POSTS = RAW.map(([slug, cat, sol, title, meta, description, keyword
   const d = new Date(start); d.setDate(d.getDate() - i * 6);
   return { slug, category: cat, sol, title, meta, description, excerpt: description, keywords, body, date: d.toISOString().slice(0, 10), read: `${Math.max(2, Math.round(words(body) / 200))} min read`, cover: `/images/blog/${slug}.webp`, words: words(body) };
 });
+const ai = AI_RAW.map((s, i) => {
+  const [head, ...rest] = s.split('\n');
+  const [slug, category, sol, title, meta, description, kw] = head.split('|');
+  const body = rest.join('\n').trim();
+  const d = new Date('2026-12-09'); d.setDate(d.getDate() - i * 3);
+  return { slug, category, sol, title, meta, description, excerpt: description, keywords: kw.split(';'), body, date: d.toISOString().slice(0, 10), read: `${Math.max(2, Math.round(words(body) / 200))} min read`, cover: `/images/blog/${slug}.webp`, words: words(body) };
+});
+POSTS.push(...ai);
+POSTS.sort((a, b) => b.date.localeCompare(a.date));
 export const CATEGORIES = [...new Set(POSTS.map((p) => p.category))];

@@ -17,6 +17,13 @@ const THEME = {
   'E-commerce': ['faBagShopping', '#6a3df0', '#fb923c'],
   'AI & Automation': ['faWandMagicSparkles', '#7c3aed', '#e879f9'],
   'SEO & Growth': ['faChartLine', '#4f46e5', '#4ade80'],
+  'AI Strategy': ['faChessKnight', '#6a3df0', '#f0abfc'],
+  'AI Development': ['faMicrochip', '#4f46e5', '#22d3ee'],
+  'AI Tools': ['faRobot', '#7c3aed', '#38bdf8'],
+  'AI Websites': ['faComments', '#6a3df0', '#34d399'],
+  'Vibe Coding': ['faCode', '#7c3aed', '#fb923c'],
+  'AI for Business': ['faBrain', '#5b21b6', '#f472b6'],
+  'AI Search & SEO': ['faMagnifyingGlass', '#4338ca', '#a3e635'],
 };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const wrap = (text, max) => {
@@ -47,6 +54,7 @@ function ribbons(a, b, r) {
 
 fs.mkdirSync('public/images/blog', { recursive: true });
 for (const p of POSTS) {
+  if (fs.existsSync(`public/images/blog/${p.slug}.webp`) && !process.argv.includes('--all')) continue;
   const [iconName, a, b] = THEME[p.category] || THEME['Custom Software'];
   const ic = fa[iconName].icon; const [iw, ih, , , path] = ic;
   const r = rng([...p.slug].reduce((n, c) => n + c.charCodeAt(0), 0));
