@@ -22,7 +22,8 @@ npm run build
 
 echo "→ Publishing to $WEB_DIR"
 mkdir -p "$WEB_DIR"
-# Replace the site, but never touch SSL validation or cPanel folders
-rsync -a --delete --exclude '.well-known' --exclude 'cgi-bin' dist/ "$WEB_DIR/"
+# Replace the site, but never touch SSL validation or cPanel folders (no rsync needed)
+find "$WEB_DIR" -mindepth 1 -maxdepth 1 ! -name '.well-known' ! -name 'cgi-bin' -exec rm -rf {} +
+cp -a dist/. "$WEB_DIR/"
 
 echo "✓ Deployed $(git log -1 --format='%h %s')"
