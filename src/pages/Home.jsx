@@ -1,0 +1,172 @@
+import Counter from '@/components/Counter';
+import Icon from '@/components/Icon';
+import { Link } from 'react-router-dom';
+import Seo from '@/components/Seo';
+import HeroGlobe from '@/components/HeroGlobe';
+import Rotator from '@/components/Rotator';
+import Reviews from '@/components/Reviews';
+import Platforms from '@/components/Platforms';
+import WorkShowcase from '@/components/WorkShowcase';
+import Ribbons from '@/components/Ribbons';
+import { SOLUTIONS } from '@/data/solutions';
+import { Btn, Head, Cta, Products } from '@/components/Ui';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { FAQS, PROCESS, SERVICES, SITE, STACK, STATS } from '@/data/site';
+
+const faqSchema = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+
+export default function Home() {
+  return (
+    <>
+      <Seo title="Custom Software & Website Development Company" description="Nexolio IT builds custom software, websites, web apps, SaaS, ERP, LMS, CMS, landing pages, e-commerce stores and AI automation for businesses in the USA, UK, Canada and Nigeria." schema={faqSchema} />
+
+      {/* HERO */}
+      <section className="hero-x relative overflow-hidden">
+        <div className="aurora" aria-hidden="true"><span /><span /><span /></div>
+        <div className="grid-lines absolute inset-0 -z-10" aria-hidden="true" />
+        <Ribbons className="ribbons-home-r" strands={60} angle={0.45} />
+        <Ribbons className="ribbons-home-l" strands={50} angle={0.55} speed={0.8} />
+        <div className="shell relative pt-36 text-center lg:pt-44">
+          <Link to="/products" className="pill mx-auto" data-reveal><span className="pill-dot" /> New: Velo AI builds online shops from your voice <Icon className="fa-solid fa-chevron-right text-[9px] text-slate" /></Link>
+          <h1 className="h1 mx-auto mt-8 max-w-5xl !text-[clamp(2.75rem,7.2vw,5.75rem)]" data-reveal>
+            Software that moves<br className="hidden sm:block" /> your business <span className="text-grad">worldwide.</span>
+          </h1>
+          <p className="lead mx-auto mt-7 max-w-2xl" data-reveal>
+            We design and engineer <Rotator words={['high-converting websites', 'SaaS platforms', 'AI automation', 'e-commerce stores', 'real-time 3D apps']} /><br className="hidden sm:block" /> for ambitious teams in the USA, UK, Canada, Nigeria and beyond.
+          </p>
+          <div className="mt-10 flex flex-wrap justify-center gap-3" data-reveal>
+            <Btn to="/contact" arrow className="h-12 px-7 text-base">Start a project</Btn>
+            <Btn to="/work" variant="ghost" className="h-12 px-7 text-base">Explore our work</Btn>
+          </div>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate" data-reveal>
+            <span className="flex items-center gap-1.5"><span className="flex text-amber-400">{[...Array(5)].map((_, i) => <Icon key={i} className="fa-star text-xs" />)}</span><span className="font-medium text-ink">5.0</span> client rating</span>
+            <span className="hidden h-4 w-px bg-line sm:block" />
+            <span>Clients in 17 countries</span>
+            <span className="hidden h-4 w-px bg-line sm:block" />
+            <span>Reply within 24 hours</span>
+          </div>
+          <div className="globe-crop relative mx-auto mt-10 aspect-[900/400] max-w-[900px] overflow-hidden" data-reveal><div className="relative">
+            <div className="globe-glow" aria-hidden="true" />
+            <HeroGlobe />
+          </div></div>
+        </div>
+      </section>
+
+      {/* PLATFORMS */}
+      <Platforms />
+
+
+      {/* STATS */}
+      <section className="shell grid grid-cols-2 divide-x border-x md:grid-cols-4">
+        {STATS.map((s) => (
+          <div key={s.l} className="px-6 py-14 text-center md:px-8" data-reveal>
+            <p className="stat"><Counter value={s.n} decimals={s.d || 0} suffix={s.s} /></p>
+            <p className="mt-1 text-sm text-slate">{s.l}</p>
+          </div>
+        ))}
+      </section>
+
+      {/* SERVICES */}
+      <section className="section relative overflow-hidden border-t bg-mist">
+        <Ribbons className="ribbons-side" strands={55} angle={0.5} />
+        <div className="shell relative">
+          <Head eyebrow="Capabilities" title="One partner for everything digital." lead="Strategy, design, engineering and growth: modular services that work as one system." />
+          <div className="mt-14 grid gap-px overflow-hidden rounded-[5px] border bg-[var(--border)] md:grid-cols-3">
+            {SERVICES.map((s) => (
+              <Link key={s.slug} to={`/services#${s.slug}`} className="spot group relative bg-white p-8 transition hover:bg-white/60" data-reveal>
+                <span className="icon-box"><Icon className={s.icon} /></span>
+                <h3 className="mt-6 text-lg font-semibold tracking-tight">{s.title}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-slate">{s.short}</p>
+                <span className="link-x mt-6 text-sm">Learn more <Icon className="fa-solid fa-arrow-right arrow" /></span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WHAT WE BUILD (keyword hub, internal links) */}
+      <section className="section border-t">
+        <div className="shell">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <Head eyebrow="What we build" title="Software, websites and platforms of every kind." lead="Tell us what you need. Chances are we have built it before." />
+            <Btn to="/solutions" variant="ghost" arrow>All solutions</Btn>
+          </div>
+          <div className="mt-12 grid gap-px overflow-hidden rounded-[5px] border bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-5">
+            {SOLUTIONS.map((s) => (
+              <Link key={s.slug} to={`/solutions/${s.slug}`} className="group flex flex-col gap-4 bg-white p-6 transition hover:bg-mist" data-reveal>
+                <Icon className={`${s.icon} text-lg text-brand-500`} />
+                <span className="text-[15px] text-ink">{s.name}</span>
+                <span className="mt-auto flex items-center gap-1.5 text-xs text-slate transition group-hover:text-brand-600">Learn more <Icon className="fa-solid fa-arrow-right arrow text-[10px]" /></span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PRODUCTS */}      <section className="section">
+        <div className="shell">
+          <Head eyebrow="Our products" title="We build our own products, too." lead="Shipping our own software keeps our craft sharp. The same engineering goes into every client project." />
+          <div className="mt-16"><Products /></div>
+        </div>
+      </section>
+
+      {/* SHOWREEL (video loads only when scrolled into view) */}
+      <section className="pb-24">
+        <div className="shell">
+          <div className="reel" data-scale>
+            <video data-src="/videos/globe.mp4" poster="/videos/globe-poster.jpg" muted loop playsInline preload="none" aria-label="Rotating glass Earth globe" />
+          </div>
+        </div>
+      </section>
+      {/* WORK */}
+      <WorkShowcase />
+
+      {/* REVIEWS */}
+      <section className="section border-t bg-mist">
+        <div className="shell">
+          <Head eyebrow="Client reviews" title="Don't take our word for it." />
+          <div className="mt-12"><Reviews /></div>
+          <div className="mt-8"><Btn to="/company#reviews" variant="ghost" arrow>Read all reviews</Btn></div>
+        </div>
+      </section>
+      {/* PROCESS + STACK */}
+      <section className="section">
+        <div className="shell">
+          <Head eyebrow="Process" title="From kickoff to launch, without the chaos." />
+          <div className="mt-14 grid gap-px overflow-hidden rounded-[5px] border bg-[var(--border)] md:grid-cols-4">
+            {PROCESS.map((p, i) => (
+              <div key={p.t} className="bg-white p-8" data-reveal>
+                <span className="mono text-xs text-brand-500">0{i + 1}</span>
+                <h3 className="mt-4 text-lg font-semibold">{p.t}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-slate">{p.d}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-16 flex flex-wrap justify-center gap-2" data-reveal>
+            {STACK.map((s) => <span key={s} className="rounded-full border px-4 py-1.5 text-sm text-slate">{s}</span>)}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="section border-t">
+        <div className="shell grid gap-12 lg:grid-cols-[1fr_1.5fr]">
+          <Head eyebrow="FAQ" title="Questions, answered." />
+          <Accordion type="single" collapsible className="border-t" data-reveal>
+            {FAQS.map((f, i) => (
+              <AccordionItem key={i} value={`f${i}`}>
+                <AccordionTrigger className="py-6 text-[17px] font-medium hover:no-underline focus-visible:ring-0">{f.q}</AccordionTrigger>
+                <AccordionContent className="text-[15px] leading-7 text-slate">{f.a}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
+      </section>
+
+      <Cta />
+    </>
+  );
+}

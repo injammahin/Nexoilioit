@@ -1,0 +1,86 @@
+{
+  "ratio": 1.9821,
+  "pins": [
+    {
+      "id": "hq",
+      "label": "Delivery hub, Dhaka",
+      "lat": 23.8,
+      "lng": 90.4,
+      "hq": true,
+      "x": 77.03,
+      "y": 46.39
+    },
+    {
+      "id": "us-ca",
+      "label": "California, USA",
+      "lat": 34.05,
+      "lng": -118.24,
+      "x": 14.41,
+      "y": 38.66
+    },
+    {
+      "id": "us-tx",
+      "label": "Texas, USA",
+      "lat": 29.55,
+      "lng": -95.02,
+      "x": 21.62,
+      "y": 41.75
+    },
+    {
+      "id": "us-ny",
+      "label": "New York, USA",
+      "lat": 40.71,
+      "lng": -73.86,
+      "x": 28.38,
+      "y": 34.02
+    },
+    {
+      "id": "ca",
+      "label": "Alberta, Canada",
+      "lat": 51.05,
+      "lng": -114.07,
+      "x": 15.77,
+      "y": 24.74
+    },
+    {
+      "id": "uk",
+      "label": "London, UK",
+      "lat": 51.5,
+      "lng": -0.12,
+      "x": 50,
+      "y": 24.74
+    },
+    {
+      "id": "ng",
+      "label": "Lagos, Nigeria",
+      "lat": 6.52,
+      "lng": 3.38,
+      "x": 50.9,
+      "y": 55.67
+    },
+    {
+      "id": "au",
+      "label": "Melbourne, Australia",
+      "lat": -37.81,
+      "lng": 144.96,
+      "x": 93.24,
+      "y": 83.51
+    },
+    {
+      "id": "in",
+      "label": "India",
+      "lat": 28.61,
+      "lng": 77.2,
+      "x": 73.42,
+      "y": 43.3
+    },
+    {
+      "id": "co",
+      "label": "Colombia",
+      "lat": 4.71,
+      "lng": -74.07,
+      "x": 27.93,
+      "y": 57.22
+    }
+  ]
+}

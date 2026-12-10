@@ -1,0 +1,34 @@
+import { useLocation } from 'react-router-dom';
+import { SITE } from '@/data/site';
+
+/** React 19 hoists <title>, <meta>, <link> into <head> automatically. */
+export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb }) {
+  const { pathname } = useLocation();
+  const url = SITE.url + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''));
+  const full = title ? `${title} | Nexolio IT` : 'Nexolio IT | Web, SaaS & AI Automation Studio';
+  const img = image.startsWith('http') ? image : SITE.url + image;
+  const items = [['Home', '/'], ...trail, [crumb || title, pathname]];
+  const crumbs = pathname !== '/' && {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE.url + p })),
+  };
+  return (
+    <>
+      <title>{full}</title>
+      <meta name="description" content={description} />
+      <link rel="canonical" href={url} />
+      <meta property="og:title" content={full} />
+      <meta property="og:description" content={description} />
+      <meta property="og:url" content={url} />
+      <meta property="og:type" content={type} />
+      <meta property="og:image" content={img} />
+      <meta name="twitter:title" content={full} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={img} />
+      {[crumbs, schema].filter(Boolean).map((s, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
+      ))}
+    </>
+  );
+}
