@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { isLite, loop } from '@/lib/perf';
 
 // Flowing silk ribbons (Stripe-style), drawn as hundreds of hairline strands on a canvas.
 // Each ribbon twists over time, so it folds and widens like fabric. Pauses offscreen.
@@ -11,12 +12,13 @@ export default function Ribbons({ className = '', palette = 'brand', strands = 7
   const ref = useRef(null);
   useEffect(() => {
     const cv = ref.current, ctx = cv.getContext('2d');
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Slow devices get one crisp still frame (same look, no per-frame cost).
+    const still = isLite();
     const ribbons = PALETTES[palette].map((c, k) => ({ c, phase: k * 2.1, x: 0.3 + k * 0.22, width: 0.16 - k * 0.025 }));
-    let W, H, raf, t = Math.random() * 100, on = true;
+    let W, H, stop = () => {}, t = Math.random() * 100;
 
     const size = () => {
-      const dpr = Math.min(devicePixelRatio || 1, 1.5);
+      const dpr = Math.min(devicePixelRatio || 1, still ? 1 : 1.5);
       W = cv.clientWidth; H = cv.clientHeight;
       cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
@@ -48,15 +50,17 @@ export default function Ribbons({ className = '', palette = 'brand', strands = 7
       }
     };
 
-    const loop = () => { t += 0.006 * speed; draw(); raf = requestAnimationFrame(loop); };
+    // Slow, gentle motion: 30fps looks identical and halves the work.
+    const start = () => { stop(); stop = loop((dt) => { t += 0.006 * speed * (dt / 16.7); draw(); }, 30); };
     size(); draw();
     const ro = new ResizeObserver(() => { size(); draw(); }); ro.observe(cv);
-    const io = new IntersectionObserver(([e]) => {
-      on = e.isIntersecting; cancelAnimationFrame(raf);
-      if (on && !reduce) raf = requestAnimationFrame(loop);
+    let io;
+    const idle = (window.requestIdleCallback || ((f) => setTimeout(f, 200)))(() => {
+      if (still) return;
+      io = new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop()));
+      io.observe(cv);
     });
-    io.observe(cv);
-    return () => { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); };
+    return () => { stop(); ro.disconnect(); io?.disconnect(); (window.cancelIdleCallback || clearTimeout)(idle); };
   }, [palette, strands, speed, angle]);
 
   return <canvas ref={ref} aria-hidden="true" className={`ribbons pointer-events-none ${className}`} />;

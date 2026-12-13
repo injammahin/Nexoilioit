@@ -5,6 +5,7 @@ import { NAV, SERVICES, SITE } from '@/data/site';
 import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
 import { Btn } from '@/components/Ui';
 import useFx from '@/hooks/useFx';
+import { isLite } from '@/lib/perf';
 
 function Logo({ className = 'h-11' }) {
   return <img src="/images/logo-light.png" alt="Nexolio IT" width="147" height="44" className={`${className} w-auto select-none`} draggable="false" />;
@@ -87,7 +88,8 @@ function Footer() {
 export default function Layout({ children }) {
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Smooth wheel scrolling only matters with a mouse; phones and slow devices keep native scrolling (no per-frame loop).
+    if (isLite() || !matchMedia('(pointer: fine)').matches) return;
     let lenis, id;
     import('lenis').then(({ default: Lenis }) => {
       lenis = window.__lenis = new Lenis({ lerp: 0.09, wheelMultiplier: 0.9 });

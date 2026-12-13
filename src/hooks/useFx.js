@@ -27,7 +27,10 @@ export default function useFx(key) {
 
     const vio = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
-      const v = e.target; v.src = v.dataset.src; v.play?.().catch(() => {}); vio.unobserve(v);
+      const v = e.target, c = navigator.connection || {};
+      vio.unobserve(v);
+      if (c.saveData || /(^|-)(2g|3g)$/.test(c.effectiveType || '')) return; // slow network: keep the poster image
+      v.src = v.dataset.src; v.play?.().catch(() => {}); vio.unobserve(v);
     }), { rootMargin: '300px' });
     const seen = new WeakSet();
     const watch = () => {

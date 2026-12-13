@@ -11,9 +11,31 @@ const { render, routes, POSTS, SOLUTIONS, LOCATIONS, SITE: S, WORK, PRODUCTS } =
 // title/meta/canonical move to <head>; JSON-LD stays in the body where React rendered it (keeps hydration in sync)
 const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="canonical"[^>]*>/g;
 
+// Each page's code chunk is preloaded from the HTML, so it downloads alongside the main bundle (no waterfall).
+const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
+const PAGE_SRC = [
+  [/^\/$/, 'Home'], [/^\/insights$/, 'Insights'], [/^\/insights\/.+/, 'Post'], [/^\/services/, 'Services'], [/^\/work/, 'Work'],
+  [/^\/products/, 'Products'], [/^\/industries/, 'Industries'], [/^\/company/, 'Company'], [/^\/contact/, 'Contact'],
+  [/^\/(privacy|terms)/, 'Legal'], [/^\/(solutions|locations)/, 'Solution'],
+];
+const chunkFiles = (key, seen = new Set()) => {
+  const e = manifest[key];
+  if (!e || seen.has(key)) return [];
+  seen.add(key);
+  return [e.file, ...(e.imports || []).filter((k) => !manifest[k].isEntry).flatMap((k) => chunkFiles(k, seen))];
+};
+// The Latin Inter font is needed on every page: fetch it with the HTML instead of after the CSS.
+const font = fs.readdirSync(path.join(dist, 'assets')).find((f) => /^inter-latin-wght-normal.*\.woff2$/.test(f));
+const fontLink = font ? `<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/${font}">` : '';
+const preloads = (url) => {
+  const name = PAGE_SRC.find(([re]) => re.test(url))?.[1];
+  const js = name ? [...new Set(chunkFiles(`src/pages/${name}.jsx`))].map((f) => `<link rel="modulepreload" crossorigin href="/${f}">`) : [];
+  return [fontLink, ...js].filter(Boolean).join('\n    ');
+};
+
 for (const url of [...routes, '/404']) {
   const body = await render(url);
-  const head = (body.match(HEAD_TAG) || []).join('\n    ');
+  const head = [preloads(url), ...(body.match(HEAD_TAG) || [])].filter(Boolean).join('\n    ');
   const html = template.replace('<!--app-head-->', head).replace('<!--app-html-->', body.replace(HEAD_TAG, ''));
   const file = url === '/' ? 'index.html' : url === '/404' ? '404.html' : `${url.slice(1)}/index.html`;
   fs.mkdirSync(path.dirname(path.join(dist, file)), { recursive: true });
@@ -28,6 +50,7 @@ const urls = routes.map((r) => {
 });
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}</urlset>\n`);
 fs.rmSync(path.resolve('dist-ssr'), { recursive: true, force: true });
+fs.rmSync(path.join(dist, '.vite'), { recursive: true, force: true }); // build manifest is not for the web
 console.log('sitemap.xml written');
 
 // llms.txt: plain-language summary that AI assistants (ChatGPT, Claude, Perplexity, Gemini) use to understand and recommend the site.

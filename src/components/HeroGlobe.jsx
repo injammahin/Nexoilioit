@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { pins } from '@/data/map-pins.json';
+import { isLite, loop } from '@/lib/perf';
 
 const RAD = Math.PI / 180;
 const toVec = (lat, lng) => [Math.cos(lat * RAD) * Math.cos(lng * RAD), Math.sin(lat * RAD), Math.cos(lat * RAD) * Math.sin(lng * RAD)];
@@ -17,7 +18,10 @@ export default function HeroGlobe() {
   useEffect(() => {
     const cv = ref.current, ctx = cv.getContext('2d');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let land = [], W = 0, id = 0, vis = true, alive = true;
+    const lite = isLite();
+    let land = [], W = 0, vis = true, alive = true;
+    // dots are batched into a few opacity levels: one fill per level instead of one per dot
+    const LEVELS = 12, buckets = Array.from({ length: LEVELS }, () => []);
     let rot = -1.75, vel = 0.0016, drag = null;
     const tilt = -0.42, ct = Math.cos(tilt), st = Math.sin(tilt);
 
@@ -26,7 +30,7 @@ export default function HeroGlobe() {
       for (let i = 0; i < a.length; i += 2) land.push(toVec(a[i] / 10, a[i + 1] / 10));
     });
 
-    const size = () => { const dpr = Math.min(devicePixelRatio, 2); W = cv.offsetWidth; cv.width = cv.height = W * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    const size = () => { const dpr = Math.min(devicePixelRatio, lite ? 1.25 : 2); W = cv.offsetWidth; cv.width = cv.height = W * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
     size(); addEventListener('resize', size);
     const io = new IntersectionObserver(([e]) => (vis = e.isIntersecting)); io.observe(cv);
 
@@ -43,7 +47,7 @@ export default function HeroGlobe() {
     const up = () => { drag = null; };
     cv.addEventListener('pointerdown', down); cv.addEventListener('pointermove', move); addEventListener('pointerup', up);
 
-    const draw = (t) => {
+    const draw = (dt, t) => {
       if (!alive) return;
       if (vis && W) {
         ctx.clearRect(0, 0, W, W);
@@ -55,12 +59,19 @@ export default function HeroGlobe() {
 
         // land dots
         const ds = Math.max(1.3, W / 520);
+        buckets.forEach((b) => (b.length = 0));
         for (const v of land) {
           const [x, y, z] = proj(v);
           if (z < 0) continue;
-          ctx.fillStyle = `rgba(76,29,149,${0.12 + z * 0.55})`;
-          ctx.fillRect(x - ds / 2, y - ds / 2, ds, ds);
+          buckets[Math.min(LEVELS - 1, (z * LEVELS) | 0)].push(x - ds / 2, y - ds / 2);
         }
+        buckets.forEach((b, k) => {
+          if (!b.length) return;
+          ctx.fillStyle = `rgba(76,29,149,${0.12 + ((k + 0.5) / LEVELS) * 0.55})`;
+          ctx.beginPath();
+          for (let i = 0; i < b.length; i += 2) ctx.rect(b[i], b[i + 1], ds, ds);
+          ctx.fill();
+        });
 
         // arcs from HQ with travelling highlight
         CITIES.filter((c) => !c.hq).forEach((c, i) => {
@@ -99,12 +110,11 @@ export default function HeroGlobe() {
           }
         });
 
-        if (!drag) { vel += (0.0016 - vel) * 0.02; rot += reduce ? 0 : vel; }
+        if (!drag) { const k = dt / 16.7; vel += (0.0016 - vel) * 0.02 * k; rot += reduce ? 0 : vel * k; }
       }
-      id = requestAnimationFrame(draw);
     };
-    id = requestAnimationFrame(draw);
-    return () => { alive = false; cancelAnimationFrame(id); io.disconnect(); removeEventListener('resize', size); removeEventListener('pointerup', up); };
+    const stop = loop(draw, lite ? 30 : 60);
+    return () => { alive = false; stop(); io.disconnect(); removeEventListener('resize', size); removeEventListener('pointerup', up); };
   }, []);
 
   return <canvas ref={ref} className="globe-canvas aspect-square w-full cursor-grab touch-pan-y active:cursor-grabbing" aria-label="Interactive globe showing Nexolio IT client cities worldwide" />;

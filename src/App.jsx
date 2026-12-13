@@ -10,6 +10,7 @@ function page(load, pick = (m) => m.default) {
   P.preload = () => load().then((m) => (Comp = pick(m)));
   return P;
 }
+const Home = page(() => import('@/pages/Home'));
 const Insights = page(() => import('@/pages/Insights'));
 const Post = page(() => import('@/pages/Post'));
 const Services = page(() => import('@/pages/Services'));
@@ -24,6 +25,7 @@ const LocationPage = page(() => import('@/pages/Solution'), (m) => m.LocationPag
 const SolutionsIndex = page(() => import('@/pages/Solution'), (m) => m.SolutionsIndex);
 
 const LAZY = [
+  [/^\/?$/, Home],
   [/^\/insights\/?$/, Insights], [/^\/insights\/.+/, Post], [/^\/services/, Services], [/^\/work/, Work],
   [/^\/products/, Products], [/^\/industries/, Industries], [/^\/company/, Company], [/^\/contact/, Contact],
   [/^\/(privacy|terms)/, Legal], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\//, LocationPage],
@@ -31,7 +33,6 @@ const LAZY = [
 /** Load the page chunk for a path before render/hydrate. */
 export const preloadRoute = (path) => LAZY.find(([re]) => re.test(path))?.[1].preload() ?? Promise.resolve();
 import Layout from '@/components/Layout';
-import Home from '@/pages/Home';
 import NotFound from '@/pages/NotFound';
 import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
 
