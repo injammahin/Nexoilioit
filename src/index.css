@@ -544,3 +544,7 @@ button.calc-mod:hover { border-color: #c4b5fd; }
 .land-link { padding: .45rem .9rem; border: 1px solid var(--border); border-radius: 9999px; background: #fff; font-size: .8125rem; color: var(--color-ink); transition: border-color .2s, color .2s; }
 .land-link:hover { border-color: #c4b5fd; color: var(--color-brand-600); }
 @media (max-width: 640px) { .land-form { padding: 1.25rem; } }
+
+/* Cloudflare Turnstile: invisible unless Cloudflare needs the visitor to click */
+.ts-box { position: fixed; left: 50%; bottom: 16px; z-index: 9999; transform: translateX(-50%); }
+.ts-box:empty { display: none; }

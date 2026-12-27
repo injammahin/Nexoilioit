@@ -58,9 +58,60 @@ function nx_read(string $name): array {
   return $data;
 }
 
+/** Cloudflare's published edge ranges (https://www.cloudflare.com/ips/). */
+const NX_CF_RANGES = ['173.245.48.0/20', '103.21.244.0/22', '103.22.200.0/22', '103.31.4.0/22', '141.101.64.0/18', '108.162.192.0/18',
+  '190.93.240.0/20', '188.114.96.0/20', '197.234.240.0/22', '198.41.128.0/17', '162.158.0.0/15', '104.16.0.0/13', '104.24.0.0/14',
+  '172.64.0.0/13', '131.0.72.0/22', '2400:cb00::/32', '2606:4700::/32', '2803:f800::/32', '2405:b500::/32', '2405:8100::/32',
+  '2a06:98c0::/29', '2c0f:f248::/32'];
+
+function nx_in_cidr(string $ip, string $cidr): bool {
+  [$net, $bits] = explode('/', $cidr);
+  $a = @inet_pton($ip); $b = @inet_pton($net);
+  if ($a === false || $b === false || strlen($a) !== strlen($b)) return false;
+  $bits = (int)$bits; $bytes = intdiv($bits, 8); $rest = $bits % 8;
+  if (substr($a, 0, $bytes) !== substr($b, 0, $bytes)) return false;
+  if ($rest === 0) return true;
+  $mask = (0xFF << (8 - $rest)) & 0xFF;
+  return (ord($a[$bytes]) & $mask) === (ord($b[$bytes]) & $mask);
+}
+
+/** Visitor IP. The CF-Connecting-IP header is trusted only when the request really comes from Cloudflare,
+    otherwise anyone could send a fake header to dodge the rate limits. */
 function nx_ip(): string {
-  $ip = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+  $remote = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+  $ip = $remote;
+  $cf = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? '';
+  if ($cf !== '' && filter_var($cf, FILTER_VALIDATE_IP)) {
+    foreach (NX_CF_RANGES as $r) if (nx_in_cidr($remote, $r)) { $ip = $cf; break; }
+  }
   return substr(preg_replace('/[^0-9a-fA-F:.]/', '', $ip), 0, 45);
+}
+
+/** Turnstile secret: NX_TURNSTILE_SECRET env var, or nexolio-data/turnstile-secret.txt (outside public_html). '' = off. */
+function nx_turnstile_secret(): string {
+  $s = getenv('NX_TURNSTILE_SECRET') ?: '';
+  $f = nx_dir() . '/turnstile-secret.txt';
+  if ($s === '' && is_file($f)) $s = trim((string)file_get_contents($f));
+  return $s;
+}
+
+/** Ask Cloudflare whether a Turnstile token is valid. true / false, or null if Cloudflare could not be reached. */
+function nx_turnstile_verify(string $secret, string $token, string $ip): ?bool {
+  $post = http_build_query(['secret' => $secret, 'response' => $token, 'remoteip' => $ip]);
+  $url = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+  $raw = false;
+  if (function_exists('curl_init')) {
+    $ch = curl_init($url);
+    curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => $post, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 6, CURLOPT_CONNECTTIMEOUT => 4]);
+    $raw = curl_exec($ch);
+    curl_close($ch);
+  } else {
+    $ctx = stream_context_create(['http' => ['method' => 'POST', 'header' => "Content-Type: application/x-www-form-urlencoded\r\n", 'content' => $post, 'timeout' => 6]]);
+    $raw = @file_get_contents($url, false, $ctx);
+  }
+  if (!$raw) return null;
+  $j = json_decode($raw, true);
+  return is_array($j) ? !empty($j['success']) : null;
 }
 
 /** Sliding-window rate limit per key. Returns false when over the limit. */

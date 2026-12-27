@@ -1,6 +1,54 @@
 // Sends every form on the site to /api/lead.php (stored for the /admin dashboard).
 
+import { SITE } from '@/data/site';
+
 const KEY = 'nx_src';
+
+/* ---------- Cloudflare Turnstile (bot check) ----------
+   Uses SITE.turnstileSiteKey. Empty = off (forms still use token + proof of work).
+   In development Cloudflare's official always-pass test key is used. The script loads only
+   when someone starts filling a form, so pages stay light. */
+const TS_KEY = import.meta.env.DEV ? '1x00000000000000000000AA' : SITE.turnstileSiteKey || '';
+let ts = null;
+function loadTurnstile() {
+  if (!TS_KEY || typeof window === 'undefined') return Promise.resolve(false);
+  if (ts) return ts.ready;
+  ts = { id: null, done: null };
+  ts.ready = new Promise((resolve) => {
+    window.__nxTurnstile = () => {
+      const box = document.createElement('div');
+      box.className = 'ts-box';
+      document.body.appendChild(box);
+      ts.id = window.turnstile.render(box, {
+        sitekey: TS_KEY, execution: 'execute', appearance: 'interaction-only',
+        callback: (t) => ts.done?.(t), 'error-callback': () => ts.done?.(''), 'timeout-callback': () => ts.done?.(''),
+      });
+      resolve(true);
+    };
+    const el = document.createElement('script');
+    el.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__nxTurnstile';
+    el.async = true; el.defer = true;
+    el.onerror = () => resolve(false);
+    document.head.appendChild(el);
+  });
+  return ts.ready;
+}
+/** A fresh one-time Turnstile token ('' when Turnstile is off or could not load: the server decides). */
+async function turnstileToken() {
+  if (!TS_KEY) return '';
+  const ok = await Promise.race([loadTurnstile(), new Promise((r) => setTimeout(() => r(false), 8000))]);
+  if (!ok || !window.turnstile) return '';
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => { ts.done = null; resolve(''); }, 60000); // time to solve a visible challenge
+    ts.done = (t) => { clearTimeout(timer); ts.done = null; resolve(t || ''); };
+    window.turnstile.reset(ts.id);
+    window.turnstile.execute(ts.id);
+  });
+}
+if (typeof document !== 'undefined') {
+  const warm = (e) => { if (e.target.closest?.('form')) { loadTurnstile(); document.removeEventListener('focusin', warm); } };
+  document.addEventListener('focusin', warm);
+}
 
 /** Remember where the visitor came from (UTM tags, first referrer, landing page) for the whole visit. */
 export function trackSource() {
@@ -86,7 +134,7 @@ export async function sendLead(from, fields, started) {
   // One automatic retry with a fresh token on a server or network hiccup.
   // Safe: the server ignores an identical lead sent twice within 10 minutes, so it is never stored twice.
   const post = async () => {
-    const r = await fetch('/api/lead.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(await solve()), ...base }) });
+    const r = await fetch('/api/lead.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(await solve()), cf: await turnstileToken(), ...base }) });
     return { r, j: await r.json().catch(() => ({})) };
   };
   try {

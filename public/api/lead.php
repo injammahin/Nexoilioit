@@ -47,6 +47,15 @@ $fresh = nx_update('tokens', function (&$d) use ($parts) {
 });
 if (!$fresh) $bot();
 
+// 4b. Cloudflare Turnstile, when a secret is configured. If Cloudflare itself is unreachable the lead is
+// accepted (the token, proof of work and honeypot above still apply) so an outage never loses real clients.
+$tsSecret = nx_turnstile_secret();
+if ($tsSecret !== '') {
+  $cf = nx_str($in['cf'] ?? '', 2048);
+  if ($cf === '') nx_json(['ok' => false, 'error' => 'Please complete the security check and try again.'], 400);
+  if (nx_turnstile_verify($tsSecret, $cf, $ip) === false) nx_json(['ok' => false, 'error' => 'Security check failed. Please reload the page and try again.'], 400);
+}
+
 // 5. Rate limit per IP.
 if (!nx_rate('lead', $ip, NX_LEADS_PER_10MIN, 600)) nx_json(['ok' => false, 'error' => 'Too many submissions. Please try again in a few minutes or message us on WhatsApp.'], 429);
 
