@@ -3,7 +3,8 @@ import Icon from '@/components/Icon';
 import NotFound from '@/pages/NotFound';
 import { PageHero, Btn, Head, Cta } from '@/components/Ui';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
+import { SOLUTIONS } from '@/data/solutions';
+import { PLACES as LOCATIONS } from '@/data/places';
 import { PROCESS, SITE, STACK, WORK } from '@/data/site';
 
 const ORG = { '@id': 'https://nexolioit.com/#org' };
@@ -122,44 +123,6 @@ export function SolutionPage() {
       <WorkStrip slugs={s.work} title={`${s.name} projects we have shipped.`} />
       <Faq faqs={s.faqs} />
       <Related current={s.slug} />
-      <Cta />
-    </>
-  );
-}
-
-export function LocationPage() {
-  const { slug } = useParams();
-  const l = LOCATIONS.find((x) => x.slug === slug);
-  if (!l) return <NotFound />;
-  const schema = { '@context': 'https://schema.org', '@type': 'Service', name: `Software development for ${l.name}`, serviceType: 'Software development', provider: ORG, areaServed: { '@type': 'Country', name: l.name }, description: l.description };
-  const work = WORK.filter((w) => w.country?.includes(l.name === 'United States' ? 'USA' : l.name)).slice(0, 3).map((w) => w.slug);
-  return (
-    <>
-      <PageHero seo={{ title: l.title, description: l.description, schema, crumb: l.name }} eyebrow={`${l.name}`} title={l.h1} lead={l.lead}>
-        <Btn to="/contact" arrow className="h-12 px-7 text-base">Start a project</Btn>
-      </PageHero>
-      <section className="section pt-8">
-        <div className="shell grid gap-14 lg:grid-cols-[1.3fr_1fr]">
-          <div data-reveal>
-            <h2 className="h3">Why {l.demonym} companies choose Nexolio IT</h2>
-            {l.body.map((p, i) => <p key={i} className="lead mt-5">{p}</p>)}
-          </div>
-          <aside className="card-x self-start" data-reveal>
-            <ul className="grid gap-4">{l.points.map((w) => <li key={w} className="flex items-center gap-3 text-[15px] text-ink"><span className="bullet" /> {w}</li>)}</ul>
-          </aside>
-        </div>
-      </section>
-      <section className="section border-t bg-mist">
-        <div className="shell">
-          <Head eyebrow="Services" title={`What we build for ${l.demonym} businesses`} />
-          <div className="mt-10 grid gap-px overflow-hidden rounded-[5px] border bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-5">
-            {SOLUTIONS.map((s) => (
-              <Link key={s.slug} to={`/solutions/${s.slug}`} className="group flex items-center gap-3 bg-white p-5 text-[15px] text-ink transition hover:bg-mist"><Icon className={`${s.icon} text-brand-500`} /><span className="flex-1">{s.name}</span></Link>
-            ))}
-          </div>
-        </div>
-      </section>
-      {work.length > 0 && <WorkStrip slugs={work} title={`Recent work for ${l.demonym} clients.`} />}
       <Cta />
     </>
   );

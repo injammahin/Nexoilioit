@@ -3,7 +3,7 @@ import {
   faArrowLeft, faArrowRight, faArrowTrendUp, faArrowUp, faArrowUpRightFromSquare, faBagShopping, faBars, faBolt,
   faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faEnvelope, faGlobe,
   faGraduationCap, faHeartPulse, faIndustry, faLayerGroup, faMicrophone, faPlane, faRocket, faWandMagicSparkles,
-  faXmark, faStar, faQuoteLeft, faLocationDot,
+  faXmark, faStar, faQuoteLeft, faLocationDot, faHouse, faTruck, faHandHoldingHeart, faClock, faShieldHalved, faCreditCard, faLock, faCity, faPlus, faCalculator,
 } from '@fortawesome/free-solid-svg-icons';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 
@@ -11,7 +11,7 @@ const ICONS = Object.fromEntries(
   [faArrowLeft, faArrowRight, faArrowTrendUp, faArrowUp, faArrowUpRightFromSquare, faBagShopping, faBars, faBolt,
     faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faEnvelope, faGlobe,
     faGraduationCap, faHeartPulse, faIndustry, faLayerGroup, faMicrophone, faPlane, faRocket, faWandMagicSparkles,
-    faXmark, faStar, faQuoteLeft, faLocationDot, faWhatsapp].map((i) => [i.iconName, i.icon])
+    faXmark, faStar, faQuoteLeft, faLocationDot, faHouse, faTruck, faHandHoldingHeart, faClock, faShieldHalved, faCreditCard, faLock, faCity, faPlus, faCalculator, faWhatsapp].map((i) => [i.iconName, i.icon])
 );
 const STYLE_TOKENS = new Set(['fa-solid', 'fa-brands', 'fa-regular']);
 

@@ -2,7 +2,8 @@ import Icon from '@/components/Icon';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { NAV, SERVICES, SITE } from '@/data/site';
-import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
+import { SOLUTIONS } from '@/data/solutions';
+import { TOP_PLACES } from '@/data/places';
 import { Btn } from '@/components/Ui';
 import useFx from '@/hooks/useFx';
 import { isLite } from '@/lib/perf';
@@ -53,7 +54,7 @@ function Header() {
 function Footer() {
   const cols = [
     ['Solutions', SOLUTIONS.map((s) => [s.name, `/solutions/${s.slug}`])],
-    ['Where we work', LOCATIONS.map((l) => [`Software development in ${l.short}`, `/locations/${l.slug}`])],
+    ['Where we work', [...TOP_PLACES.map((l) => [`Software development in ${l.short}`, `/locations/${l.slug}`]), ['All 30 countries', '/locations']]],
     ['Company', [...NAV.map((n) => [n.label, n.to]), ['$1,899 Website + SEO package', '/packages/website-seo-growth-package'], ['Contact', '/contact']]],
     ['Legal', [['Privacy', '/privacy'], ['Terms', '/terms'], ['Sitemap', '/sitemap.xml']]],
   ];

@@ -5,7 +5,9 @@ import { POSTS } from './data/blog';
 
 export const routes = [...ROUTES, ...POSTS.map((p) => `/insights/${p.slug}`)];
 export { POSTS };
-export { SOLUTIONS, LOCATIONS } from './data/solutions';
+export { SOLUTIONS } from './data/solutions';
+export { default as LOCATIONS } from './data/locations.json';
+export { default as INDUSTRIES } from './data/industries.json';
 export { SITE, WORK, PRODUCTS } from './data/site';
 
 export async function render(url) {

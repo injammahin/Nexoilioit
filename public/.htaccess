@@ -2,6 +2,12 @@ Options -MultiViews -Indexes
 DirectorySlash Off
 RewriteEngine On
 
+# One canonical host: https://nexolioit.com (no www, no http). SSL renewal checks are left alone.
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://nexolioit.com%{REQUEST_URI} [R=301,L,NE]
+
 # /page/ -> /page (canonical URLs have no trailing slash)
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^(.+)/$ /$1 [R=301,L]
@@ -10,10 +16,11 @@ RewriteRule ^(.+)/$ /$1 [R=301,L]
 RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^(.+?)$ /$1/index.html [L]
 
-# Anything else that is not a real file -> app shell
+# Every real page is prerendered above, so anything else is a true 404
+# (serving the home page here made Google see soft-404 duplicates of "/")
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ /index.html [L]
+RewriteRule ^ - [R=404,L]
 
 ErrorDocument 404 /404.html
 

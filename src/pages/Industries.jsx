@@ -1,4 +1,6 @@
+import { Link } from 'react-router-dom';
 import Icon from '@/components/Icon';
+import { SECTORS } from '@/data/places';
 import { PageHero, Cta } from '@/components/Ui';
 import { INDUSTRIES } from '@/data/site';
 
@@ -20,6 +22,19 @@ export default function Industries() {
                 <h2 className="mt-6 text-lg font-semibold tracking-tight">{x.title}</h2>
                 <p className="mt-2 text-[15px] leading-6 text-slate">{x.text}</p>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="section border-t bg-mist">
+        <div className="shell">
+          <p className="eyebrow">Industry guides and pricing</p>
+          <h2 className="h3">Explore software for your industry.</h2>
+          <div className="mt-10 grid gap-px overflow-hidden rounded-[5px] border bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-4">
+            {SECTORS.map((x) => (
+              <Link key={x.slug} to={`/industries/${x.slug}`} className="group flex items-center gap-3 bg-white p-5 text-[15px] text-ink transition hover:bg-mist">
+                <Icon className={`${x.icon} text-brand-500`} /><span className="flex-1">{x.name}</span><Icon className="fa-solid fa-arrow-right text-xs text-slate opacity-0 transition group-hover:opacity-100" />
+              </Link>
             ))}
           </div>
         </div>

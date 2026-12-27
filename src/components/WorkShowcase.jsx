@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Icon from '@/components/Icon';
 import { Btn } from '@/components/Ui';
+import DeviceStage from '@/components/DeviceStage';
 import { WORK } from '@/data/site';
 
 const SITES = WORK.filter((w) => w.url && !w.features).slice(0, 6);
@@ -16,7 +17,6 @@ export default function WorkShowcase() {
     return () => clearTimeout(t);
   }, [i, hold]);
   const w = SITES[i];
-  const host = w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 
   return (
     <section className="dark-band relative overflow-hidden py-24 text-white lg:py-32">
@@ -50,15 +50,7 @@ export default function WorkShowcase() {
           </ol>
 
           <div data-reveal>
-            <div className="overflow-hidden rounded-[5px] border border-white/10 bg-white/5 p-1.5 shadow-[0_50px_100px_-40px_rgba(0,0,0,.7)] backdrop-blur">
-              <div className="flex items-center gap-2 px-3 py-2">
-                <span className="size-2.5 rounded-full bg-white/20" /><span className="size-2.5 rounded-full bg-white/20" /><span className="size-2.5 rounded-full bg-white/20" />
-                <span className="mx-auto rounded-[4px] bg-white/10 px-3 py-0.5 text-[11px] text-white/60">{host}</span>
-              </div>
-              <div className="aspect-[16/10] overflow-hidden rounded-[4px] bg-white">
-                <img key={w.slug} src={w.cover} alt={`${w.title}, ${w.type} website`} className="swap-in h-full w-full object-cover object-top" />
-              </div>
-            </div>
+            <DeviceStage key={w.slug} w={w} n={i} eager className="swap-in proj-stage-dark" />
             <div key={w.slug} className="swap-in mt-6 flex flex-wrap items-start justify-between gap-4">
               <p className="max-w-xl leading-7 text-white/65">{w.summary}</p>
               <a href={w.url} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-sm text-[#b9a4ff] hover:text-white">Visit live site <Icon className="fa-solid fa-arrow-up-right-from-square text-xs" /></a>

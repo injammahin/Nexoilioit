@@ -58,13 +58,15 @@ export const FormError = ({ state, dark }) => state.status === 'error' && <p rol
  * Compact lead form used in the CTA band, blog posts, popup and package pages.
  * variant: 'light' | 'dark'. fields: which optional fields to show.
  */
-export default function LeadForm({ source, dark, service, extra, fields = ['phone', 'message'], cta = 'Get my free estimate', note, title, className = '' }) {
+export default function LeadForm({ source, dark, service, extra, fields = ['phone', 'message'], cta = 'Get my free estimate', note, title, className = '', narrow }) {
   const [state, onSubmit] = useLead(source, (f) => ({ service: f.service || service, ...(typeof extra === 'function' ? extra(f) : extra) }));
   if (state.status === 'done') return <LeadDone dark={dark} name={state.name} note={note} />;
   const fx = `field-x ${dark ? 'field-dark' : ''}`;
   // Balanced first row: 3 fields sit side by side, 2 or 4 fields in pairs (never a lone gap).
   const n = 2 + fields.filter((f) => f === 'phone' || f === 'country').length;
-  const cols = n === 3 ? 'sm:grid-cols-2 md:grid-cols-3' : 'sm:grid-cols-2';
+  // narrow: in a side column, name + email share a row and the third field takes the full width
+  const cols = n === 3 && !narrow ? 'sm:grid-cols-2 md:grid-cols-3' : 'sm:grid-cols-2';
+  const wide = narrow && n === 3 ? 'sm:col-span-2' : '';
   return (
     <form onSubmit={onSubmit} className={`lead-form relative grid gap-3 ${dark ? 'is-dark' : ''} ${className}`}>
       {title && <p className={`text-xl tracking-tight ${dark ? 'text-white' : 'text-ink'}`}>{title}</p>}
@@ -72,7 +74,7 @@ export default function LeadForm({ source, dark, service, extra, fields = ['phon
       <div className={`lead-row grid gap-3 ${cols}`}>
         <input name="name" required autoComplete="name" placeholder="Your name" aria-label="Your name" className={fx} />
         <input name="email" type="email" required autoComplete="email" placeholder="Work email" aria-label="Work email" className={fx} />
-        {fields.includes('phone') && <input name="phone" type="tel" autoComplete="tel" placeholder="WhatsApp (optional)" aria-label="WhatsApp or phone" className={fx} />}
+        {fields.includes('phone') && <input name="phone" type="tel" autoComplete="tel" placeholder="WhatsApp (optional)" aria-label="WhatsApp or phone" className={`${fx} ${wide}`} />}
         {fields.includes('country') && <div className={dark ? 'cs-dark' : ''}><CountrySelect name="country" /></div>}
       </div>
       {fields.includes('message') && <textarea name="message" rows={3} placeholder="What do you want to build? A sentence is enough." aria-label="What do you want to build?" className={`${fx} min-h-[96px] resize-none py-3`} />}

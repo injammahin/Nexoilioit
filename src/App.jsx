@@ -21,7 +21,9 @@ const Company = page(() => import('@/pages/Company'));
 const Contact = page(() => import('@/pages/Contact'));
 const Legal = page(() => import('@/pages/Legal'));
 const SolutionPage = page(() => import('@/pages/Solution'), (m) => m.SolutionPage);
-const LocationPage = page(() => import('@/pages/Solution'), (m) => m.LocationPage);
+const LocationPage = page(() => import('@/pages/Landing'), (m) => m.LocationPage);
+const LocationsIndex = page(() => import('@/pages/Landing'), (m) => m.LocationsIndex);
+const IndustryPage = page(() => import('@/pages/Landing'), (m) => m.IndustryPage);
 const SolutionsIndex = page(() => import('@/pages/Solution'), (m) => m.SolutionsIndex);
 const Pricing = page(() => import('@/pages/Pricing'));
 const Package = page(() => import('@/pages/Package'));
@@ -30,8 +32,8 @@ const Admin = page(() => import('@/pages/Admin'));
 const LAZY = [
   [/^\/?$/, Home],
   [/^\/insights\/?$/, Insights], [/^\/insights\/.+/, Post], [/^\/services/, Services], [/^\/work/, Work],
-  [/^\/products/, Products], [/^\/industries/, Industries], [/^\/company/, Company], [/^\/contact/, Contact],
-  [/^\/(privacy|terms)/, Legal], [/^\/pricing/, Pricing], [/^\/packages\//, Package], [/^\/admin/, Admin], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\//, LocationPage],
+  [/^\/products/, Products], [/^\/industries\/?$/, Industries], [/^\/industries\/.+/, IndustryPage], [/^\/company/, Company], [/^\/contact/, Contact],
+  [/^\/(privacy|terms)/, Legal], [/^\/pricing/, Pricing], [/^\/packages\//, Package], [/^\/admin/, Admin], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\/?$/, LocationsIndex], [/^\/locations\/.+/, LocationPage],
 ];
 /** Load the page chunk for a path before render/hydrate. */
 export const preloadRoute = (path) => {
@@ -42,9 +44,10 @@ export const preloadRoute = (path) => {
 };
 import Layout from '@/components/Layout';
 import NotFound from '@/pages/NotFound';
-import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
+import { SOLUTIONS } from '@/data/solutions';
+import { PLACES, SECTORS } from '@/data/places';
 
-export const ROUTES = ['/', '/services', '/products', '/work', '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', '/pricing', '/packages/website-seo-growth-package', '/admin', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), ...LOCATIONS.map((l) => `/locations/${l.slug}`)];
+export const ROUTES = ['/', '/services', '/products', '/work', '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', '/pricing', '/packages/website-seo-growth-package', '/admin', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), '/locations', ...PLACES.map((l) => `/locations/${l.slug}`), ...SECTORS.map((x) => `/industries/${x.slug}`)];
 
 export default function App() {
   return (
@@ -61,7 +64,9 @@ export default function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/solutions" element={<SolutionsIndex />} />
         <Route path="/solutions/:slug" element={<SolutionPage />} />
+        <Route path="/locations" element={<LocationsIndex />} />
         <Route path="/locations/:slug" element={<LocationPage />} />
+        <Route path="/industries/:slug" element={<IndustryPage />} />
         <Route path="/pricing" element={<Pricing />} />
         <Route path="/packages/:slug" element={<Package />} />
         <Route path="/admin" element={<Admin />} />

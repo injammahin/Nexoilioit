@@ -1,0 +1,566 @@
+[
+  {
+    "slug": "fintech",
+    "name": "Fintech",
+    "icon": "fa-solid fa-building-columns",
+    "title": "Fintech Software Development Company for Secure Platforms",
+    "description": "Custom fintech software development: escrow, wallets, KYC onboarding, loan portals and admin back offices. Fixed-price proposal within 24 hours.",
+    "h1": "Fintech software development for payments, lending and digital wallets",
+    "lead": "We design and build secure fintech platforms, from escrow and wallet apps to KYC onboarding and loan portals, with audit trails, clear admin tools and a fixed-price proposal within 24 hours.",
+    "body": [
+      "Financial products live or die on trust. A customer who sees a failed transfer, a confusing balance or a slow verification step rarely comes back, and regulators expect every movement of money to be traceable. Fintech software therefore needs more than a pleasant interface: it needs a ledger that never loses a cent, role-based access for staff, clear transaction states and reporting that finance and compliance teams can actually use. Whether you are launching a wallet, an escrow service, a lending product or an internal treasury tool, the architecture decisions made in the first weeks shape how safely you can grow.",
+      "The most common mistakes we see are storing balances as a single editable number instead of an append-only ledger, building custom card handling when a licensed payment provider would carry the compliance burden, and treating KYC as an afterthought bolted on before launch. Another frequent issue is the missing back office: founders build a beautiful customer app, then discover their operations team has no way to review disputes, freeze accounts or reconcile payouts without asking a developer to run database queries.",
+      "Security and compliance are designed in from the first sprint. We integrate established payment and identity providers so card data stays within PCI DSS compliant infrastructure, add KYC and AML review queues where your licence requires them, encrypt sensitive fields, log every administrative action and apply data protection rules such as GDPR, UK GDPR or the Nigeria Data Protection Act 2023 depending on where your users are. We do not hold certifications on your behalf, but we build so your compliance advisers and auditors have what they need.",
+      "Our senior team works from a development hub in Dhaka, Bangladesh, with time-zone overlap for clients in the US, UK, Europe, Africa and the Middle East. We built Midpoint, a Nigerian escrow platform that holds funds until buyers confirm delivery. A fintech web application starts from $3,999, a mobile app from $4,799 and a SaaS MVP from $6,399, with add-ons such as online payments at $650 and roles and permissions at $700. You get milestone payments and own 100% of the code."
+    ],
+    "challenges": [
+      { "title": "Money that cannot be traced", "text": "Spreadsheets and editable balance fields make reconciliation painful and disputes hard to resolve. A double-entry ledger with immutable transaction records lets you prove exactly where every amount came from and where it went." },
+      { "title": "Slow, manual onboarding", "text": "When identity checks happen over email and shared folders, good customers abandon the signup. Automated KYC flows with document capture, provider checks and a review queue shorten approval while keeping a record for compliance." },
+      { "title": "Operations teams without tools", "text": "Support and risk staff often depend on engineers to look up transactions or reverse a payout. A proper admin back office with permissions, notes and audit logs lets them act quickly without touching the database." },
+      { "title": "Fragile payment integrations", "text": "Webhooks that fail silently, duplicated charges and unhandled refunds erode trust fast. Idempotent payment handling, retries and clear status tracking keep the customer view and the provider records in agreement." }
+    ],
+    "builds": [
+      { "title": "Escrow and wallet platforms", "text": "Hold, release and refund funds between buyers and sellers, with wallet balances backed by a ledger, transaction history and dispute handling built for social and online commerce." },
+      { "title": "KYC and onboarding flows", "text": "Step-by-step identity verification with document upload, selfie or liveness checks through a third-party provider, risk flags and a compliance review queue for manual decisions." },
+      { "title": "Loan origination portals", "text": "Online applications, document collection, eligibility rules, status tracking for applicants and an underwriting workspace where staff can score, approve or decline loans." },
+      { "title": "Admin back offices", "text": "Internal dashboards for support, finance and risk teams to search users, review transactions, freeze accounts, approve payouts and export records, with every action logged." },
+      { "title": "Payment gateway integrations", "text": "Connections to providers such as Stripe, Paystack or Flutterwave, covering checkout, subscriptions, payouts, refunds and webhook handling that survives retries and outages." },
+      { "title": "Financial reporting dashboards", "text": "Clear views of volumes, revenue, fees, failed payments and outstanding balances, with filters and exports that finance teams can hand straight to accountants." }
+    ],
+    "modules": ["Double-entry transaction ledger", "KYC document capture and review", "Wallet balances and transfers", "Escrow hold and release", "Payment provider webhooks", "Role-based staff permissions", "Audit log of admin actions", "Dispute and refund workflow", "Two-factor authentication", "Finance reports and CSV export"],
+    "compliance": ["PCI DSS (via compliant payment providers)", "KYC/AML workflows", "GDPR / UK GDPR", "Nigeria Data Protection Act 2023"],
+    "pricing": [
+      { "name": "Fintech web application", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Wallet or escrow mobile app", "price": "from $4,799", "weeks": "about 6 weeks" },
+      { "name": "Fintech SaaS MVP", "price": "from $6,399", "weeks": "about 6 weeks" }
+    ],
+    "sol": ["web-application-development", "saas-development", "custom-software-development"],
+    "work": ["midpoint"],
+    "faqs": [
+      ["How much does it cost to build a fintech app?", "A focused fintech web application starts from $3,999 and a mobile app from $4,799. Most production platforms land between $8,000 and $40,000 depending on ledger complexity, KYC, payment providers and the back office. After a free 30-minute discovery call we send a fixed-price proposal within 24 hours, so you know the full cost before any work starts."],
+      ["Do you handle PCI DSS compliance?", "We avoid storing raw card data by integrating licensed payment providers whose hosted fields and checkout pages keep card details inside their PCI DSS compliant environment. That sharply reduces your own compliance scope. We are not a certified assessor, so for formal attestation you will still work with your provider and a qualified assessor, and we supply the technical documentation they ask for."],
+      ["Which payment and KYC providers can you integrate?", "We regularly work with providers such as Stripe, Paystack and Flutterwave for payments and with established identity verification services for KYC. The right choice depends on your countries, licence and transaction types. During discovery we compare options with you, and each integration is priced openly, typically around $950 for a standard third-party connection."],
+      ["How long does a fintech MVP take?", "A lean SaaS MVP usually takes about six weeks and a web application about five weeks for the base scope. Adding KYC, multiple payment providers or a detailed back office extends that. We release working builds every week on a staging link, so your team and advisers can test flows long before launch."],
+      ["Who owns the code and the customer data?", "You do. All source code, designs, infrastructure accounts and data belong to you from day one, and we hand over documentation at each milestone. We can deploy to your own cloud account so there is no dependency on us, and you are free to bring the platform in-house or to another team at any time."],
+      ["Can you maintain and scale the platform after launch?", "Yes. Care plans start at $79, $249 or $549 per month for monitoring, updates and fixes, and you can add a dedicated full-stack developer from $2,200 per month or a senior engineer from $3,400 per month. That suits fintech teams that need continuous releases as regulations, providers and products change."]
+    ],
+    "keywords": ["fintech software development company", "fintech app development", "custom fintech software", "escrow platform development", "digital wallet app development", "KYC onboarding software", "loan origination software development", "payment gateway integration services", "how much does a fintech app cost"]
+  },
+  {
+    "slug": "healthcare",
+    "name": "Healthcare",
+    "icon": "fa-solid fa-heart-pulse",
+    "title": "Healthcare Software Development for Clinics and Providers",
+    "description": "Custom healthcare software: patient portals, booking, telehealth, training platforms and clinic dashboards built with privacy first. Get a free estimate.",
+    "h1": "Healthcare software development for clinics, providers and health training",
+    "lead": "Patient portals, appointment booking, telehealth and training platforms designed around privacy, accessibility and the daily reality of busy clinical staff.",
+    "body": [
+      "Healthcare organisations run on schedules, forms and follow-ups. Front desks juggle phone bookings, clinicians re-enter the same patient details into several systems, and patients wait days for answers that a well-built portal could give instantly. Good healthcare software reduces that friction: online booking that respects provider availability, intake forms that arrive before the visit, reminders that cut no-shows and secure messaging that keeps conversations out of personal inboxes. It also has to be simple enough for an older patient on a small phone and fast enough for a nurse between appointments.",
+      "Projects in this sector often stumble because privacy is treated as a checkbox. Teams pick hosting or form tools that will not sign a business associate agreement, send appointment details in plain email, or collect far more personal data than the service needs. Another trap is ignoring how staff actually work: a portal that adds clicks to every visit will be quietly abandoned, no matter how modern it looks. We start by mapping the real workflow at reception, in the consulting room and in billing before designing screens.",
+      "For US patient data we design to HIPAA expectations: encryption in transit and at rest, role-based access, audit logging, minimum necessary data and vendors that will sign business associate agreements. For UK and European users we apply UK GDPR or GDPR, treating health data as a special category. We build to WCAG 2.2 so patients with visual or motor impairments can book and read results. We are not a certified body, so your privacy officer or legal adviser should confirm the final configuration.",
+      "We also build for health education. Ascent Training Center, a New York CNA and home-health training school, came to us for an enrolment-driven website. A clinic booking website starts from $1,199 with online booking added for $900, a patient portal or internal web application from $3,999 and a healthcare mobile app from $4,799. Training providers needing courses, quizzes and certificates can start an LMS from $6,399. Every engagement comes with a fixed-price proposal, milestone payments and full code ownership."
+    ],
+    "challenges": [
+      { "title": "Phone-only appointment booking", "text": "Reception staff spend hours on calls that could be self-service. Online booking linked to provider calendars, with confirmations and reminders, frees the front desk and reduces missed appointments without losing control over the schedule." },
+      { "title": "Paper and PDF intake forms", "text": "Patients fill forms in the waiting room and staff retype them later, creating errors. Secure digital intake collected before the visit puts accurate history, consent and insurance details in front of clinicians on time." },
+      { "title": "Sensitive data in the wrong tools", "text": "Health details shared through ordinary email, chat apps or form builders create real privacy risk. Purpose-built portals keep messages, documents and results inside access-controlled systems with logs of who viewed what." },
+      { "title": "Training and compliance tracking", "text": "Care providers and training schools must prove staff completed required courses. A learning platform with enrolment, progress tracking and certificates replaces scattered spreadsheets and makes renewals and audits far easier." }
+    ],
+    "builds": [
+      { "title": "Patient portals", "text": "Secure areas where patients update details, complete intake forms, view appointments, download documents and message the practice, with access controls and activity logs behind every screen." },
+      { "title": "Appointment booking systems", "text": "Real-time availability across providers and locations, service types with durations, deposits where needed, automated reminders and an admin calendar for reception staff." },
+      { "title": "Telehealth integrations", "text": "Video consultation flows built on established video providers, with pre-visit checks, waiting rooms and post-visit notes tied to the patient record." },
+      { "title": "Clinic operations dashboards", "text": "Internal tools that show bookings, no-show rates, referral sources and staff utilisation, helping managers plan capacity without exporting data into spreadsheets every week." },
+      { "title": "Healthcare training LMS", "text": "Course catalogues, enrolment, video lessons, quizzes, skills checklists and certificates for CNA schools, home-care agencies and continuing education providers." },
+      { "title": "Clinic and practice websites", "text": "Fast, accessible websites that explain services, show provider profiles and insurance details, rank for local searches and turn visitors into booked appointments." }
+    ],
+    "modules": ["Online appointment booking", "Digital intake and consent forms", "Secure patient messaging", "Document and result uploads", "SMS and email reminders", "Provider schedule management", "Role-based staff access", "Audit trail of record access", "Course enrolment and certificates"],
+    "compliance": ["HIPAA for US patient data", "GDPR / UK GDPR (health data as special category)", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "Clinic website with booking", "price": "from $2,099", "weeks": "2 to 3 weeks" },
+      { "name": "Patient portal web application", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Healthcare training LMS", "price": "from $6,399", "weeks": "scoped on a discovery call" }
+    ],
+    "sol": ["web-application-development", "website-development", "lms-development"],
+    "work": ["ascent"],
+    "faqs": [
+      ["Is your healthcare software HIPAA compliant?", "Compliance depends on how the whole system is configured and operated, not on code alone. We build to HIPAA expectations with encryption, access controls, audit logs and hosting or vendors willing to sign business associate agreements. We are not a certifying body, so your compliance officer should review the final setup, and we provide the technical documentation they need."],
+      ["How much does a patient portal cost?", "A patient portal is a web application and starts from $3,999 for a focused base scope. Adding user accounts, roles and permissions, document uploads and integrations raises the price, and most portals fall between $6,000 and $25,000. You receive a fixed-price proposal within 24 hours of a free discovery call, with milestones tied to working features."],
+      ["Can you integrate with our EHR or practice management system?", "Often, yes, if the system offers an API or standard data exchange. We review the vendor documentation during discovery and tell you honestly what is possible, whether that is two-way sync of appointments or a simpler export. Standard integrations are typically priced around $950 each, with complex clinical systems scoped individually."],
+      ["How long does it take to build a clinic booking system?", "A clinic website with online booking usually takes two to three weeks. A custom booking and patient portal application takes around five weeks for the base scope, longer if you need multiple locations, deposits or EHR integration. You see progress every week on a staging link that your reception team can test."],
+      ["Do you build accessible healthcare websites?", "Yes. Patients include older adults and people with disabilities, so we design to WCAG 2.2 guidelines with readable type, strong colour contrast, keyboard navigation, screen reader labels and clear forms. Accessibility also tends to improve conversions and SEO, which helps every practice that depends on new patient bookings."],
+      ["What happens after the software launches?", "We stay available. Care plans at $79, $249 or $549 per month cover security updates, monitoring, backups and fixes. If you plan new features such as telehealth or reporting, you can add a dedicated developer from $2,200 per month. You own the code, so you are never locked into working with us."]
+    ],
+    "keywords": ["healthcare software development company", "healthcare app development", "custom healthcare software", "patient portal development", "clinic appointment booking software", "HIPAA compliant web app development", "telehealth app development", "medical training LMS development"]
+  },
+  {
+    "slug": "education",
+    "name": "Education & E-learning",
+    "icon": "fa-solid fa-graduation-cap",
+    "title": "Education Software Development and Custom LMS Platforms",
+    "description": "Custom LMS, student portals, tutoring booking and school management software for schools, academies and course creators. Fixed-price proposal in 24 hours.",
+    "h1": "Education software and e-learning platforms built around how people learn",
+    "lead": "Learning management systems, student and parent portals, tutoring booking and school admin tools for online schools, academies, training providers and course creators.",
+    "body": [
+      "Education businesses rarely fail because of their teaching. They struggle when enrolment is manual, parents cannot see progress, teachers grade in three different tools and students lose motivation in a generic course player. Purpose-built education software brings those pieces together: a catalogue that sells courses, a learning area that adapts to age and level, grading and feedback for teachers, dashboards for administrators and visibility for families. Off-the-shelf platforms cover the basics, but once you need custom roles, divisions or promotion rules, a tailored system usually costs less than fighting a plugin stack.",
+      "We often meet schools that outgrew a patchwork of a website builder, a video host, a form tool and a spreadsheet of grades. Data drifts out of sync, logins multiply and nobody trusts the reports. The other common pitfall is building for administrators only, so students and teachers face clumsy screens on their phones. Good e-learning design starts with each role, from a seven-year-old who needs voice support to a senior student taking notes, and works backwards to the data model.",
+      "Student data deserves careful handling. For US institutions we design with FERPA in mind for education records and COPPA where children under 13 use the platform, collecting only what is needed and limiting who sees it. European and UK users are covered by GDPR or UK GDPR. We build to WCAG 2.2 so learners with disabilities can take part fully. Your institution remains responsible for its policies, and we document how the system supports them.",
+      "Our education work includes Virtual University of Yahweh, a cradle-to-career online school with tailored experiences for admins, teachers, students and parents plus an AI course assistant, Monty Tutor, a premium US tutoring brand with online booking, and Flexible Learning, a Texas childcare website with tour scheduling. A school or tutoring website starts from $1,199, booking adds $900, and a custom LMS starts from $6,399, typically ranging up to $32,000 for multi-role platforms. Add an AI chatbot module for $1,450."
+    ],
+    "challenges": [
+      { "title": "Enrolment buried in paperwork", "text": "Applications by email and payments by bank transfer slow every intake. Online enrolment with forms, document upload, fees and automatic class placement lets families sign up in minutes and gives staff a clean record." },
+      { "title": "No single view of progress", "text": "When grades, attendance and assignments live in separate tools, nobody sees the whole picture. A unified LMS shows teachers, parents and administrators the same accurate data, filtered to what each role should see." },
+      { "title": "Generic learning experiences", "text": "One-size course players bore younger learners and frustrate advanced ones. Custom platforms can adapt by level with voice support, rewards, notes or quizzes, which keeps students engaged and improves completion." },
+      { "title": "Scheduling tutors and sessions", "text": "Tutoring and coaching businesses lose bookings to back-and-forth messages. Online booking with packages, availability, payments and reminders fills calendars without an administrator chasing every lesson." }
+    ],
+    "builds": [
+      { "title": "Custom learning management systems", "text": "Courses, lessons, quizzes, assignments and certificates with roles for admins, teachers, students and parents, plus promotion rules and progress tracking tailored to your structure." },
+      { "title": "Student and parent portals", "text": "Secure areas where families check grades, attendance, timetables and announcements, message teachers and pay fees, all from a phone." },
+      { "title": "Tutoring and class booking", "text": "Packages, tutor availability, online payment, rescheduling and reminders for tutoring companies, music schools and coaching academies." },
+      { "title": "Course selling platforms", "text": "Storefronts for online courses with previews, bundles, subscriptions, coupons and a clean learning area that keeps buyers coming back." },
+      { "title": "AI course assistants", "text": "Chat assistants trained on your course material that answer student questions, suggest revision and help teachers draft quizzes, with guardrails suited to the age group." },
+      { "title": "School and childcare websites", "text": "Fast, trustworthy websites with programmes, fees, staff profiles and tour scheduling that turn local searches into enquiries and enrolments." }
+    ],
+    "modules": ["Course and lesson builder", "Quizzes and auto-grading", "Assignments and teacher feedback", "Parent progress monitoring", "Online enrolment and fees", "Certificates on completion", "Tutor booking and packages", "Rewards and progress badges", "AI study assistant"],
+    "compliance": ["FERPA for US student records", "COPPA for users under 13 in the US", "GDPR / UK GDPR", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "School or tutoring website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Tutoring booking web app", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Custom LMS platform", "price": "from $6,399", "weeks": "about 6 weeks for an MVP" }
+    ],
+    "sol": ["lms-development", "website-development", "ai-automation"],
+    "work": ["vuy", "monty-tutor", "flexible-learning"],
+    "faqs": [
+      ["How much does a custom LMS cost?", "A custom LMS starts from $6,399 for a focused base scope and typically ranges up to $32,000 for platforms with several roles, divisions, parent access and AI features. The price depends on how many user types, content formats and integrations you need. We send a fixed-price proposal within 24 hours of a free discovery call."],
+      ["Should we use Moodle or a custom-built LMS?", "Open-source platforms suit standard course delivery and tight budgets. A custom LMS makes sense when you need unique roles, promotion rules, branded experiences for different ages or deep integration with billing and admissions. On the discovery call we will tell you honestly which route fits, even if it means a smaller project."],
+      ["Can parents and teachers have separate dashboards?", "Yes. We design each role separately, so administrators manage divisions and enrolments, teachers grade and run classes, students learn and track progress, and parents monitor results in real time. Roles and permissions are a standard part of our education builds and keep each person focused on what matters to them."],
+      ["Is student data protected?", "We apply least-privilege access, encryption, audit logs and careful data minimisation. For US schools we design with FERPA and, where young children use the platform, COPPA in mind. For UK and EU users we follow GDPR or UK GDPR. Your institution sets its policies, and we document how the system supports them."],
+      ["Can you add AI to our learning platform?", "Yes. We can add an AI course assistant that answers questions from your own material, helps students revise and supports teachers with quiz drafts. An AI chatbot module costs $1,450 and broader AI features $2,000. We add guardrails appropriate to the age group and keep content under your control."],
+      ["How long does it take to launch an e-learning platform?", "A school or tutoring website takes two to three weeks. A booking web app takes around five weeks, and an LMS MVP around six weeks for the base scope. Larger multi-role platforms are delivered in milestones, so you can open enrolment with core features while advanced modules follow."]
+    ],
+    "keywords": ["education software development company", "custom LMS development", "e-learning platform development", "school management software development", "edtech app development", "tutoring booking system", "online course platform development", "student portal development"]
+  },
+  {
+    "slug": "ecommerce-retail",
+    "name": "E-commerce & Retail",
+    "icon": "fa-solid fa-bag-shopping",
+    "title": "E-commerce Development Company for Retail Brands and Stores",
+    "description": "Custom e-commerce development for retailers: fast storefronts, product catalogues, checkout, inventory sync and marketplaces. E-commerce sites from $1,599.",
+    "h1": "E-commerce and retail software that turns browsers into buyers",
+    "lead": "Fast storefronts, shoppable catalogues, booking for in-store services, inventory tools and marketplaces for retail brands that want to sell more online.",
+    "body": [
+      "Online shoppers decide in seconds. A slow product page, an awkward size guide or a checkout that asks for an account before payment loses sales that ads already paid for. Retail software has to do three things well: present products beautifully on a phone, make buying effortless and keep stock, orders and fulfilment accurate behind the scenes. For many retailers the storefront is only half the system; in-store measure bookings, click-and-collect, wholesale pricing and returns all need to connect to the same product and customer data.",
+      "The pitfalls are familiar. Stores stack plugins until pages crawl, themes look like every competitor, product data is copied by hand between the shop and the warehouse, and SEO is forgotten until traffic stalls. We also see retailers paying monthly fees for apps that duplicate each other. A well-planned build keeps the theme light, uses structured product data that search engines understand and connects inventory once, so a sale online immediately reduces stock everywhere else.",
+      "Payments run through established providers such as Stripe, PayPal or Shopify Payments, keeping card data inside their PCI DSS compliant environment. We set up consent and privacy handling for GDPR, UK GDPR or the Australian Privacy Act 1988 as relevant, plus clear returns and terms pages. Accessibility to WCAG 2.2 widens your audience and reduces legal risk in markets where it is enforced. We never promise guaranteed rankings, but every store ships with technical SEO and structured data.",
+      "Our retail work includes Mega Carpets, a Melbourne flooring retailer storefront with product ranges, in-home measure booking and a shoppable catalogue, and Keshoriya, a boutique fashion store with editorial product pages and a frictionless checkout. E-commerce sites start from $1,599 and usually take about three weeks for the base scope, with typical builds ranging up to $12,000. Booking adds $900, a marketplace module $2,400, multi-language $700 and an iOS and Android app $4,800."
+    ],
+    "challenges": [
+      { "title": "Slow, plugin-heavy stores", "text": "Every extra app and script adds weight, and shoppers on mobile data leave before the page loads. A lean, custom-tuned storefront with optimised images and minimal scripts loads quickly and converts more of your traffic." },
+      { "title": "Stock that never matches", "text": "Selling an item that is already gone online or in store damages reviews and wastes staff time. Inventory sync between the shop, warehouse and point of sale keeps availability accurate on every channel." },
+      { "title": "Generic product pages", "text": "Templates that look like every competitor give shoppers no reason to choose you. Editorial product pages with strong photography, clear specifications and honest reviews build confidence and justify your prices." },
+      { "title": "Offline services left out", "text": "Retailers offering measuring, fitting or consultations often still take bookings by phone. Online booking tied to the product catalogue captures those leads at the moment of interest and fills staff calendars." }
+    ],
+    "builds": [
+      { "title": "Custom storefronts", "text": "Shopify, WooCommerce or headless storefronts with distinctive design, fast product listing pages, filters, search and a checkout tuned to reduce abandonment." },
+      { "title": "Product catalogues and configurators", "text": "Structured catalogues with variants, ranges and specifications, plus configurators for made-to-measure products such as flooring, furniture or apparel." },
+      { "title": "In-store service booking", "text": "Book measure-and-quote visits, fittings or consultations directly from product pages, with staff calendars, reminders and lead details sent to your team." },
+      { "title": "Inventory and order tools", "text": "Dashboards and integrations that sync stock, route orders to fulfilment, manage returns and show sales by product, channel and location." },
+      { "title": "Multi-vendor marketplaces", "text": "Seller onboarding, commission rules, split payouts, product approval and vendor dashboards for retailers that want to host other brands." },
+      { "title": "Shopping mobile apps", "text": "iOS and Android apps with saved carts, wishlists, push notifications and loyalty features that bring repeat customers back without paid ads." }
+    ],
+    "modules": ["Product variants and filters", "Fast one-page checkout", "Coupons and gift cards", "Inventory sync", "Abandoned cart emails", "Reviews and ratings", "In-store booking", "Multi-currency and language", "Product structured data", "Sales and order dashboard"],
+    "compliance": ["PCI DSS (via compliant payment providers)", "GDPR / UK GDPR", "Privacy Act 1988 (Australia)", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "E-commerce store", "price": "from $1,599", "weeks": "about 3 weeks" },
+      { "name": "Store with in-store booking", "price": "from $2,499", "weeks": "3 to 4 weeks" },
+      { "name": "Multi-vendor marketplace", "price": "from $3,999", "weeks": "4 to 5 weeks" }
+    ],
+    "sol": ["ecommerce-development", "website-development", "custom-software-development"],
+    "work": ["mega-carpets", "keshoriya"],
+    "faqs": [
+      ["How much does an e-commerce website cost?", "Our e-commerce builds start from $1,599 for a base scope, which usually takes about three weeks. Most retail stores land between $1,599 and $12,000 depending on product count, custom design, integrations and features such as booking, subscriptions or multi-currency. You get a fixed-price proposal within 24 hours of a free discovery call."],
+      ["Shopify, WooCommerce or a custom store?", "Shopify suits most retailers that want reliable hosting and simple management. WooCommerce gives more control and no platform transaction fees on some gateways. A custom or headless build fits complex catalogues, configurators or marketplaces. We recommend the option that matches your products and team, not the one that is most expensive."],
+      ["Can you migrate our existing store without losing SEO?", "Yes. We map every existing product, category and page URL to its new address, set up permanent redirects, carry over titles and descriptions and keep structured data in place. Migration still carries some short-term ranking fluctuation, so we monitor Search Console after launch and fix issues quickly. We never guarantee rankings."],
+      ["Can our store connect to our POS or warehouse system?", "Usually. Most modern point-of-sale, ERP and fulfilment tools offer APIs, and we connect them so stock and orders stay in sync. A standard integration is around $950. If you need a fuller back office, our ERP builds start from $7,999 with three modules included."],
+      ["Do you build marketplaces with multiple sellers?", "Yes. A marketplace module costs $2,400 on top of the base build and covers seller onboarding, product approval, commissions and vendor dashboards. Split payouts run through providers such as Stripe Connect, which handles seller verification and keeps payments compliant."],
+      ["Will my online store be fast on mobile?", "Speed is a core part of every build. We compress and serve modern image formats, limit third-party scripts, lazy-load below-the-fold content and test on mid-range phones over slow connections. Faster stores tend to convert better and give search engines a better page experience."]
+    ],
+    "keywords": ["ecommerce development company", "custom ecommerce website development", "retail software development", "Shopify store development", "WooCommerce development services", "multi-vendor marketplace development", "ecommerce app development", "how much does an ecommerce website cost"]
+  },
+  {
+    "slug": "real-estate",
+    "name": "Real Estate & Mortgage",
+    "icon": "fa-solid fa-house",
+    "title": "Real Estate Software Development for Agencies and Brokers",
+    "description": "Custom real estate and mortgage software: property listing sites, broker lead portals, CRM tools and tenant apps. Fixed-price proposal within 24 hours.",
+    "h1": "Real estate and mortgage software that captures and converts leads",
+    "lead": "Property listing websites, mortgage pre-approval flows, agent CRMs and tenant portals for agencies, brokers, developers and property managers.",
+    "body": [
+      "Property is a lead business. Buyers, sellers, renters and borrowers start online, compare several agents or lenders in an evening and contact whoever answers their question first. Real estate software has to capture that intent: searchable listings with honest photos and maps, mortgage calculators and pre-approval forms that feel quick, and automatic routing so every enquiry lands with the right agent in minutes. Behind the scenes, agencies and brokers need a simple pipeline to follow up, track documents and see which channels bring closed deals.",
+      "The biggest pitfalls are slow listing sites that rely on heavy embedded portals, lead forms that send emails nobody tracks, and brokers who lose prospects because licensing details and disclosures are hard to find. Many agencies also pay for several overlapping tools, a website builder, a CRM, a listing plugin and an email platform, that never share data. A well-designed system keeps listing data in one place, publishes it quickly and ties every lead back to its source.",
+      "Mortgage and lending sites carry extra obligations. In the US, brokers typically display NMLS and state licensing information, equal housing language and accurate disclosures, and fair lending rules apply to how products are advertised. Applications collect sensitive financial data, so we use encrypted forms, secure document upload and limited staff access, and follow GDPR, UK GDPR or CCPA/CPRA where relevant. Your compliance adviser confirms the wording; we make sure the site presents it clearly.",
+      "We built the Greg Deskin site for a California mortgage broker, a lead-focused website with pre-approval flows, loan guides and compliance-ready licensing details. A real estate or mortgage website starts from $1,199 and usually takes two to three weeks. A listing portal or agent CRM is a web application from $3,999, and a tenant or buyer mobile app from $4,799. Our $1,899 Launch & Grow Package adds full SEO setup and two months of managed social media for agents who need visibility fast."
+    ],
+    "challenges": [
+      { "title": "Leads that go cold", "text": "Enquiries that sit in a shared inbox for hours often go to a faster competitor. Instant routing, notifications and a simple follow-up pipeline make sure every buyer or borrower hears back while they are still interested." },
+      { "title": "Clunky listing search", "text": "Slow, embedded listing widgets frustrate buyers on phones and give search engines little to index. Native listing pages with filters, maps and fast images rank better and keep visitors browsing longer." },
+      { "title": "Hidden licensing and disclosures", "text": "Mortgage borrowers and regulators expect licensing numbers and disclosures to be easy to find. Building them into templates keeps every page consistent and saves brokers from manual edits each time products change." },
+      { "title": "Manual tenant and owner admin", "text": "Property managers chasing rent, maintenance requests and documents by phone waste hours weekly. Tenant and owner portals put requests, payments and statements online with a clear history." }
+    ],
+    "builds": [
+      { "title": "Property listing websites", "text": "Searchable listings with filters, maps, galleries, virtual tours and saved searches, plus agent profiles and enquiry forms tied to each property." },
+      { "title": "Mortgage broker lead sites", "text": "Pre-approval and quote request flows, rate and affordability calculators, loan program guides and licensing details presented clearly for borrowers." },
+      { "title": "Agent and broker CRMs", "text": "Lead pipelines, task reminders, document checklists and source reporting built around how your team actually follows up and closes." },
+      { "title": "Tenant and owner portals", "text": "Rent payment, maintenance requests with photos, lease documents and owner statements for property management companies." },
+      { "title": "New development sales sites", "text": "Interactive floor plans, unit availability, reservation enquiries and progress updates for developers marketing off-plan projects." },
+      { "title": "Listing feed integrations", "text": "Connections to listing feeds, MLS data providers where you have access, and portals, so properties publish once and update everywhere." }
+    ],
+    "modules": ["Property search and map view", "Mortgage and affordability calculator", "Pre-approval application form", "Lead routing to agents", "Saved searches and alerts", "Secure document upload", "Agent profile pages", "Tenant maintenance requests", "Licensing and disclosure blocks"],
+    "compliance": ["Fair lending and equal housing disclosures (US)", "CCPA/CPRA for California consumers", "GDPR / UK GDPR", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "Agent or broker website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Launch & Grow Package with SEO", "price": "$1,899", "weeks": "live in 28 days" },
+      { "name": "Listing portal or agent CRM", "price": "from $3,999", "weeks": "about 5 weeks" }
+    ],
+    "sol": ["website-development", "web-application-development", "custom-software-development"],
+    "work": ["greg-deskin"],
+    "faqs": [
+      ["How much does a real estate website cost?", "A professional agent, agency or broker website starts from $1,199 and usually takes two to three weeks. Listing search, maps, calculators and CRM integration add to the scope, and most projects fall between $1,199 and $6,500. A full listing portal or custom CRM is a web application starting from $3,999."],
+      ["Can you show MLS listings on our website?", "Yes, where you have the right access. MLS data is licensed through your board or a data provider, and each has its own display rules. Once you have approval we integrate the feed, apply the required attribution and refresh rules, and build fast native listing pages instead of a slow embedded widget. Integrations are typically around $950."],
+      ["Do you build mortgage pre-approval forms?", "Yes. We design multi-step applications that feel quick for borrowers, collect income, property and contact details securely and send them to your loan officers or CRM. Licensing information and disclosures are built into the templates. Your compliance team approves the final wording before launch."],
+      ["Can you build a tenant portal for property management?", "Yes. Tenant and owner portals typically include online rent payment through a compliant provider, maintenance requests with photos, lease documents and owner statements. These are web applications starting from $3,999, with online payments at $650 and user accounts at $500 added as needed."],
+      ["Will my property website rank on Google?", "Every site ships with technical SEO, structured data, fast load times and location pages planned around how buyers search. Rankings depend on competition and ongoing content, so we never guarantee positions. Our $1,899 Launch & Grow Package includes full SEO setup and managed social media to build visibility faster."],
+      ["Who owns the website and lead data?", "You do. The code, content, domain, analytics and every lead collected belong to you. We hand over all accounts and documentation, and you can host the site wherever you like. If you want ongoing help, care plans start at $79 per month."]
+    ],
+    "keywords": ["real estate software development company", "real estate website development", "mortgage broker website design", "property listing website development", "real estate CRM development", "property management portal development", "real estate app development", "custom real estate software"]
+  },
+  {
+    "slug": "logistics",
+    "name": "Logistics & Transport",
+    "icon": "fa-solid fa-truck",
+    "title": "Logistics Software Development for Fleets and Freight Firms",
+    "description": "Custom logistics software: shipment tracking, dispatch, driver apps, warehouse tools and customer portals for transport and freight companies. Get an estimate.",
+    "h1": "Logistics and transport software for dispatch, tracking and delivery",
+    "lead": "Shipment tracking portals, dispatch boards, driver apps, warehouse tools and route analytics for couriers, freight forwarders, fleets and 3PL providers.",
+    "body": [
+      "Logistics runs on timing and visibility. Customers want to know where their shipment is without calling, dispatchers need to see every vehicle and job on one board, drivers need clear instructions on a phone that works with a weak signal, and managers want to know which routes and clients actually make money. Many operators still coordinate through phone calls, group chats and spreadsheets that break as soon as volume grows. Custom logistics software replaces that guesswork with one live source of truth.",
+      "Typical pitfalls include buying a large transport management suite that forces your team into someone else's workflow, building tracking pages that update only when a driver remembers to call in, and ignoring offline use in areas with poor coverage. Integrations are another weak point: carrier APIs, accounting software and customer systems must exchange data reliably, or staff end up re-keying the same job three times. We design around your real operations, then automate the steps that waste the most hours.",
+      "Logistics systems handle personal data such as recipient addresses, phone numbers and driver locations, so we apply GDPR, UK GDPR or other local privacy laws, restrict who can see live locations and keep location history only as long as you need it. Proof-of-delivery photos and signatures are stored securely with timestamps. Where your operation must follow driving-hours or customs rules, we build records that support those obligations, while your compliance team keeps ownership of the rules themselves.",
+      "We bring experience from real-time systems such as TrafficFlow 3D, an interactive browser-based traffic simulation with live vehicles, signals and congestion analytics. A customer tracking portal or dispatch dashboard is a web application from $3,999, a driver app for iOS and Android from $4,799, and a broader operations ERP with three modules from $7,999, extra modules around $1,750 each. AI automation for tasks like reading delivery documents starts from $2,399. Every quote is fixed-price with milestone payments."
+    ],
+    "challenges": [
+      { "title": "Where is my shipment calls", "text": "Support teams lose hours answering status questions that a tracking page could answer. Live tracking links with milestones and notifications keep customers informed and free your staff for real exceptions." },
+      { "title": "Dispatch on whiteboards and chats", "text": "Assigning jobs through calls and messaging apps causes missed pickups and double bookings. A visual dispatch board shows drivers, vehicles and jobs together and pushes changes straight to the driver app." },
+      { "title": "Disputed deliveries", "text": "Without proof, a customer claiming non-delivery becomes a costly argument. Driver apps capturing photos, signatures, timestamps and GPS location at drop-off resolve disputes in minutes." },
+      { "title": "Data scattered across systems", "text": "Jobs, invoices and carrier updates living in separate tools means re-keying and errors. Integrations with carriers, accounting and customer systems move data automatically and keep billing accurate." }
+    ],
+    "builds": [
+      { "title": "Shipment tracking portals", "text": "Branded tracking pages and customer accounts showing shipment milestones, ETAs, documents and proof of delivery, with email or SMS notifications at each stage." },
+      { "title": "Dispatch and job management", "text": "Drag-and-drop dispatch boards for assigning jobs to drivers and vehicles, with status updates, priorities and exception alerts for the operations team." },
+      { "title": "Driver mobile apps", "text": "Job lists, navigation hand-off, offline mode, barcode scanning, photos and signatures for proof of delivery on iOS and Android." },
+      { "title": "Warehouse and inventory tools", "text": "Receiving, put-away, picking and stock counts with barcode support and live stock levels for 3PL and distribution teams." },
+      { "title": "Quote and booking portals", "text": "Online freight quotes based on your rate rules, booking forms, document uploads and invoices for shippers who prefer self-service." },
+      { "title": "Fleet and route analytics", "text": "Dashboards showing on-time rates, job profitability, vehicle utilisation and delays by route, client or driver, built from your own operational data." }
+    ],
+    "modules": ["Live shipment tracking", "Dispatch board", "Driver app with offline mode", "Proof of delivery capture", "Barcode scanning", "Freight quote calculator", "Customer notifications", "Carrier API integrations", "Route and delay analytics", "Invoicing export"],
+    "compliance": ["GDPR / UK GDPR for recipient and driver data", "Location data minimisation and retention rules", "WCAG 2.2 accessibility for customer portals"],
+    "pricing": [
+      { "name": "Tracking portal or dispatch web app", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Driver app for iOS and Android", "price": "from $4,799", "weeks": "about 6 weeks" },
+      { "name": "Logistics operations ERP", "price": "from $7,999", "weeks": "about 8 weeks" }
+    ],
+    "sol": ["custom-software-development", "erp-development", "web-application-development"],
+    "work": ["trafficflow-3d"],
+    "faqs": [
+      ["How much does custom logistics software cost?", "A focused tracking portal or dispatch web application starts from $3,999, a driver mobile app from $4,799 and an operations ERP from $7,999 with three modules. Most logistics platforms fall between $8,000 and $40,000 depending on integrations, apps and reporting. We send a fixed-price proposal within 24 hours of a free discovery call."],
+      ["Can the driver app work without mobile signal?", "Yes. We build offline-first driver apps that store jobs, photos and signatures on the device and sync automatically when the connection returns. Drivers can complete deliveries in basements, rural roads or warehouses with no signal, and dispatch sees the updates as soon as the phone reconnects."],
+      ["Can you integrate with carriers and our accounting software?", "In most cases. Many carriers, telematics providers and accounting tools such as Xero or QuickBooks offer APIs. We review the documentation during discovery, confirm what data can flow each way and price each integration openly, typically around $950 for a standard connection."],
+      ["Should we buy a TMS or build custom?", "If a standard transport management system fits your operation with minor changes, buying is often cheaper. Custom software makes sense when your workflow is a competitive advantage, when you need a branded customer experience or when off-the-shelf tools force costly workarounds. We give an honest recommendation on the first call."],
+      ["How do you handle driver location privacy?", "We collect location only while drivers are on shift or on a job, restrict live maps to staff who need them and keep history for a defined period. This follows data protection principles under GDPR, UK GDPR and similar laws. Your policies decide the details, and we configure the system to match."],
+      ["How long does it take to build a tracking and dispatch system?", "A tracking portal or dispatch web application takes about five weeks for the base scope, and a driver app about six weeks. A combined platform is usually delivered in milestones so your team can start using dispatch while tracking, analytics and integrations follow."]
+    ],
+    "keywords": ["logistics software development company", "transport management software development", "custom logistics software", "shipment tracking software development", "delivery driver app development", "dispatch software development", "warehouse management software development", "fleet management app development"]
+  },
+  {
+    "slug": "manufacturing",
+    "name": "Manufacturing",
+    "icon": "fa-solid fa-industry",
+    "title": "Manufacturing Software Development and Custom ERP Systems",
+    "description": "Custom manufacturing software: ERP, production planning, inventory, quality tracking, dealer portals and B2B catalogues. ERP builds from $7,999. Get a quote.",
+    "h1": "Manufacturing software that connects the shop floor to the office",
+    "lead": "Custom ERP modules, production planning, inventory and quality tracking, dealer portals and technical B2B websites for manufacturers of every size.",
+    "body": [
+      "Manufacturers carry a lot of operational knowledge in spreadsheets and in people's heads. Production schedules live on a whiteboard, material stock is counted by hand, quality checks are recorded on paper and sales quotes depend on one estimator who knows the pricing rules. That works until orders grow, a key person goes on leave or a customer asks for traceability. Manufacturing software captures that knowledge in a system: what to make, with which materials, on which line, checked by whom and shipped when.",
+      "Large ERP suites promise everything but often take a year to implement and leave small and mid-size manufacturers paying for modules they never use. The opposite mistake is building disconnected tools, a quoting spreadsheet here, an inventory app there, that never agree. We usually recommend a modular custom ERP that starts with the two or three processes causing the most pain, then grows. Shop-floor screens must be simple enough to use with gloves on a tablet, or data will not be entered.",
+      "Compliance in manufacturing is mostly about records. Many manufacturers work to ISO 9001 quality management or sector standards that expect documented procedures, batch traceability and controlled changes. We build software that supports those records with audit trails, versioned documents and lot tracking, while certification remains between you and your registrar. Customer and employee data follows GDPR, UK GDPR or local privacy law, and access is limited by role so pricing and recipes stay confidential.",
+      "Our B2B experience includes Fluidstream, a Canadian technical platform presenting patented multiphase compression technology with case studies and results. A technical B2B website starts from $1,199, a dealer portal or quoting web app from $3,999 and a custom manufacturing ERP from $7,999 with three modules included, around $1,750 for each extra module such as quality or maintenance. AI automation for reading purchase orders or forecasting demand starts from $2,399. Proposals are fixed-price, delivered within 24 hours of a discovery call."
+    ],
+    "challenges": [
+      { "title": "Planning on spreadsheets", "text": "Production plans in shared spreadsheets break when two people edit them or an order changes. A planning module showing capacity, jobs and material needs keeps the whole team working from one current schedule." },
+      { "title": "Unknown stock levels", "text": "Running out of a component halts a line, while overstock ties up cash. Inventory tracking with reorder points, bills of materials and barcode counts keeps materials available without hoarding them." },
+      { "title": "Paper quality records", "text": "Paper checklists get lost and make traceability slow when a customer reports a defect. Digital inspections linked to batches and lots let you trace any product back to its materials and operators quickly." },
+      { "title": "Slow, inconsistent quoting", "text": "When only one estimator understands the pricing rules, quotes are slow and vary. A configurable quoting tool applies your rules consistently and lets sales or dealers produce accurate quotes in minutes." }
+    ],
+    "builds": [
+      { "title": "Custom manufacturing ERP", "text": "Modular systems covering orders, production, inventory, purchasing and invoicing, built around your processes and extended one module at a time." },
+      { "title": "Production planning boards", "text": "Visual schedules for lines and work centres, job priorities, capacity checks and material availability, with tablet screens for the shop floor." },
+      { "title": "Inventory and BOM management", "text": "Bills of materials, stock locations, reorder alerts, barcode receiving and cycle counts that keep purchasing and production aligned." },
+      { "title": "Quality and traceability tools", "text": "Digital inspection checklists, non-conformance reports, corrective actions and batch or lot traceability linked to orders and suppliers." },
+      { "title": "Dealer and distributor portals", "text": "Product configurators, price lists by tier, order placement, order status and downloadable documentation for your sales network." },
+      { "title": "Technical B2B websites", "text": "Product and capability pages, specification sheets, case studies and RFQ forms that help engineers and buyers understand and request your products." }
+    ],
+    "modules": ["Sales orders and quoting", "Production scheduling", "Bills of materials", "Inventory and stock locations", "Purchasing and suppliers", "Quality inspections", "Batch and lot traceability", "Maintenance scheduling", "Shop-floor tablet screens", "Production reports"],
+    "compliance": ["Supports ISO 9001 quality records (certification via your registrar)", "GDPR / UK GDPR", "Role-based access for confidential pricing and specifications"],
+    "pricing": [
+      { "name": "Technical B2B website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Dealer portal or quoting app", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Manufacturing ERP (3 modules)", "price": "from $7,999", "weeks": "about 8 weeks" }
+    ],
+    "sol": ["erp-development", "custom-software-development", "ai-automation"],
+    "work": ["fluidstream"],
+    "faqs": [
+      ["How much does a custom manufacturing ERP cost?", "Our custom ERP starts from $7,999 with three modules included and usually takes about eight weeks. Each additional module, such as quality, maintenance or purchasing, is around $1,750. Integrations with accounting or machines are scoped separately. You receive a fixed-price proposal within 24 hours of a free discovery call."],
+      ["Why build a custom ERP instead of buying SAP or Odoo?", "Packaged ERP suites suit companies whose processes match their standard workflows. Custom ERP makes sense when your production or quoting logic is unusual, when licence and consultant costs are climbing, or when staff resist complex screens. We can also extend an existing system instead of replacing it. We will recommend whichever path is cheaper over time."],
+      ["Can the software work on tablets on the shop floor?", "Yes. We design shop-floor screens with large touch targets, minimal typing, barcode scanning and clear status colours, so operators can log jobs, inspections and material use on tablets or rugged devices. Simple screens are what make shop-floor data accurate."],
+      ["Does your software make us ISO 9001 certified?", "No software can certify you. Certification comes from an accredited registrar auditing your quality management system. What we build supports the records ISO 9001 and similar standards expect, such as document control, inspection results, non-conformances and traceability, which can make audits easier to prepare for."],
+      ["Can you connect to our accounting system or machines?", "Accounting tools with APIs, such as Xero or QuickBooks, are straightforward to integrate, typically around $950 per integration. Machine data depends on your equipment and whether it exposes data through a controller or gateway. We assess this during discovery and tell you what is realistic."],
+      ["Can we start small and add modules later?", "Yes, and we recommend it. Most manufacturers start with the processes causing the most pain, often orders, production and inventory, then add quality, maintenance or a dealer portal once the team is using the system daily. Each new module is priced and scheduled in advance."]
+    ],
+    "keywords": ["manufacturing software development company", "custom manufacturing ERP", "manufacturing ERP development", "production planning software development", "inventory management software for manufacturers", "quality management software development", "dealer portal development", "custom software for manufacturers"]
+  },
+  {
+    "slug": "hospitality-travel",
+    "name": "Hospitality & Travel",
+    "icon": "fa-solid fa-plane",
+    "title": "Travel and Hospitality Software Development Company",
+    "description": "Custom travel and hospitality software: direct booking sites, tour reservation systems, guest apps and multilingual content for hotels and tour operators.",
+    "h1": "Hospitality and travel software that wins more direct bookings",
+    "lead": "Direct booking websites, tour and activity reservations, guest apps and multilingual content systems for hotels, resorts, restaurants, tour operators and travel agencies.",
+    "body": [
+      "Every booking that arrives through a third-party platform costs a commission, and every guest who cannot find clear prices or availability on your own site books with someone who shows them. Hospitality software is about owning that relationship: a fast, beautiful site that shows rooms, tours or tables with live availability, takes deposits securely, sends confirmations and reminders, and keeps guest data so you can welcome them back. For tour operators and agencies, it also means packaging itineraries, managing departures and handling group bookings without spreadsheets.",
+      "Common pitfalls include booking widgets that look nothing like the brand and break on phones, sites so heavy with video and imagery that they load slowly abroad, and channel managers that are never properly connected, leading to double bookings. Multilingual content is another challenge: machine-translated pages without proper language tags rarely rank and can read badly to guests. We design the booking journey first, then build the content and visuals around it.",
+      "Payments are handled by established providers so card data stays within their PCI DSS compliant environment, and we support deposits, partial payments and refunds according to your policies. Guest data is collected under GDPR, UK GDPR or the local law where your guests live, with clear consent for marketing emails. If you sell package holidays in the UK or EU, package travel rules affect how you present prices and terms; your legal adviser sets the wording and we make it clear on every page.",
+      "A hotel, restaurant or tour website starts from $1,199 and usually takes two to three weeks; online booking adds $900, multi-language $700 and online payments $650. A full tour reservation system or booking platform is a web application from $3,999, and a guest or traveller app for iOS and Android from $4,799. An AI chatbot that answers guest questions around the clock starts from $1,199. Every project includes technical SEO, a fixed-price proposal and full code ownership."
+    ],
+    "challenges": [
+      { "title": "Commission-heavy bookings", "text": "Relying on online travel agencies hands a large share of each booking to intermediaries. A fast direct booking site with clear prices and simple checkout gives guests a reason to book with you instead." },
+      { "title": "Double bookings across channels", "text": "When availability is updated manually across several platforms, overbooking is only a matter of time. Channel manager and calendar integrations keep inventory consistent everywhere you sell." },
+      { "title": "Guests in many languages", "text": "International travellers bounce from sites they cannot read comfortably. Properly structured multilingual content with correct language tags serves guests in their language and helps each version rank in local search." },
+      { "title": "Questions at all hours", "text": "Guests ask about parking, check-in times and tour pickups late at night. An AI assistant trained on your own policies answers instantly and passes complex requests to staff in the morning." }
+    ],
+    "builds": [
+      { "title": "Direct booking websites", "text": "Hotel, villa and resort sites with room galleries, live availability, rates, deposits and a booking engine integration designed to match your brand." },
+      { "title": "Tour and activity reservation systems", "text": "Departures, capacity limits, pickup points, add-ons, group pricing and guide schedules for tour operators and experience providers." },
+      { "title": "Restaurant and venue booking", "text": "Table and event reservations, set menus, deposits for large groups and reminder messages that reduce no-shows." },
+      { "title": "Guest and traveller apps", "text": "Mobile apps with itineraries, digital check-in, local guides, push notifications and in-stay requests for hotels and travel brands." },
+      { "title": "Travel agency platforms", "text": "Itinerary builders, quote and enquiry management, supplier records and customer accounts for agencies selling tailored trips." },
+      { "title": "Multilingual destination content", "text": "CMS-driven destination guides and landing pages in several languages, structured for search engines and easy for your team to update." }
+    ],
+    "modules": ["Live availability calendar", "Online deposits and payments", "Channel manager integration", "Multi-language content", "Tour capacity and pickups", "Booking reminders", "Promo codes and packages", "Guest reviews display", "AI guest assistant"],
+    "compliance": ["PCI DSS (via compliant payment providers)", "GDPR / UK GDPR for guest data", "Package travel rules for UK and EU package sellers", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "Hotel or tour website with booking", "price": "from $2,099", "weeks": "2 to 3 weeks" },
+      { "name": "Tour reservation web app", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Guest or traveller mobile app", "price": "from $4,799", "weeks": "about 6 weeks" }
+    ],
+    "sol": ["website-development", "web-application-development", "ai-automation"],
+    "work": [],
+    "faqs": [
+      ["How much does a hotel or tour booking website cost?", "A hospitality website starts from $1,199, and adding online booking ($900) brings a typical booking-ready site to around $2,099, delivered in two to three weeks. Payments, multi-language content and channel manager integration add to the scope. A full custom reservation system starts from $3,999 as a web application."],
+      ["Can you integrate with our channel manager or booking engine?", "Usually, yes. Many channel managers and booking engines offer APIs or embeddable engines. We review your current tools during discovery, then either integrate the existing engine with a branded design or build custom booking logic. Standard integrations are typically around $950."],
+      ["Do you build multilingual travel websites?", "Yes. Multi-language support costs $700 and includes proper language URLs, hreflang tags and a CMS your team can update. We recommend professionally reviewed translations for key pages, because guests and search engines both notice awkward machine translation."],
+      ["Can guests pay deposits online?", "Yes. We connect providers such as Stripe or PayPal to take deposits, full payments or balances before arrival, with refunds handled according to your cancellation policy. Online payments cost $650, and card data stays inside the provider's PCI DSS compliant environment."],
+      ["Can an AI chatbot answer guest questions?", "Yes. An AI chatbot starts from $1,199 as a standalone product, or $1,450 as a module in a larger build. It answers questions from your own policies, rooms, tours and FAQs, collects booking enquiries and hands complex requests to staff. You control what it knows and can review conversations."],
+      ["How fast will the website load for international visitors?", "We optimise images, limit heavy scripts and serve the site through a global CDN, so pages load quickly for guests browsing on mobile data abroad. Large galleries and videos are lazy-loaded so they never block the booking form."]
+    ],
+    "keywords": ["hospitality software development", "travel software development company", "hotel booking website development", "tour booking system development", "travel agency software development", "restaurant reservation system development", "travel app development", "direct booking website for hotels"]
+  },
+  {
+    "slug": "professional-services",
+    "name": "Professional Services",
+    "icon": "fa-solid fa-briefcase",
+    "title": "Software Development for Professional Services Firms",
+    "description": "Lead-generating websites, client portals, intake automation and practice tools for law firms, accountants, consultancies and agencies. Fixed-price quotes.",
+    "h1": "Websites and software for law firms, accountants, consultancies and agencies",
+    "lead": "Lead-ready websites, secure client portals, intake and proposal automation and internal dashboards for firms that sell expertise and need more qualified enquiries.",
+    "body": [
+      "Professional services firms sell trust before they sell hours. A prospective client searching for a lawyer, accountant, consultant or agency judges expertise from the website in seconds, then expects a smooth path to a consultation. After they sign, they want to share documents securely, see where their matter or project stands and get answers without chasing emails. Software for this sector therefore has two jobs: generate qualified enquiries, and make service delivery feel organised and responsive.",
+      "Many firms rely on a brochure website that says little about specific services, a generic contact form and email attachments for confidential documents. Partners then spend hours on intake calls with prospects who were never a fit. Another frequent issue is a pile of subscriptions, a scheduling tool, an e-signature tool, a file share and a CRM, that never talk to each other. We focus on service pages that answer real questions, intake that qualifies leads automatically and portals that replace document emails.",
+      "Confidentiality is central. Client portals use encrypted storage, role-based access, two-factor authentication and activity logs, and we follow GDPR, UK GDPR, CCPA/CPRA or other local privacy laws based on where your clients are. Legal and accounting professionals also have their own professional conduct and advertising rules, so we leave space for required disclaimers and let your compliance lead approve content. We build accessible sites to WCAG 2.2, which helps every visitor and supports your obligations in many markets.",
+      "A professional services website starts from $1,199 and takes two to three weeks, and our $1,899 Launch & Grow Package adds full SEO setup and two months of managed social media. A client portal or intake application starts from $3,999, with user accounts at $500, roles and permissions at $700 and integrations around $950. AI automation for intake triage, document summaries or proposal drafts starts from $2,399. We send a fixed-price proposal within 24 hours of a free 30-minute discovery call."
+    ],
+    "challenges": [
+      { "title": "Websites that do not generate enquiries", "text": "Generic pages listing services in one paragraph rarely rank or persuade. Dedicated, well-written service and location pages answer real client questions and lead visitors to book a consultation." },
+      { "title": "Unqualified consultation requests", "text": "Partners lose billable time on calls with prospects outside their scope or budget. Structured intake forms and screening questions route good leads quickly and politely redirect the rest." },
+      { "title": "Confidential documents by email", "text": "Emailing tax returns, contracts and IDs creates security risk and lost attachments. A secure client portal with uploads, requests and status updates keeps everything in one protected place." },
+      { "title": "Admin eating billable hours", "text": "Engagement letters, reminders, proposals and status updates repeat for every client. Automation and templates handle the routine steps so professionals spend their time on advisory work." }
+    ],
+    "builds": [
+      { "title": "Lead-generating firm websites", "text": "Service, practice area and location pages, team profiles, insights and clear consultation booking, built for search and fast on any device." },
+      { "title": "Secure client portals", "text": "Document requests and uploads, matter or project status, messages, invoices and e-signature integration, protected with two-factor authentication." },
+      { "title": "Client intake and onboarding", "text": "Multi-step intake forms with screening logic, conflict-check data collection, engagement letters and automatic CRM entries." },
+      { "title": "Proposal and quoting tools", "text": "Templates and pricing rules that produce consistent proposals, track acceptance and hand accepted work to project delivery." },
+      { "title": "Internal practice dashboards", "text": "Views of pipeline, utilisation, outstanding invoices and deadlines that help partners and managers make decisions without exporting reports." },
+      { "title": "AI document and intake assistants", "text": "AI tools that summarise documents, draft first versions of routine letters and triage enquiries, always with a professional reviewing the output." }
+    ],
+    "modules": ["Consultation booking", "Smart intake forms", "Secure document upload", "Client status timeline", "Two-factor authentication", "E-signature integration", "CRM sync", "Invoice and payment links", "AI document summaries"],
+    "compliance": ["GDPR / UK GDPR", "CCPA/CPRA for California clients", "Professional advertising and conduct rules (content approved by your firm)", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "Firm website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Launch & Grow Package with SEO", "price": "$1,899", "weeks": "live in 28 days" },
+      { "name": "Client portal web application", "price": "from $3,999", "weeks": "about 5 weeks" }
+    ],
+    "sol": ["website-development", "web-application-development", "ai-automation"],
+    "work": [],
+    "faqs": [
+      ["How much does a website for a law firm or accounting firm cost?", "A professional services website starts from $1,199 and usually takes two to three weeks. Larger sites with many practice areas, location pages, insights and integrations typically range up to $6,500. Our $1,899 Launch & Grow Package includes a custom website, full SEO setup and two months of managed Facebook and Instagram."],
+      ["Can you build a secure client portal?", "Yes. Client portals are web applications starting from $3,999 and usually include secure uploads, document requests, status updates, messaging and invoices. We add two-factor authentication, encryption, role-based access and activity logs so you can show clients their information is handled carefully."],
+      ["Will the website bring us more clients?", "We design every page to convert, with clear services, proof of expertise and simple booking, and we ship technical SEO and structured data as standard. Results depend on your market, content and ongoing marketing, so we never guarantee rankings. Many firms pair the build with ongoing SEO content."],
+      ["Can you integrate with our CRM and practice management tools?", "In most cases. If your CRM, practice management or accounting software offers an API, we can sync contacts, matters and invoices. Standard integrations cost around $950 each. We check the vendor documentation during discovery so there are no surprises."],
+      ["Is AI safe to use with confidential client documents?", "It can be, with the right setup. We use providers with business terms that do not train on your data, restrict what the AI can access and keep a professional in the loop to review outputs. AI automation starts from $2,399, and we discuss your confidentiality obligations before anything is built."],
+      ["Who owns the website and portal?", "You do. All code, designs, content and client data belong to your firm, and we hand over every account and document. You can host it anywhere. Ongoing care plans start at $79 per month if you want us to handle updates, security and backups."]
+    ],
+    "keywords": ["software development for professional services", "law firm website development", "accounting firm website design", "client portal development", "consulting firm website design", "client intake software development", "custom software for law firms", "agency website development"]
+  },
+  {
+    "slug": "nonprofit",
+    "name": "Nonprofits & Charities",
+    "icon": "fa-solid fa-hand-holding-heart",
+    "title": "Nonprofit Website and Software Development for Charities",
+    "description": "Nonprofit websites, donation platforms, volunteer portals and impact dashboards for charities and NGOs, built to be affordable and easy to manage. Get a quote.",
+    "h1": "Websites and software that help nonprofits raise more and do more",
+    "lead": "Donation-ready websites, recurring giving, volunteer and member portals, event registration and impact reporting for charities, NGOs, foundations and community groups.",
+    "body": [
+      "Nonprofits ask people to give money, time and attention to a cause, and the website is often the first place that request is made. A clear mission, credible stories, a donation form that works in a few taps and regular proof of impact make the difference between a one-time visit and a long-term supporter. Behind the scenes, small teams need tools that cut admin: volunteer sign-ups that do not need a coordinator to email everyone, event registration with payments and simple reports for boards and funders.",
+      "Charities frequently end up with an outdated site that only one volunteer knows how to edit, donation pages hosted on third-party platforms that take fees and lose the branding, and supporter data scattered across spreadsheets. Another pitfall is over-building: commissioning a complex platform when a well-structured CMS website with a good donation integration would raise more for less. We size the solution to your team and budget, and we make sure staff can update content themselves after launch.",
+      "Donations run through established providers so card data stays inside their PCI DSS compliant systems, with recurring gifts and receipts handled automatically. Supporter information is processed under GDPR, UK GDPR or local privacy laws, with clear consent for newsletters and fundraising contact. UK charities claiming Gift Aid need the correct declaration wording, and US organisations often show tax-deductibility statements; your finance or legal lead confirms those, and we present them correctly. Accessible design to WCAG 2.2 makes sure everyone can support your cause.",
+      "A nonprofit website on a CMS starts from $1,199 and usually launches in two to three weeks, with online payments for donations at $650. Volunteer or member portals are web applications from $3,999, and an AI chatbot that answers supporter questions starts from $1,199. Choosing a flexible timeline lowers the cost by about 5%, which suits organisations without hard deadlines. We provide a fixed-price proposal within 24 hours and milestone payments that are easier to fit into grant budgets."
+    ],
+    "challenges": [
+      { "title": "Donation forms that leak supporters", "text": "Long, slow or off-brand donation pages make people give up before completing a gift. Short, mobile-first forms with saved preferences, recurring options and instant receipts help more visitors finish donating." },
+      { "title": "Volunteer coordination by email", "text": "Coordinators spend evenings matching volunteers to shifts by hand. A volunteer portal with sign-ups, availability, reminders and hours tracking lets people self-schedule and frees staff for the mission." },
+      { "title": "Reporting impact to funders", "text": "Grant reports take days when programme data lives in separate spreadsheets. Simple impact dashboards collect activity data as it happens and turn it into clear figures for boards and funders." },
+      { "title": "Sites nobody can update", "text": "When only one person can edit the website, news and appeals go stale. A user-friendly CMS with training lets any staff member publish stories, events and campaigns in minutes." }
+    ],
+    "builds": [
+      { "title": "Charity and NGO websites", "text": "Mission-led websites with programmes, stories, news, events and clear calls to donate or volunteer, built on an easy CMS your team controls." },
+      { "title": "Donation and recurring giving", "text": "Branded one-off and monthly giving forms, campaign pages, tribute gifts, automatic receipts and donor records connected to your CRM." },
+      { "title": "Volunteer management portals", "text": "Opportunity listings, applications, shift sign-ups, reminders, hours logging and coordinator dashboards for volunteer programmes." },
+      { "title": "Membership and community portals", "text": "Member sign-up, renewals, member-only resources and directories for associations, clubs and community organisations." },
+      { "title": "Event and fundraising registration", "text": "Ticketing, sponsorship pages, peer fundraising pages and attendee management for galas, runs and community events." },
+      { "title": "Impact reporting dashboards", "text": "Programme data collection and dashboards that summarise reach, outcomes and spending for boards, funders and annual reports." }
+    ],
+    "modules": ["Donation forms", "Monthly recurring gifts", "Automatic donation receipts", "Campaign landing pages", "Volunteer shift sign-up", "Event ticketing", "Newsletter consent capture", "Impact dashboard", "Easy CMS editing"],
+    "compliance": ["PCI DSS (via compliant payment providers)", "GDPR / UK GDPR for supporter data", "Gift Aid declaration wording for UK charities", "WCAG 2.2 accessibility"],
+    "pricing": [
+      { "name": "Nonprofit CMS website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Website with online donations", "price": "from $1,849", "weeks": "2 to 3 weeks" },
+      { "name": "Volunteer or member portal", "price": "from $3,999", "weeks": "about 5 weeks" }
+    ],
+    "sol": ["cms-development", "website-development", "web-application-development"],
+    "work": [],
+    "faqs": [
+      ["How much does a nonprofit website cost?", "A nonprofit website on WordPress or another CMS starts from $1,199 and usually takes two to three weeks. Adding online donations costs $650. Larger sites with campaigns, events and multiple languages typically range up to $6,500. Choosing a flexible timeline reduces the price by about 5%."],
+      ["Which donation platforms can you integrate?", "We integrate payment providers such as Stripe and PayPal directly, and can connect popular nonprofit CRMs and fundraising tools where they offer APIs. Building donations into your own site keeps the branding consistent and gives you the supporter data. We compare fees and features with you during discovery."],
+      ["Can donors set up monthly giving?", "Yes. Recurring donations are handled by the payment provider, so supporters can give monthly or annually, update their card and receive automatic receipts. Subscriptions and billing logic costs $1,200 if you need advanced management, such as donor self-service portals."],
+      ["Can our staff update the website themselves?", "Yes. We build on an easy CMS and train your team to publish news, stories, events and appeals without a developer. Editing screens are kept simple, with reusable blocks for donation buttons and campaign banners, so content stays consistent."],
+      ["Do you support Gift Aid or tax receipts?", "We can add the declaration fields and receipt content your organisation needs, such as UK Gift Aid declarations or US tax-deductibility statements. Your finance or legal lead confirms the exact wording and claim process, and we make sure it is captured and stored correctly."],
+      ["Can we pay in stages to fit our grant budget?", "Yes. All projects use milestone payments tied to working deliverables, which makes it easier to align with grant periods and board approvals. We provide a fixed-price proposal within 24 hours of a free discovery call, so you can include an exact figure in funding applications."]
+    ],
+    "keywords": ["nonprofit website development", "charity website design", "NGO website development", "donation platform development", "volunteer management software development", "nonprofit software development company", "fundraising website design", "membership portal for nonprofits"]
+  },
+  {
+    "slug": "startups-saas",
+    "name": "Startups & SaaS",
+    "icon": "fa-solid fa-rocket",
+    "title": "SaaS and Startup MVP Development Company for Founders",
+    "description": "SaaS MVP development for startups: product design, subscriptions, multi-tenant architecture, AI features and launch sites. SaaS MVPs from $6,399. Get a quote.",
+    "h1": "SaaS and startup product development, from first MVP to scale",
+    "lead": "We help founders design, build and launch SaaS products and MVPs with subscriptions, user roles, AI features and a launch site, so you can validate fast and grow on solid foundations.",
+    "body": [
+      "Startups have limited runway and one job: prove that customers want the product before the money runs out. That means building the smallest version that delivers real value, getting it into users' hands and learning quickly. A good SaaS MVP still needs the foundations that are painful to add later, such as secure authentication, tenant separation, subscription billing and basic analytics. The art is knowing what to leave out, so the first release ships in weeks rather than months.",
+      "Founders often lose months by building every feature on the roadmap before launch, choosing an unusual technology stack that is hard to hire for, or hiring a cheap freelancer whose code must be rewritten once investors look closely. Others launch without onboarding emails, usage tracking or a proper admin panel, so they cannot see why users drop off. We push back on scope creep, use mainstream stacks such as React, Next.js, Laravel and Node.js, and instrument the product from day one.",
+      "Even an MVP handles customer data, so we build with secure password handling, optional two-factor authentication, encrypted secrets, separated tenant data and backups. We set up privacy policies and consent flows for GDPR, UK GDPR or CCPA/CPRA as your market requires. If enterprise buyers will ask about SOC 2, we structure access controls and logging so a later audit is easier, but we do not certify you. Payments run through providers such as Stripe so card data stays within PCI DSS compliant systems.",
+      "Our product work includes TiktokSlang, a CMS-driven trend intelligence platform with live trends, keyword discovery and member watchlists, and Virtual University of Yahweh, a multi-role learning platform with an AI assistant. A SaaS MVP starts from $6,399 and takes about six weeks, typically ranging to $32,000 for more complex products. Subscriptions and billing add $1,200, AI features $2,000 and a landing page from $399. Prefer a team? Dedicated full-stack developers start at $2,200 per month. You own 100% of the code."
+    ],
+    "challenges": [
+      { "title": "Scope that never ends", "text": "Trying to launch with every feature burns runway and delays learning. A tightly scoped MVP focused on one core workflow gets real users sooner and shows which features deserve the next investment." },
+      { "title": "Code that cannot scale", "text": "Rushed prototypes with no tests, tangled logic and shared tenant data force expensive rewrites. Clean architecture on a mainstream stack lets you grow the product and the team without starting over." },
+      { "title": "Billing built too late", "text": "Adding plans, trials and invoices after launch creates messy upgrades and revenue leaks. Subscription billing designed from the start supports pricing experiments, upgrades and churn tracking." },
+      { "title": "No insight into users", "text": "Without analytics, founders guess why trials do not convert. Event tracking, onboarding funnels and an admin dashboard show exactly where users stall so you can fix the right thing." }
+    ],
+    "builds": [
+      { "title": "SaaS MVPs", "text": "Focused first versions with authentication, core workflow, admin panel and analytics, designed to validate demand and impress early customers and investors." },
+      { "title": "Multi-tenant SaaS platforms", "text": "Organisations, team invitations, roles and permissions, tenant-separated data and settings that let one codebase serve many customers safely." },
+      { "title": "Subscription and billing systems", "text": "Plans, trials, usage-based pricing, coupons, invoices and customer self-service powered by Stripe or similar providers." },
+      { "title": "AI-powered product features", "text": "Chat assistants, document analysis, content generation and AI agents built on models from providers such as OpenAI and Anthropic, with cost controls and guardrails." },
+      { "title": "Marketplaces and two-sided platforms", "text": "Buyer and seller onboarding, listings, messaging, reviews, commissions and split payouts for startups connecting two sides of a market." },
+      { "title": "Launch sites and landing pages", "text": "Fast product websites and campaign landing pages with clear messaging, pricing, waitlists and analytics to support fundraising and acquisition." }
+    ],
+    "modules": ["Sign-up and authentication", "Team accounts and invitations", "Roles and permissions", "Subscription plans and trials", "Onboarding emails", "Usage analytics and events", "Admin super-dashboard", "API and webhooks", "AI assistant features", "Waitlist landing page"],
+    "compliance": ["GDPR / UK GDPR", "CCPA/CPRA for California users", "PCI DSS (via compliant payment providers)", "SOC 2-ready access controls and logging (audit via your auditor)"],
+    "pricing": [
+      { "name": "Startup landing page", "price": "from $399", "weeks": "about 1 week" },
+      { "name": "SaaS MVP", "price": "from $6,399", "weeks": "about 6 weeks" },
+      { "name": "SaaS MVP with subscriptions and AI", "price": "from $9,599", "weeks": "7 to 8 weeks" }
+    ],
+    "sol": ["saas-development", "landing-page-design", "ai-automation"],
+    "work": ["tiktokslang", "vuy"],
+    "faqs": [
+      ["How much does it cost to build a SaaS MVP?", "Our SaaS MVPs start from $6,399 and take about six weeks for the base scope. Most land between $6,399 and $32,000 depending on roles, integrations, billing and AI features. Subscriptions add $1,200 and AI features $2,000. You get a fixed-price proposal within 24 hours of a free discovery call."],
+      ["How long does it take to launch an MVP?", "About six weeks for a focused base scope, with working builds on a staging link every week. Priority delivery is available for about 25% more if you have an investor demo or launch date. Larger products are released in milestones so you can start onboarding users early."],
+      ["Which tech stack do you use for SaaS?", "We use mainstream, well-supported technologies such as React, Next.js, Laravel, Node.js, PostgreSQL and MySQL, hosted on AWS or Vercel. These are easy to hire for later and widely understood by investors' technical reviewers. We choose based on your product, not personal preference."],
+      ["Do I own the code and intellectual property?", "Yes, 100%. Source code, designs, documentation and infrastructure accounts are transferred to you, and we can work directly in your own repository from day one. That matters for fundraising and due diligence, and it means you can bring development in-house whenever you are ready."],
+      ["Can you be our ongoing development team after launch?", "Yes. Many founders keep us on as their product team. Dedicated developers start at $2,200 per month for full-stack, $3,400 for a senior engineer and $3,900 for an AI/ML engineer, with designers, QA and project managers available too. Care plans from $79 per month cover maintenance."],
+      ["Can you add AI features to our product?", "Yes. We build chat assistants, document analysis, content generation and AI agents using leading model providers, with usage limits, monitoring and guardrails so costs stay predictable. AI features start at $2,000 as an add-on and AI agents at $2,800."]
+    ],
+    "keywords": ["SaaS development company", "MVP development for startups", "startup software development company", "SaaS MVP development cost", "custom SaaS application development", "multi-tenant SaaS development", "hire SaaS developers", "how long does it take to build an MVP"]
+  },
+  {
+    "slug": "energy",
+    "name": "Energy & Industrial",
+    "icon": "fa-solid fa-bolt",
+    "title": "Energy Software Development for Industrial and B2B Firms",
+    "description": "Energy and industrial software: technical B2B websites, asset monitoring dashboards, field service apps and data portals. Fixed-price proposal in 24 hours",
+    "h1": "Energy and industrial software for technical B2B companies",
+    "lead": "Technical B2B websites, asset and field data dashboards, maintenance and inspection apps and customer portals for energy, oil and gas, renewables and industrial technology companies.",
+    "body": [
+      "Energy and industrial companies sell complex products to engineers, procurement teams and operators who want evidence before they talk to sales. A technical website must explain the technology clearly, show proof through case studies and data, and make it easy to request a consultation or specification. Operationally, these businesses run assets in the field, compressors, turbines, solar arrays and pipelines, where inspection results, maintenance history and sensor data need to reach the right people without being lost in email and spreadsheets.",
+      "The common pitfalls are websites written for insiders that bury the value under jargon, and operational data trapped in vendor-specific software that does not share well. Field teams often fill paper forms or generic apps that do not match the job, then someone retypes the data in the office. Projects also fail when dashboards are built before anyone agrees which figures actually drive decisions. We start by defining the decisions and the audience, then design the data flows and screens around them.",
+      "Industrial systems need careful security. We apply role-based access, encrypted connections, audit logs and separation between public websites and operational data. Where operational technology is involved, we keep any dashboard read-only by default and follow your engineering team's guidance, informed by frameworks such as IEC 62443 for industrial cybersecurity, without claiming certification. Personal data of staff and customers follows GDPR, UK GDPR, PIPEDA in Canada or other local law. Safety-critical control remains in your certified systems, never in a web app.",
+      "We built Fluidstream, a Canadian technical B2B platform presenting patented multiphase compression technology with case studies and measurable results, and our TrafficFlow 3D simulation shows the real-time data visualisation we bring to analytics. A technical B2B website starts from $1,199, an asset dashboard or customer data portal from $3,999, and a field inspection app from $4,799. Operational ERP with maintenance and inventory starts from $7,999. AI automation for reading reports or flagging anomalies starts from $2,399."
+    ],
+    "challenges": [
+      { "title": "Complex technology, unclear message", "text": "Engineers and buyers leave when a website hides the benefit behind jargon. Clear technical storytelling with diagrams, specifications and case studies helps them understand the value and request a conversation." },
+      { "title": "Field data on paper", "text": "Inspection and maintenance notes written on paper are slow to share and easy to lose. Mobile field apps with checklists, photos and offline mode put accurate data in the office the same day." },
+      { "title": "Asset data in silos", "text": "Sensor readings, maintenance records and production figures often sit in separate vendor tools. Dashboards that combine them give managers a single view of asset health and performance." },
+      { "title": "Long, manual sales cycles", "text": "Technical sales involve repeated questions, specifications and quotes. Customer portals with documentation, application forms and configurators shorten the cycle and give sales better-qualified leads." }
+    ],
+    "builds": [
+      { "title": "Technical B2B websites", "text": "Product and technology pages, case studies, specification downloads, investor information and RFQ forms written and designed for engineers and procurement teams." },
+      { "title": "Asset monitoring dashboards", "text": "Read-only dashboards combining sensor, production and maintenance data, with trends, alerts and exports for operations and management." },
+      { "title": "Field inspection and maintenance apps", "text": "Offline-capable mobile apps with job lists, checklists, photos, readings and sign-offs for technicians working on remote sites." },
+      { "title": "Customer and project portals", "text": "Secure areas where clients see project status, documentation, performance reports and service requests for their installed equipment." },
+      { "title": "Maintenance and asset registers", "text": "Asset records, maintenance schedules, work orders, spare parts and service history in a custom ERP module tailored to your equipment." },
+      { "title": "Data visualisation and simulation", "text": "Interactive charts, maps and 3D visualisations that make complex performance data understandable for clients, investors and internal teams." }
+    ],
+    "modules": ["Technology and case study pages", "Specification downloads", "RFQ and consultation forms", "Asset health dashboard", "Sensor data import", "Offline field checklists", "Work orders and maintenance", "Customer document portal", "Anomaly alerts"],
+    "compliance": ["IEC 62443-informed security practices (no certification claimed)", "GDPR / UK GDPR", "PIPEDA for Canadian personal data", "Role-based access and audit logging"],
+    "pricing": [
+      { "name": "Technical B2B website", "price": "from $1,199", "weeks": "2 to 3 weeks" },
+      { "name": "Asset dashboard or customer portal", "price": "from $3,999", "weeks": "about 5 weeks" },
+      { "name": "Field inspection mobile app", "price": "from $4,799", "weeks": "about 6 weeks" }
+    ],
+    "sol": ["custom-software-development", "website-development", "erp-development"],
+    "work": ["fluidstream", "trafficflow-3d"],
+    "faqs": [
+      ["How much does energy or industrial software cost?", "A technical B2B website starts from $1,199, an asset dashboard or customer portal from $3,999, and a field inspection app from $4,799. Larger operational systems usually fall between $8,000 and $40,000, and a custom ERP with maintenance modules starts from $7,999. You get a fixed-price proposal within 24 hours of a discovery call."],
+      ["Can you connect to our sensors, SCADA or historian data?", "Often, through the data exports, APIs or gateways your systems already provide. We keep dashboards read-only by default and work with your engineers on secure data paths, never exposing control systems to the internet. Integrations are typically around $950 each, with complex industrial sources scoped individually."],
+      ["Do field apps work at remote sites without signal?", "Yes. We build offline-first apps that store checklists, readings and photos on the device and sync when a connection is available. Technicians can complete inspections in remote fields, plants or offshore locations, and the office receives the data as soon as they reconnect."],
+      ["How do you handle security for industrial clients?", "We use role-based access, encryption, audit logs, two-factor authentication and strict separation between public websites and operational data. For operational technology we follow your engineering team's policies, informed by frameworks such as IEC 62443. We do not claim certification and keep safety-critical control in your existing certified systems."],
+      ["Can you write technical content for our website?", "We work with your engineers to turn complex technology into clear pages, case studies and diagrams that buyers understand. Your team reviews every technical claim for accuracy. Technical SEO setup is included, helping the site be found for the problems your technology solves."],
+      ["Who maintains the system after launch?", "We offer care plans at $79, $249 or $549 per month for monitoring, updates and fixes, or a dedicated developer from $2,200 per month for continuous improvements. You own all code and data, so you can also hand the system to your internal IT team with our documentation."]
+    ],
+    "keywords": ["energy software development company", "industrial software development", "oil and gas software development", "renewable energy software development", "asset monitoring dashboard development", "field service app development", "B2B industrial website design", "custom software for energy companies"]
+  }
+]

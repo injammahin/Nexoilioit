@@ -3,7 +3,11 @@ import fs from 'node:fs';
 import sharp from 'sharp';
 import * as fa from '@fortawesome/free-solid-svg-icons';
 // Long guides come from the generated index; older posts from blog.js when Node can load it.
-const LONG = JSON.parse(fs.readFileSync('src/data/blog-long.json', 'utf8'));
+// Every article file, including ones still queued for publishing, so each has its cover before it goes live.
+const LONG = fs.readdirSync('src/data/posts').filter((f) => f.endsWith('.md')).map((f) => {
+  const [slug, category, sol, title] = fs.readFileSync(`src/data/posts/${f}`, 'utf8').split(/\r?\n/, 1)[0].split('|').map((x) => x.trim());
+  return { slug, category, sol, title, cover: `/images/blog/${slug}.webp` };
+}).filter((p) => p.title);
 let OLD = [];
 try { ({ POSTS: OLD } = await import('../src/data/blog.js')); } catch { /* blog.js uses Vite-only imports; its covers already exist */ }
 const POSTS = [...LONG, ...OLD.filter((p) => !p.long)];

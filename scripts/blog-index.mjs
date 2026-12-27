@@ -20,8 +20,30 @@ for (const f of files) {
   if (slug !== f.replace(/\.md$/, '')) console.warn('slug/file mismatch:', f);
   posts.push({ slug, category, sol, title, meta, description, keywords: kw.split(';').map((s) => s.trim()).filter(Boolean), words, read: `${Math.max(1, Math.round(words / 230))} min read`, cover: `/images/blog/${slug}.webp`, long: true });
 }
+// Publishing queue: every article gets a fixed date in publish-schedule.json (kept in git).
+// New articles take the next free slots, PER_DAY a day, and a build only includes articles whose date has come,
+// so a large batch goes live as a steady daily stream instead of all at once (safer for Google, fresher sitemap).
+const PER_DAY = Number(process.env.NX_PER_DAY || 5);
+const schedFile = path.resolve('src/data/publish-schedule.json');
+const sched = fs.existsSync(schedFile) ? JSON.parse(fs.readFileSync(schedFile, 'utf8')) : {};
+const iso = (d) => d.toISOString().slice(0, 10);
+const today = iso(new Date());
 posts.sort((a, b) => hash(a.slug) - hash(b.slug));
-const start = new Date('2026-12-26');
-posts.forEach((p, i) => { const d = new Date(start); d.setDate(d.getDate() - i); p.date = d.toISOString().slice(0, 10); });
-fs.writeFileSync(out, JSON.stringify(posts));
-console.log(`blog-long.json: ${posts.length} long articles`);
+const fresh = posts.filter((p) => !sched[p.slug]);
+if (fresh.length) {
+  const perDay = {};
+  for (const d of Object.values(sched)) perDay[d] = (perDay[d] || 0) + 1;
+  const day = new Date(Math.max(Date.now(), ...Object.values(sched).map((d) => +new Date(d))));
+  if (!perDay[iso(day)] || iso(day) < today) day.setTime(+new Date(today));
+  for (const p of fresh) {
+    while ((perDay[iso(day)] || 0) >= PER_DAY) day.setDate(day.getDate() + 1);
+    sched[p.slug] = iso(day); perDay[iso(day)] = (perDay[iso(day)] || 0) + 1;
+  }
+}
+for (const k of Object.keys(sched)) if (!posts.some((p) => p.slug === k)) delete sched[k];
+fs.writeFileSync(schedFile, JSON.stringify(Object.fromEntries(Object.entries(sched).sort((a, b) => a[1].localeCompare(b[1]) || a[0].localeCompare(b[0]))), null, 1));
+posts.forEach((p) => { p.date = sched[p.slug]; });
+const live = posts.filter((p) => p.date <= today);
+fs.writeFileSync(out, JSON.stringify(live));
+const queued = posts.length - live.length;
+console.log(`blog-long.json: ${live.length} live articles, ${queued} queued${queued ? ` (last goes live ${Object.values(sched).sort().pop()})` : ''}`);

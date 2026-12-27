@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 const SITE = 'https://nexolioit.com';
 const dist = path.resolve('dist');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
-const { render, routes, POSTS, SOLUTIONS, LOCATIONS, SITE: S, WORK, PRODUCTS } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
+const { render, routes, POSTS, SOLUTIONS, LOCATIONS, INDUSTRIES, SITE: S, WORK, PRODUCTS } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
 
 // title/meta/canonical move to <head>; JSON-LD stays in the body where React rendered it (keeps hydration in sync)
 const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="(?:canonical|alternate)"[^>]*>/g;
@@ -15,8 +15,8 @@ const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="(?:can
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
 const PAGE_SRC = [
   [/^\/$/, 'Home'], [/^\/insights$/, 'Insights'], [/^\/insights\/.+/, 'Post'], [/^\/services/, 'Services'], [/^\/work/, 'Work'],
-  [/^\/products/, 'Products'], [/^\/industries/, 'Industries'], [/^\/company/, 'Company'], [/^\/contact/, 'Contact'],
-  [/^\/(privacy|terms)/, 'Legal'], [/^\/(solutions|locations)/, 'Solution'], [/^\/pricing/, 'Pricing'], [/^\/packages\//, 'Package'], [/^\/admin/, 'Admin'],
+  [/^\/products/, 'Products'], [/^\/industries$/, 'Industries'], [/^\/company/, 'Company'], [/^\/contact/, 'Contact'],
+  [/^\/(privacy|terms)/, 'Legal'], [/^\/solutions/, 'Solution'], [/^\/(locations|industries\/.)/, 'Landing'], [/^\/pricing/, 'Pricing'], [/^\/packages\//, 'Package'], [/^\/admin/, 'Admin'],
 ];
 const chunkFiles = (key, seen = new Set()) => {
   const e = manifest[key];
@@ -51,7 +51,7 @@ const PRIVATE = ['/admin'];
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const entry = (r) => {
   const post = r.startsWith('/insights/') && POSTS.find((p) => r === `/insights/${p.slug}`);
-  const pri = r === '/' ? '1.0' : /^\/(solutions|pricing|packages)/.test(r) ? '0.9' : post ? (post.long ? '0.7' : '0.6') : '0.8';
+  const pri = r === '/' ? '1.0' : /^\/(solutions|pricing|packages|locations|industries\/)/.test(r) ? '0.9' : post ? (post.long ? '0.7' : '0.6') : '0.8';
   const freq = r === '/' || /^\/(solutions|pricing|insights$)/.test(r) ? 'weekly' : 'monthly';
   const img = post ? `<image:image><image:loc>${SITE}${post.cover}</image:loc><image:title>${esc(post.title)}</image:title></image:image>` : '';
   return `<url><loc>${SITE}${r === '/' ? '/' : r}</loc><lastmod>${post ? post.date : lastmod}</lastmod><changefreq>${freq}</changefreq><priority>${pri}</priority>${img}</url>`;
@@ -91,6 +91,9 @@ ${SOLUTIONS.map((s) => `- [${s.name}](${SITE}/solutions/${s.slug}): ${s.descript
 
 ## Where we work
 ${LOCATIONS.map((l) => `- [${l.name}](${SITE}/locations/${l.slug}): ${l.description}`).join('\n')}
+
+## Industries
+${INDUSTRIES.map((x) => `- [${x.name}](${SITE}/industries/${x.slug}): ${x.description}`).join('\n')}
 
 ## Our products
 ${PRODUCTS.map((p) => `- [${p.name}](${p.url}): ${p.text || p.headline || ''}`).join('\n')}

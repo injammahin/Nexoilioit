@@ -1,6 +1,8 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Icon from '@/components/Icon';
 import { PageHero, Head, Cta } from '@/components/Ui';
+import DeviceStage from '@/components/DeviceStage';
 import CaseShowcase from '@/components/CaseStudy';
 import { WORK } from '@/data/site';
 
@@ -16,6 +18,32 @@ const schema = {
   '@context': 'https://schema.org', '@type': 'ItemList',
   itemListElement: WORK.map((w, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'CreativeWork', name: w.title, description: w.summary, ...(w.url && { url: w.url }), creator: { '@id': 'https://nexolioit.com/#org' } } })),
 };
+
+// One case per row: a tinted stage with a browser + phone mockup, and an editorial panel beside it.
+function Project({ w, n, flip }) {
+  const [industry, niche] = w.type.split(' · ');
+  return (
+    <article className={`proj grid items-center gap-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-16 ${flip ? 'lg:[&>*:first-child]:order-2' : ''}`} data-reveal>
+      <DeviceStage w={w} n={n} />
+
+      <div className="min-w-0">
+        <p className="eyebrow">{String(n + 1).padStart(2, '0')} / {industry}</p>
+        <h2 className="h3">{w.title}</h2>
+        <p className="mt-4 text-lg leading-8 text-slate">{w.summary}</p>
+        <dl className="proj-meta mt-8">
+          <div><dt>Industry</dt><dd>{industry}</dd></div>
+          <div><dt>Focus</dt><dd>{niche || 'Website'}</dd></div>
+          <div><dt>Market</dt><dd>{w.country.replace(/^\S+\s/, '')}</dd></div>
+          <div><dt>Status</dt><dd>{w.url ? 'Live' : 'Delivered'}</dd></div>
+        </dl>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          {w.url && <a href={w.url} target="_blank" rel="noopener" className="btn-proj">Visit live site <Icon className="fa-solid fa-arrow-up-right-from-square text-xs" /></a>}
+          <Link to="/contact" className="text-sm text-ink underline decoration-line underline-offset-4 transition hover:decoration-brand-500">Build something similar</Link>
+        </div>
+      </div>
+    </article>
+  );
+}
 
 export default function Work() {
   const [f, setF] = useState(0);
@@ -39,31 +67,8 @@ export default function Work() {
                 className={`rounded-full border px-4 py-1.5 text-sm transition ${f === i ? 'border-ink bg-ink text-white' : 'text-slate hover:border-ink/30 hover:text-ink'}`}>{label}</button>
             ))}
           </div>
-          <div className="grid gap-x-6 gap-y-14 md:grid-cols-2">
-            {list.map((w) => {
-              const Tag = w.url ? 'a' : 'div';
-              return (
-                <Tag key={w.slug} {...(w.url && { href: w.url, target: '_blank', rel: 'noopener' })} className="group swap-in block">
-                  <div className="overflow-hidden rounded-[5px] border bg-white transition duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_30px_60px_-30px_rgba(10,37,64,.3)]">
-                    <div className="flex items-center gap-1.5 border-b bg-mist px-3 py-2">
-                      <span className="size-2 rounded-full bg-line" /><span className="size-2 rounded-full bg-line" /><span className="size-2 rounded-full bg-line" />
-                      {w.url && <span className="ml-3 truncate text-[11px] text-slate">{w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</span>}
-                    </div>
-                    <div className="aspect-[16/9] overflow-hidden bg-mist">
-                      <img src={w.cover} alt={`${w.title}, ${w.type} website by Nexolio IT`} loading="lazy" className="h-full w-full object-cover object-top transition duration-700 group-hover:scale-[1.03]" />
-                    </div>
-                  </div>
-                  <div className="mt-5 flex items-start justify-between gap-4">
-                    <div>
-                      <h2 className="text-xl font-semibold tracking-tight">{w.title}</h2>
-                      <p className="mt-1 text-sm text-slate">{w.type} · {w.country}</p>
-                    </div>
-                    {w.url && <Icon className="fa-arrow-right -rotate-45 mt-1.5 text-sm text-slate transition group-hover:text-brand-500" />}
-                  </div>
-                  <p className="mt-3 text-[15px] leading-6 text-slate">{w.summary}</p>
-                </Tag>
-              );
-            })}
+          <div className="space-y-24 lg:space-y-32">
+            {list.map((w, n) => <Project key={w.slug} w={w} n={WORK.filter((x) => !x.features).indexOf(w)} flip={n % 2 === 1} />)}
           </div>
         </div>
       </section>
