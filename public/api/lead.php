@@ -89,15 +89,32 @@ $dupe = nx_update('leads', function (&$d) use ($lead) {
 });
 if ($dupe) nx_json(['ok' => true]);
 
-// Email notification (best effort: many hosts allow PHP mail()).
-$lines = [];
-foreach (['name', 'email', 'phone', 'company', 'country', 'service', 'package', 'budget', 'timeline', 'source', 'page'] as $k) if ($lead[$k] !== '') $lines[] = ucfirst($k) . ': ' . $lead[$k];
-if (!empty($lead['estimate']['total'])) $lines[] = 'Estimate: $' . $lead['estimate']['total'];
-$lines[] = ''; $lines[] = $lead['message'];
-$host = preg_replace('/[^a-z0-9.\-]/i', '', $_SERVER['HTTP_HOST'] ?? 'nexolioit.com');
-$headers = "From: Nexolio IT Leads <no-reply@$host>\r\nContent-Type: text/plain; charset=utf-8";
-if ($lead['email']) $headers .= "\r\nReply-To: " . $lead['email'];
-$subject = 'New lead: ' . ($lead['name'] ?: $lead['email'] ?: $lead['phone']) . ($lead['service'] ? ' - ' . $lead['service'] : '');
-@mail(NX_NOTIFY_EMAIL, '=?UTF-8?B?' . base64_encode($subject) . '?=', implode("\n", $lines), $headers);
+// The lead is saved: answer the visitor now, so nothing below can turn a saved lead into an error.
+ignore_user_abort(true);
+$out = json_encode(['ok' => true, 'id' => $lead['id']]);
+http_response_code(200);
+header('Content-Type: application/json; charset=utf-8');
+header('Content-Length: ' . strlen($out));
+header('Connection: close');
+echo $out;
+if (function_exists('fastcgi_finish_request')) fastcgi_finish_request();
+elseif (function_exists('litespeed_finish_request')) litespeed_finish_request();
+else { while (ob_get_level()) ob_end_flush(); flush(); }
 
-nx_json(['ok' => true, 'id' => $lead['id']]);
+// Email notification (best effort). Many shared hosts disable mail(); calling it then is a fatal error,
+// which used to turn the first submit into a 500 even though the lead had been stored.
+$disabled = array_map('trim', explode(',', strtolower((string)ini_get('disable_functions'))));
+if (function_exists('mail') && !in_array('mail', $disabled, true)) {
+  try {
+    $lines = [];
+    foreach (['name', 'email', 'phone', 'company', 'country', 'service', 'package', 'budget', 'timeline', 'source', 'page'] as $k) if ($lead[$k] !== '') $lines[] = ucfirst($k) . ': ' . $lead[$k];
+    if (!empty($lead['estimate']['total'])) $lines[] = 'Estimate: $' . $lead['estimate']['total'];
+    $lines[] = ''; $lines[] = $lead['message'];
+    $host = preg_replace('/[^a-z0-9.\-]/i', '', $_SERVER['HTTP_HOST'] ?? 'nexolioit.com');
+    $headers = "From: Nexolio IT Leads <no-reply@$host>\r\nContent-Type: text/plain; charset=utf-8";
+    if ($lead['email']) $headers .= "\r\nReply-To: " . $lead['email'];
+    $subject = 'New lead: ' . ($lead['name'] ?: $lead['email'] ?: $lead['phone']) . ($lead['service'] ? ' - ' . $lead['service'] : '');
+    @mail(NX_NOTIFY_EMAIL, '=?UTF-8?B?' . base64_encode($subject) . '?=', implode("\n", $lines), $headers);
+  } catch (\Throwable $e) { /* never affects the visitor */ }
+}
+exit;

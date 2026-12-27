@@ -54,7 +54,7 @@ export function prepareLead() {
 
 async function solve() {
   const c = await prepareLead();
-  if (!c?.token) throw new Error('Could not reach the server. Please try again or message us on WhatsApp.');
+  if (!c?.token) { challenge = null; throw new Error('Could not reach the server. Please try again or message us on WhatsApp.'); } // next try fetches a new token
   const wait = 3200 - (Date.now() - challenge.at);
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   const limit = 2 ** (32 - c.bits);
@@ -75,9 +75,7 @@ export const formStart = () => { prepareLead(); return Date.now(); };
 export async function sendLead(from, fields, started) {
   if (fields.website) return { ok: true }; // honeypot filled
   const s = source();
-  const proof = await solve();
-  const body = {
-    ...proof,
+  const base = {
     ...fields,
     source: from,
     page: location.pathname,
@@ -85,10 +83,18 @@ export async function sendLead(from, fields, started) {
     utm: { ...s.utm, landing: s.landing },
     t: started ? Date.now() - started : 5000,
   };
+  // One automatic retry with a fresh token on a server or network hiccup.
+  // Safe: the server ignores an identical lead sent twice within 10 minutes, so it is never stored twice.
+  const post = async () => {
+    const r = await fetch('/api/lead.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(await solve()), ...base }) });
+    return { r, j: await r.json().catch(() => ({})) };
+  };
   try {
-    const r = await fetch('/api/lead.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok || !j.ok) throw new Error(j.error || 'Could not send. Please try WhatsApp.');
+    let res;
+    try { res = await post(); } catch { res = null; }
+    if (!res || res.r.status >= 500) { await new Promise((ok) => setTimeout(ok, 800)); res = await post(); }
+    const { r, j } = res;
+    if (!r.ok || !j.ok) throw new Error(j.error || 'Could not send. Please try again or message us on WhatsApp.');
     try { localStorage.setItem('nx_lead', String(Date.now())); } catch { /* ignore */ }
     window.gtag?.('event', 'generate_lead', { source: from });
     window.fbq?.('track', 'Lead');
