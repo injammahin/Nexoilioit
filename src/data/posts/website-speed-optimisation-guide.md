@@ -5,13 +5,15 @@ To make a website load fast, send less to the browser and send it sooner: compre
 
 Visitors on mobile networks and older devices give up on slow pages, and they rarely come back. Speed affects conversion rates, bounce rates and how many pages people view. Google also uses page experience signals, including Core Web Vitals, as part of how it evaluates pages. A fast site is not a technical luxury; it is part of the sales process.
 
-## Step 1: Measure before you change anything
+## How to speed up a website step by step
+
+### Step 1: Measure before you change anything
 
 Test your key pages, usually the home page, main service pages and checkout or contact page, with tools such as PageSpeed Insights and Lighthouse. Look at field data from real users where available, not just lab scores. Note the largest contentful paint, interaction responsiveness and layout shift, plus total page weight and number of requests.
 
 Then test on a real mid-range or older phone with throttled network speed. It is often eye-opening.
 
-## Step 2: Fix images, the biggest win
+### Step 2: Fix images, the biggest win
 
 Images usually make up most of a page's weight.
 
@@ -21,14 +23,14 @@ Images usually make up most of a page's weight.
 - Lazy-load images below the fold, but never the main hero image.
 - Set width and height so the layout does not jump while images load.
 
-## Step 3: Tame fonts
+### Step 3: Tame fonts
 
 - Use one or two font families and only the weights you need.
 - Host fonts yourself where possible and preload the most important file.
 - Use font-display settings that show text immediately.
 - Consider system fonts for body text on performance-critical sites.
 
-## Step 4: Cut JavaScript and third-party scripts
+### Step 4: Cut JavaScript and third-party scripts
 
 Scripts are the main cause of sluggish interaction on phones.
 
@@ -38,15 +40,15 @@ Scripts are the main cause of sluggish interaction on phones.
 - Split large application bundles so each page loads only its own code.
 - Load video embeds only when clicked, using a lightweight preview image.
 
-## Step 5: Use caching and a content delivery network
+### Step 5: Use caching and a content delivery network
 
 Static pages can be served from a content delivery network close to visitors, which cuts waiting time dramatically for international audiences. Set long cache lifetimes for versioned files like images, CSS and scripts. For dynamic sites, cache full pages where possible and keep database queries efficient.
 
-## Step 6: Choose the right hosting and rendering approach
+### Step 6: Choose the right hosting and rendering approach
 
 Cheap shared hosting can be slow under load. A reputable host, or static pre-rendering for content pages, often makes the single biggest difference to server response time. Pre-rendered pages arrive ready to display, which suits marketing sites and blogs especially well.
 
-## Step 7: Build a performance budget
+### Step 7: Build a performance budget
 
 Agree limits for page weight, number of scripts and key metrics, and check them whenever new features or tags are added. Most sites get slow gradually, one plugin or tracking tag at a time. A budget stops the slide.
 

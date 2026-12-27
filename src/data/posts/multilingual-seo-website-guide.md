@@ -37,7 +37,7 @@ Direct translation often misses how people actually search. The local term for a
 
 Machine translation helps with speed, but have a fluent reviewer edit important pages. Poor translations hurt both rankings and trust.
 
-## Right-to-left languages
+### Right-to-left languages
 
 Arabic, Hebrew, Persian and Urdu read from right to left. The design must mirror layouts, navigation, icons and form fields, and fonts must render clearly. Plan this from the start; retrofitting right-to-left support later costs more than designing for it.
 

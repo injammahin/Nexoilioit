@@ -31,7 +31,7 @@ Put the form or a clear button to it where intent is highest: near the top of se
 
 Surround the form with reassurance: a brief privacy note, a review or two and alternative contact options like phone or messaging.
 
-## Mobile form design
+## Mobile form design and spam protection
 
 Most visitors will see your form on a phone.
 
@@ -41,7 +41,7 @@ Most visitors will see your form on a phone.
 - Show errors inline and keep entered data when there is a mistake.
 - Avoid dropdowns with long lists where a few buttons would do.
 
-## Spam protection without hurting conversions
+### Spam protection without hurting conversions
 
 Hidden honeypot fields, time-based checks and invisible bot detection stop most spam without asking real people to solve puzzles. Reserve visible challenges for when spam is severe. A form that frustrates genuine prospects costs far more than filtering a few junk entries.
 

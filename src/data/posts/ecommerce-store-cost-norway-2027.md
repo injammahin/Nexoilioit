@@ -72,7 +72,9 @@ Nexolio IT provides fixed-price proposals within 24 hours, milestone payments, 1
 
 ## Mistakes Norwegian stores make
 
-Treating shipping as an afterthought leads to surprised customers at checkout; show costs early. Ignoring Vipps loses mobile buyers. Writing generic product texts copied from suppliers hurts search visibility. And skipping redirects during a migration can wipe out years of organic traffic overnight.
+Treating shipping as an afterthought leads to surprised customers at checkout; show costs early.
+
+Another expensive habit is launching without a plan for traffic. A new store does not attract visitors on its own, and Norwegian advertising costs can be high, so combine technical SEO, useful product content, email capture and a modest paid campaign. Measure which channels bring buyers rather than visitors, and adjust monthly instead of spending the whole budget in the first week. Ignoring Vipps loses mobile buyers. Writing generic product texts copied from suppliers hurts search visibility. And skipping redirects during a migration can wipe out years of organic traffic overnight.
 
 ## Frequently asked questions
 

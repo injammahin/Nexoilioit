@@ -9,7 +9,9 @@ When someone searches for a service with local intent, such as "emergency electr
 
 You cannot change distance, but you can strongly influence relevance and prominence.
 
-## Step 1: Complete and maintain your Google Business Profile
+## How to do local SEO step by step
+
+### Step 1: Complete and maintain your Google Business Profile
 
 Your profile is often the first thing customers see. Make it complete and accurate:
 
@@ -23,7 +25,7 @@ Your profile is often the first thing customers see. Make it complete and accura
 
 Keep holiday hours and changes up to date. Inaccurate details frustrate customers and weaken trust.
 
-## Step 2: Build a website that matches local intent
+### Step 2: Build a website that matches local intent
 
 Your website gives Google the detail the profile cannot hold. A strong local service site includes:
 
@@ -36,11 +38,11 @@ Your website gives Google the detail the profile cannot hold. A strong local ser
 
 Avoid thin location pages that only swap the town name. They rarely rank and can harm trust.
 
-## Step 3: Make your business details consistent everywhere
+### Step 3: Make your business details consistent everywhere
 
 Your business name, address and phone number should match across your website, profile, social media, industry directories and local listings. Inconsistent details confuse both customers and search engines. List your business in the main directories for your country and sector, and in local chamber of commerce or trade association listings where relevant.
 
-## Step 4: Earn reviews the right way
+### Step 4: Earn reviews the right way
 
 Reviews influence both rankings and conversions. Build a simple habit:
 
@@ -51,15 +53,15 @@ Reviews influence both rankings and conversions. Build a simple habit:
 
 A steady flow of recent reviews matters more than a burst of reviews once a year.
 
-## Step 5: Publish helpful local content
+### Step 5: Publish helpful local content
 
 Write about the questions customers ask before they hire you: costs, timelines, how to choose a provider, seasonal problems and local regulations. Show completed projects in specific neighbourhoods with photos and short write-ups. This content attracts searches, earns links from local sites and proves you know the area.
 
-## Step 6: Earn local links and mentions
+### Step 6: Earn local links and mentions
 
 Links from relevant local websites build prominence. Good sources include local news coverage, sponsorships of community events, partnerships with complementary businesses, supplier pages and professional associations. Quality and relevance matter far more than quantity.
 
-## Step 7: Track calls, forms and bookings
+### Step 7: Track calls, forms and bookings
 
 Rankings are a means, not the goal. Track calls from your profile, website form submissions, bookings and the search terms that bring visitors. Review results monthly and put more effort into the services and areas that generate the best customers.
 

@@ -50,8 +50,8 @@ export default function WorkShowcase() {
           </ol>
 
           <div data-reveal>
-            <DeviceStage key={w.slug} w={w} n={i} eager className="swap-in proj-stage-dark" />
-            <div key={w.slug} className="swap-in mt-6 flex flex-wrap items-start justify-between gap-4">
+            <DeviceStage key={`stage-${w.slug}`} w={w} n={i} eager className="swap-in proj-stage-dark" />
+            <div key={`text-${w.slug}`} className="swap-in mt-6 flex flex-wrap items-start justify-between gap-4">
               <p className="max-w-xl leading-7 text-white/65">{w.summary}</p>
               <a href={w.url} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-sm text-[#b9a4ff] hover:text-white">Visit live site <Icon className="fa-solid fa-arrow-up-right-from-square text-xs" /></a>
             </div>
