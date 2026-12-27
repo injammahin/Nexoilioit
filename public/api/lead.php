@@ -3,11 +3,15 @@
 define('NX', 1);
 require __DIR__ . '/_lib.php';
 
+// Per-IP ceilings. Bots are stopped by the token, proof of work and honeypot; these only cap floods.
+const NX_LEADS_PER_10MIN = 2000;   // ~12,000 an hour per IP
+const NX_TOKENS_PER_10MIN = 4000;
 const NX_POW_BITS = 16; // proof-of-work difficulty: ~65k SHA-256 hashes, a fraction of a second in a browser
 
 // GET ?a=token -> one-time signed challenge. Forms must solve it before they can submit.
 if (($_GET['a'] ?? '') === 'token') {
-  if (!nx_rate('token', nx_ip(), 40, 600)) nx_json(['ok' => false], 429);
+  // generous: offices and mobile networks put many visitors behind one IP
+if (!nx_rate('token', nx_ip(), NX_TOKENS_PER_10MIN, 600)) nx_json(['ok' => false], 429);
   $tok = time() . '.' . bin2hex(random_bytes(8));
   nx_json(['ok' => true, 'token' => $tok . '.' . hash_hmac('sha256', $tok, nx_secret()), 'bits' => NX_POW_BITS]);
 }
@@ -44,7 +48,7 @@ $fresh = nx_update('tokens', function (&$d) use ($parts) {
 if (!$fresh) $bot();
 
 // 5. Rate limit per IP.
-if (!nx_rate('lead', $ip, 6, 600)) nx_json(['ok' => false, 'error' => 'Too many submissions. Please try again in a few minutes or message us on WhatsApp.'], 429);
+if (!nx_rate('lead', $ip, NX_LEADS_PER_10MIN, 600)) nx_json(['ok' => false, 'error' => 'Too many submissions. Please try again in a few minutes or message us on WhatsApp.'], 429);
 
 // 6. Spammy content: many links, link-only names, typical spam phrases.
 $text = implode(' ', array_map(fn($k) => nx_str($in[$k] ?? '', 5000), ['name', 'company', 'message']));
