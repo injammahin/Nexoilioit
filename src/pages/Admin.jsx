@@ -117,12 +117,13 @@ function Dashboard({ me, onOut }) {
   const [pw, setPw] = useState(!me.changed);
   const [toast, setToast] = useState('');
   const [loaded, setLoaded] = useState(false);
+  const [mail, setMail] = useState(null);
 
   const load = useCallback(async (quiet) => {
     try {
       const j = await api('list');
       setLeads((old) => { if (quiet && j.leads.length > old.length) setToast(`${j.leads.length - old.length} new lead${j.leads.length - old.length > 1 ? 's' : ''}`); return j.leads; });
-      setStatuses(j.statuses); setLoaded(true);
+      setStatuses(j.statuses); setMail(j.mail || null); setLoaded(true);
     } catch (e) { if (e.auth) onOut(); }
   }, [onOut]);
   useEffect(() => { load(); const t = setInterval(() => load(true), 30000); return () => clearInterval(t); }, [load]);
@@ -156,6 +157,7 @@ function Dashboard({ me, onOut }) {
         <div className="flex items-center gap-4"><img src="/images/logo-light.png" alt="Nexolio IT" width="147" height="44" className="h-9 w-auto" /><span className="hidden h-6 w-px bg-[var(--border)] sm:block" /><span className="hidden text-sm text-slate sm:block">Leads</span></div>
         <div className="flex items-center gap-2">
           <span className="hidden items-center gap-2 text-xs text-slate md:flex"><span className="live-dot" /> Live · refreshes every 30s</span>
+          {mail && <span title={`${mail.info} · ${when(mail.at)}`} className={`hidden rounded-full px-2.5 py-1 text-xs lg:inline ${mail.ok ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'}`}>{mail.ok ? 'Email alerts working' : 'Email alerts failing'}</span>}
           <a href="/api/admin.php?a=export" className="adm-btn"><Icon className="fa-solid fa-arrow-up rotate-180" /> <span className="hidden sm:inline">Download all (CSV)</span><span className="sm:hidden">CSV</span></a>
           <button onClick={() => setPw(true)} className="adm-btn">Password</button>
           <button onClick={async () => { await api('logout', {}).catch(() => {}); onOut(); }} className="adm-btn">Log out</button>
@@ -163,6 +165,7 @@ function Dashboard({ me, onOut }) {
       </header>
 
       <main className="adm-main">
+        {mail && !mail.ok && <p className="adm-warn">Email alerts are not being delivered: {mail.info}. Leads are still saved here.</p>}
         {!me.changed && <p className="adm-warn">You are using the default password. Change it now so nobody else can open your leads.</p>}
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-[repeat(4,1fr)_1.3fr]">
           {stats.map(([l, n], i) => <div key={l} className={`adm-stat ${i === 1 && n ? 'is-hot' : ''}`}><p className="text-sm text-slate">{l}</p><p className="mt-2 text-4xl tabular-nums tracking-[-0.03em] text-ink">{n}</p></div>)}

@@ -41,7 +41,8 @@ switch ($a) {
     nx_json(['ok' => true]);
 
   case 'list':
-    nx_json(['ok' => true, 'leads' => nx_read('leads'), 'statuses' => NX_STATUSES]);
+    $mail = is_file(nx_dir() . '/mail-status.json') ? json_decode((string)file_get_contents(nx_dir() . '/mail-status.json'), true) : null;
+    nx_json(['ok' => true, 'leads' => nx_read('leads'), 'statuses' => NX_STATUSES, 'mail' => $mail]);
 
   case 'update':
     if (!$post) break;
