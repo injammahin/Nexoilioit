@@ -87,12 +87,19 @@ function nx_ip(): string {
   return substr(preg_replace('/[^0-9a-fA-F:.]/', '', $ip), 0, 45);
 }
 
-/** Turnstile secret: NX_TURNSTILE_SECRET env var, or nexolio-data/turnstile-secret.txt (outside public_html). '' = off. */
-function nx_turnstile_secret(): string {
-  $s = getenv('NX_TURNSTILE_SECRET') ?: '';
-  $f = nx_dir() . '/turnstile-secret.txt';
-  if ($s === '' && is_file($f)) $s = trim((string)file_get_contents($f));
-  return $s;
+/** Turnstile keys, both kept on the server in nexolio-data/ (outside public_html):
+    turnstile-site.txt (public site key, sent to the forms) and turnstile-secret.txt (private).
+    The check is ON only when BOTH exist, so the forms and the server can never disagree. */
+function nx_turnstile_keys(): array {
+  $read = function (string $name, string $env): string {
+    $v = getenv($env) ?: '';
+    $f = nx_dir() . "/$name";
+    if ($v === '' && is_file($f)) $v = trim((string)file_get_contents($f));
+    return $v;
+  };
+  $site = $read('turnstile-site.txt', 'NX_TURNSTILE_SITE');
+  $secret = $read('turnstile-secret.txt', 'NX_TURNSTILE_SECRET');
+  return ($site !== '' && $secret !== '') ? [$site, $secret] : ['', ''];
 }
 
 /** Ask Cloudflare whether a Turnstile token is valid. true / false, or null if Cloudflare could not be reached. */

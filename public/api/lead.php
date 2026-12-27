@@ -13,7 +13,7 @@ if (($_GET['a'] ?? '') === 'token') {
   // generous: offices and mobile networks put many visitors behind one IP
 if (!nx_rate('token', nx_ip(), NX_TOKENS_PER_10MIN, 600)) nx_json(['ok' => false], 429);
   $tok = time() . '.' . bin2hex(random_bytes(8));
-  nx_json(['ok' => true, 'token' => $tok . '.' . hash_hmac('sha256', $tok, nx_secret()), 'bits' => NX_POW_BITS]);
+  nx_json(['ok' => true, 'token' => $tok . '.' . hash_hmac('sha256', $tok, nx_secret()), 'bits' => NX_POW_BITS, 'ts' => nx_turnstile_keys()[0]]);
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') nx_json(['ok' => false, 'error' => 'Method not allowed'], 405);
@@ -49,7 +49,7 @@ if (!$fresh) $bot();
 
 // 4b. Cloudflare Turnstile, when a secret is configured. If Cloudflare itself is unreachable the lead is
 // accepted (the token, proof of work and honeypot above still apply) so an outage never loses real clients.
-$tsSecret = nx_turnstile_secret();
+[, $tsSecret] = nx_turnstile_keys();
 if ($tsSecret !== '') {
   $cf = nx_str($in['cf'] ?? '', 2048);
   if ($cf === '') nx_json(['ok' => false, 'error' => 'Please complete the security check and try again.'], 400);

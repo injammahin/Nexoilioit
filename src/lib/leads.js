@@ -1,17 +1,14 @@
 // Sends every form on the site to /api/lead.php (stored for the /admin dashboard).
 
-import { SITE } from '@/data/site';
-
 const KEY = 'nx_src';
 
 /* ---------- Cloudflare Turnstile (bot check) ----------
-   Uses SITE.turnstileSiteKey. Empty = off (forms still use token + proof of work).
-   In development Cloudflare's official always-pass test key is used. The script loads only
-   when someone starts filling a form, so pages stay light. */
-const TS_KEY = import.meta.env.DEV ? '1x00000000000000000000AA' : SITE.turnstileSiteKey || '';
+   The site key comes from the server with the form token (it is on only when the server has both keys),
+   so the website and the server always agree. The script loads only when someone starts a form. */
 let ts = null;
+let tsKey = '';
 function loadTurnstile() {
-  if (!TS_KEY || typeof window === 'undefined') return Promise.resolve(false);
+  if (!tsKey || typeof window === 'undefined') return Promise.resolve(false);
   if (ts) return ts.ready;
   ts = { id: null, done: null };
   ts.ready = new Promise((resolve) => {
@@ -20,7 +17,7 @@ function loadTurnstile() {
       box.className = 'ts-box';
       document.body.appendChild(box);
       ts.id = window.turnstile.render(box, {
-        sitekey: TS_KEY, execution: 'execute', appearance: 'interaction-only',
+        sitekey: tsKey, execution: 'execute', appearance: 'interaction-only',
         callback: (t) => ts.done?.(t), 'error-callback': () => ts.done?.(''), 'timeout-callback': () => ts.done?.(''),
       });
       resolve(true);
@@ -35,7 +32,7 @@ function loadTurnstile() {
 }
 /** A fresh one-time Turnstile token ('' when Turnstile is off or could not load: the server decides). */
 async function turnstileToken() {
-  if (!TS_KEY) return '';
+  if (!tsKey) return '';
   const ok = await Promise.race([loadTurnstile(), new Promise((r) => setTimeout(() => r(false), 8000))]);
   if (!ok || !window.turnstile) return '';
   return new Promise((resolve) => {
@@ -46,7 +43,11 @@ async function turnstileToken() {
   });
 }
 if (typeof document !== 'undefined') {
-  const warm = (e) => { if (e.target.closest?.('form')) { loadTurnstile(); document.removeEventListener('focusin', warm); } };
+  const warm = (e) => {
+    if (!e.target.closest?.('form')) return;
+    document.removeEventListener('focusin', warm);
+    prepareLead()?.then((c) => { if (c?.ts) { tsKey = c.ts; loadTurnstile(); } });
+  };
   document.addEventListener('focusin', warm);
 }
 
@@ -103,6 +104,7 @@ export function prepareLead() {
 async function solve() {
   const c = await prepareLead();
   if (!c?.token) { challenge = null; throw new Error('Could not reach the server. Please try again or message us on WhatsApp.'); } // next try fetches a new token
+  if (c.ts) tsKey = c.ts; // Turnstile is on: the server sent its site key
   const wait = 3200 - (Date.now() - challenge.at);
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   const limit = 2 ** (32 - c.bits);
