@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Icon from '@/components/Icon';
+import { LeadCard, STATUS_STYLE, when, ago, usd, countryOf, countryKey, sourceLabel, pretty, show, extrasOf, searchText } from '@/pages/AdminCard';
 
 // Leads dashboard. Talks to /api/admin.php (PHP, session cookie). Not indexed.
 const api = async (a, body) => {
@@ -10,16 +11,8 @@ const api = async (a, body) => {
   return j;
 };
 
-const STATUS_STYLE = {
-  new: 'bg-brand-50 text-brand-700', contacted: 'bg-sky-50 text-sky-700', qualified: 'bg-amber-50 text-amber-700', proposal: 'bg-violet-50 text-violet-700',
-  won: 'bg-emerald-50 text-emerald-700', lost: 'bg-slate-100 text-slate-600', spam: 'bg-rose-50 text-rose-700',
-};
-const when = (d) => new Date(d).toLocaleString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-const ago = (d) => { const s = (Date.now() - new Date(d)) / 1000; return s < 3600 ? `${Math.max(1, s / 60 | 0)}m ago` : s < 86400 ? `${s / 3600 | 0}h ago` : `${s / 86400 | 0}d ago`; };
-const usd = (n) => '$' + Math.round(n).toLocaleString('en-US');
-
 function csv(rows) {
-  const cols = ['created', 'status', 'name', 'email', 'phone', 'company', 'country', 'service', 'package', 'budget', 'timeline', 'source', 'message', 'estimate', 'page', 'referrer', 'utm', 'notes'];
+  const cols = ['created', 'status', 'name', 'email', 'phone', 'company', 'country', 'geo', 'service', 'package', 'budget', 'timeline', 'source', 'message', 'estimate', 'page', 'referrer', 'utm', 'extra', 'notes'];
   const esc = (v) => { const s = v && typeof v === 'object' ? JSON.stringify(v) : String(v ?? ''); const t = /^[=+\-@]/.test(s) ? `'${s}` : s; return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
   const text = '\uFEFF' + [cols.join(','), ...rows.map((r) => cols.map((c) => esc(r[c])).join(','))].join('\n');
   const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text], { type: 'text/csv' })), download: `nexolio-leads-selected-${new Date().toISOString().slice(0, 10)}.csv` });
@@ -73,7 +66,7 @@ function Detail({ lead, statuses, onSave, onDelete, onClose }) {
   const [notes, setNotes] = useState(lead.notes || '');
   useEffect(() => setNotes(lead.notes || ''), [lead.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const e = lead.estimate;
-  const rows = [['Email', lead.email], ['Phone / WhatsApp', lead.phone], ['Company', lead.company], ['Country', lead.country], ['Service', lead.service], ['Package', lead.package], ['Budget', lead.budget], ['Timeline', lead.timeline], ['Form', lead.source], ['Page', lead.page], ['Came from', lead.referrer || 'Direct'], ['Received', when(lead.created)]].filter(([, v]) => v);
+  const rows = [['Email', lead.email], ['Phone / WhatsApp', lead.phone], ['Company', lead.company], ['Country', countryOf(lead)], ['Service', lead.service], ['Package', lead.package], ['Budget', lead.budget], ['Timeline', lead.timeline], ['Form', sourceLabel(lead.source)], ['Page', lead.page], ['Came from', lead.referrer || 'Direct'], ['Received', when(lead.created)]].filter(([, v]) => v);
   const utm = Object.entries(lead.utm || {}).filter(([, v]) => v);
   const wa = (lead.phone || '').replace(/\D/g, '');
   return (
@@ -102,6 +95,7 @@ function Detail({ lead, statuses, onSave, onDelete, onClose }) {
         </div>
       )}
       <dl className="mt-6 grid gap-2.5 text-sm">{rows.map(([k, v]) => <div key={k} className="flex gap-3"><dt className="w-32 shrink-0 text-slate">{k}</dt><dd className="min-w-0 break-words text-ink">{v}</dd></div>)}</dl>
+      {!!extrasOf(lead).length && <dl className="mt-5 grid gap-2.5 border-t pt-5 text-sm">{extrasOf(lead).map(([k, v]) => <div key={k} className="flex gap-3"><dt className="w-32 shrink-0 text-slate">{pretty(k)}</dt><dd className="min-w-0 break-words text-ink">{show(v)}</dd></div>)}</dl>}
       {!!utm.length && <div className="mt-5 flex flex-wrap gap-1.5">{utm.map(([k, v]) => <span key={k} className="rounded-full bg-mist px-2.5 py-1 text-xs text-slate">{k}: {v}</span>)}</div>}
       <label className="mt-6 grid gap-2"><span className="text-xs uppercase tracking-[.1em] text-slate">Private notes</span>
         <textarea value={notes} onChange={(ev) => setNotes(ev.target.value)} rows={4} className="field-x h-auto py-3" placeholder="Call notes, next steps…" />
@@ -139,12 +133,12 @@ function Dashboard({ me, onOut }) {
     const since = { all: 0, today: Date.now() - 864e5, week: Date.now() - 7 * 864e5, month: Date.now() - 30 * 864e5 }[range];
     const s = q.toLowerCase();
     return leads.filter((l) => (status === 'all' || l.status === status) && (src === 'all' || l.source === src) && new Date(l.created) >= since &&
-      (!s || [l.name, l.email, l.phone, l.company, l.country, l.service, l.message, l.notes].join(' ').toLowerCase().includes(s)));
+      (!s || searchText(l).includes(s)));
   }, [leads, q, status, src, range]);
 
   const week = leads.filter((l) => new Date(l.created) > Date.now() - 7 * 864e5).length;
   const stats = [['Total leads', leads.length], ['New, not contacted', leads.filter((l) => l.status === 'new').length], ['Last 7 days', week], ['Won', leads.filter((l) => l.status === 'won').length]];
-  const top = Object.entries(leads.reduce((a, l) => ((a[l.country || 'Unknown'] = (a[l.country || 'Unknown'] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const top = Object.entries(leads.reduce((a, l) => ((a[countryKey(l)] = (a[countryKey(l)] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1]).slice(0, 5);
 
   const save = async (patch) => { const j = await api('update', patch); setLeads((ls) => ls.map((l) => (l.id === j.lead.id ? j.lead : l))); setToast('Saved'); };
   const del = async (ids) => {
@@ -162,7 +156,7 @@ function Dashboard({ me, onOut }) {
         <div className="flex items-center gap-4"><img src="/images/logo-light.png" alt="Nexolio IT" width="147" height="44" className="h-9 w-auto" /><span className="hidden h-6 w-px bg-[var(--border)] sm:block" /><span className="hidden text-sm text-slate sm:block">Leads</span></div>
         <div className="flex items-center gap-2">
           <span className="hidden items-center gap-2 text-xs text-slate md:flex"><span className="live-dot" /> Live · refreshes every 30s</span>
-          <a href="/api/admin.php?a=export" className="adm-btn"><Icon className="fa-solid fa-arrow-up rotate-180" /> Download all (CSV)</a>
+          <a href="/api/admin.php?a=export" className="adm-btn"><Icon className="fa-solid fa-arrow-up rotate-180" /> <span className="hidden sm:inline">Download all (CSV)</span><span className="sm:hidden">CSV</span></a>
           <button onClick={() => setPw(true)} className="adm-btn">Password</button>
           <button onClick={async () => { await api('logout', {}).catch(() => {}); onOut(); }} className="adm-btn">Log out</button>
         </div>
@@ -170,15 +164,15 @@ function Dashboard({ me, onOut }) {
 
       <main className="adm-main">
         {!me.changed && <p className="adm-warn">You are using the default password. Change it now so nobody else can open your leads.</p>}
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[repeat(4,1fr)_1.3fr]">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-[repeat(4,1fr)_1.3fr]">
           {stats.map(([l, n], i) => <div key={l} className={`adm-stat ${i === 1 && n ? 'is-hot' : ''}`}><p className="text-sm text-slate">{l}</p><p className="mt-2 text-4xl tabular-nums tracking-[-0.03em] text-ink">{n}</p></div>)}
-          <div className="adm-stat"><p className="text-sm text-slate">Top countries</p><div className="mt-2 grid gap-1">{top.length ? top.map(([c, n]) => <p key={c} className="flex justify-between text-sm"><span className="truncate text-ink">{c}</span><span className="tabular-nums text-slate">{n}</span></p>) : <p className="text-sm text-slate">No leads yet</p>}</div></div>
+          <div className="adm-stat col-span-2 lg:col-span-1"><p className="text-sm text-slate">Top countries</p><div className="mt-2 grid gap-1">{top.length ? top.map(([c, n]) => <p key={c} className="flex justify-between text-sm"><span className="truncate text-ink">{c}</span><span className="tabular-nums text-slate">{n}</span></p>) : <p className="text-sm text-slate">No leads yet</p>}</div></div>
         </div>
 
         <div className="adm-bar">
           <label className="relative min-w-[220px] flex-1"><Icon className="fa-solid fa-globe pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-xs text-slate" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, email, phone, message…" className="field-x pl-10" aria-label="Search leads" /></label>
           <select value={status} onChange={(e) => setStatus(e.target.value)} className="field-x w-auto capitalize" aria-label="Status"><option value="all">All statuses</option>{statuses.map((s) => <option key={s} value={s}>{s}</option>)}</select>
-          <select value={src} onChange={(e) => setSrc(e.target.value)} className="field-x w-auto capitalize" aria-label="Form"><option value="all">All forms</option>{sources.map((s) => <option key={s} value={s}>{s}</option>)}</select>
+          <select value={src} onChange={(e) => setSrc(e.target.value)} className="field-x w-auto capitalize" aria-label="Form"><option value="all">All forms</option>{sources.map((s) => <option key={s} value={s}>{sourceLabel(s)}</option>)}</select>
           <select value={range} onChange={(e) => setRange(e.target.value)} className="field-x w-auto" aria-label="Date"><option value="all">All time</option><option value="today">Last 24 hours</option><option value="week">Last 7 days</option><option value="month">Last 30 days</option></select>
         </div>
 
@@ -191,24 +185,14 @@ function Dashboard({ me, onOut }) {
           </div>
         )}
 
-        <div className="adm-table">
-          <div className="adm-row adm-head">
-            <input type="checkbox" checked={allOn} onChange={toggleAll} aria-label="Select all" />
-            <span>Lead</span><span className="hidden md:block">Service / estimate</span><span className="hidden lg:block">Country</span><span className="hidden lg:block">Form</span><span>Status</span><span className="hidden sm:block text-right">Received</span>
-          </div>
-          {!loaded && <p className="p-10 text-center text-sm text-slate">Loading leads…</p>}
-          {loaded && !list.length && <p className="p-14 text-center text-slate">{leads.length ? 'No leads match these filters.' : 'No leads yet. They will appear here the moment someone submits a form.'}</p>}
-          {list.map((l) => (
-            <div key={l.id} className={`adm-row ${open === l.id ? 'is-open' : ''} ${l.status === 'new' ? 'is-new' : ''}`} onClick={() => setOpen(l.id)}>
-              <input type="checkbox" checked={sel.has(l.id)} onChange={() => toggle(l.id)} onClick={(e) => e.stopPropagation()} aria-label={`Select ${l.name || l.email}`} />
-              <span className="min-w-0"><span className="block truncate text-[15px] text-ink">{l.name || '—'}</span><span className="block truncate text-xs text-slate">{l.email || l.phone}</span></span>
-              <span className="hidden min-w-0 md:block"><span className="block truncate text-sm text-ink">{l.package || l.service || '—'}</span><span className="block truncate text-xs text-slate">{l.estimate?.low ? `${usd(l.estimate.low)} to ${usd(l.estimate.high)}` : l.budget || ''}</span></span>
-              <span className="hidden truncate text-sm text-slate lg:block">{l.country || '—'}</span>
-              <span className="hidden truncate text-sm capitalize text-slate lg:block">{l.source}</span>
-              <span><span className={`rounded-full px-2.5 py-1 text-xs capitalize ${STATUS_STYLE[l.status] || ''}`}>{l.status}</span></span>
-              <span className="hidden text-right text-xs text-slate sm:block" title={when(l.created)}>{ago(l.created)}</span>
-            </div>
-          ))}
+        <div className="adm-list-head">
+          <label className="flex items-center gap-3 text-sm text-slate"><input type="checkbox" checked={allOn} onChange={toggleAll} aria-label="Select all" /> Select all</label>
+          <span className="text-xs text-slate">Click a lead for status, notes and the full estimate</span>
+        </div>
+        <div className="grid gap-3">
+          {!loaded && <p className="adm-empty">Loading leads…</p>}
+          {loaded && !list.length && <p className="adm-empty">{leads.length ? 'No leads match these filters.' : 'No leads yet. They will appear here the moment someone submits a form.'}</p>}
+          {list.map((l) => <LeadCard key={l.id} l={l} selected={sel.has(l.id)} open={open === l.id} onToggle={() => toggle(l.id)} onOpen={() => setOpen(l.id)} />)}
         </div>
         <p className="mt-4 text-xs text-slate">Showing {list.length} of {leads.length} leads · Signed in as {me.email}</p>
       </main>

@@ -87,6 +87,19 @@ function nx_ip(): string {
   return substr(preg_replace('/[^0-9a-fA-F:.]/', '', $ip), 0, 45);
 }
 
+/** True when the request really arrived through Cloudflare's network. */
+function nx_via_cf(): bool {
+  $remote = $_SERVER['REMOTE_ADDR'] ?? '';
+  foreach (NX_CF_RANGES as $r) if (nx_in_cidr($remote, $r)) return true;
+  return false;
+}
+
+/** Visitor country code from Cloudflare (e.g. "US"), '' when unknown. */
+function nx_geo(): string {
+  $c = strtoupper(preg_replace('/[^A-Za-z]/', '', $_SERVER['HTTP_CF_IPCOUNTRY'] ?? ''));
+  return (strlen($c) === 2 && $c !== 'XX' && $c !== 'T1' && nx_via_cf()) ? $c : '';
+}
+
 /** Turnstile keys, both kept on the server in nexolio-data/ (outside public_html):
     turnstile-site.txt (public site key, sent to the forms) and turnstile-secret.txt (private).
     The check is ON only when BOTH exist, so the forms and the server can never disagree. */

@@ -89,6 +89,7 @@ $lead = [
   'utm' => nx_clean($in['utm'] ?? []),
   'estimate' => nx_clean($in['estimate'] ?? null),
   'extra' => nx_clean(array_diff_key(is_array($in['extra'] ?? null) ? $in['extra'] : [], array_flip($known))),
+  'geo' => nx_geo(),
   'ip' => $ip,
   'ua' => nx_str($_SERVER['HTTP_USER_AGENT'] ?? '', 300),
 ];

@@ -78,7 +78,7 @@ switch ($a) {
     header('Content-Disposition: attachment; filename="nexolio-leads-' . gmdate('Y-m-d') . '.csv"');
     $out = fopen('php://output', 'w');
     fwrite($out, "\xEF\xBB\xBF");
-    $cols = ['created', 'status', 'name', 'email', 'phone', 'company', 'country', 'service', 'package', 'budget', 'timeline', 'source', 'message', 'estimate', 'page', 'referrer', 'utm', 'extra', 'notes'];
+    $cols = ['created', 'status', 'name', 'email', 'phone', 'company', 'country', 'geo', 'service', 'package', 'budget', 'timeline', 'source', 'message', 'estimate', 'page', 'referrer', 'utm', 'extra', 'notes'];
     fputcsv($out, $cols);
     foreach ($leads as $l) {
       $row = [];

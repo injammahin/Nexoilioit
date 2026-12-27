@@ -548,3 +548,42 @@ button.calc-mod:hover { border-color: #c4b5fd; }
 /* Cloudflare Turnstile: invisible unless Cloudflare needs the visitor to click */
 .ts-box { position: fixed; left: 50%; bottom: 16px; z-index: 9999; transform: translateX(-50%); }
 .ts-box:empty { display: none; }
+
+/* ---------- Admin: lead cards (everything the visitor sent, at a glance) ---------- */
+.adm-list-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .6rem; padding: 0 .25rem; }
+.adm-list-head input, .adm-card-head input { width: 16px; height: 16px; accent-color: #6a3df0; cursor: pointer; flex-shrink: 0; }
+.adm-empty { padding: 3.5rem 1rem; border: 1px dashed var(--border); border-radius: 8px; background: #fff; text-align: center; color: var(--color-slate); }
+.adm-card { position: relative; padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: 10px; background: #fff; cursor: pointer; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.adm-card:hover { border-color: #d9ccff; box-shadow: 0 18px 40px -28px rgba(76,29,149,.45); }
+.adm-card.is-open { border-color: var(--color-brand-500); box-shadow: 0 0 0 3px rgba(106,61,240,.12); }
+.adm-card.is-new::before { content: ''; position: absolute; left: -1px; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: linear-gradient(180deg, #6a3df0, #b14dff); }
+.adm-card-head { display: flex; align-items: center; gap: .85rem; }
+.adm-avatar { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; flex-shrink: 0; border-radius: 999px; background: linear-gradient(145deg, #f3efff, #e6dcff); color: var(--color-brand-600); font-size: .8rem; letter-spacing: .04em; }
+.adm-card-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .5rem; }
+.adm-src { padding: .25rem .6rem; border: 1px solid var(--border); border-radius: 999px; font-size: .72rem; color: var(--color-slate); text-transform: capitalize; white-space: nowrap; }
+.adm-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin-top: .95rem; }
+.adm-facts > div { min-width: 0; padding: .55rem .7rem; border-radius: 6px; background: #f8f9fc; }
+.adm-facts dt { font-size: .68rem; text-transform: uppercase; letter-spacing: .07em; color: #8a94a6; }
+.adm-facts dd { margin-top: 2px; overflow-wrap: anywhere; font-size: .875rem; color: var(--color-ink); }
+.adm-facts-sm > div { background: #fbfaff; border: 1px dashed #e6defe; }
+.adm-msg { margin-top: .75rem; padding: .75rem .9rem; border-left: 3px solid #e6defe; border-radius: 0 6px 6px 0; background: #fcfbff; font-size: .9rem; line-height: 1.55; color: var(--color-ink); white-space: pre-wrap; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.adm-card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--border); }
+.adm-utm { display: inline-block; margin-left: .4rem; padding: .1rem .45rem; border-radius: 999px; background: var(--color-brand-50); color: var(--color-brand-600); }
+.adm-btn-sm { height: 2rem; padding: 0 .7rem; font-size: .78rem; }
+.adm-btn-wa:hover { border-color: #86efac; background: #f0fdf4; }
+@media (max-width: 1024px) { .adm-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .adm-card { padding: .95rem; }
+  .adm-card-head { flex-wrap: wrap; }
+  .adm-card-meta { width: 100%; justify-content: flex-start; padding-left: calc(16px + .85rem); }
+  .adm-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adm-card-foot > div { width: 100%; }
+  .adm-card-foot .adm-btn-sm { flex: 1; justify-content: center; }
+}
+@media (max-width: 640px) {
+  .adm-top { padding: .7rem .9rem; }
+  .adm-top img { height: 1.75rem; }
+  .adm-top .adm-btn { height: 2.1rem; padding: 0 .65rem; font-size: .8rem; }
+  .adm-stat { padding: 1rem; }
+  .adm-stat .text-4xl { font-size: 1.9rem; }
+}
