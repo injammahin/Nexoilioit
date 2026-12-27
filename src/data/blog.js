@@ -1,4 +1,5 @@
 import { AI_RAW } from './blog-ai.js';
+import LONG from './blog-long.json';
 // Blog articles. Body markup: blank-line separated blocks; "## " = h2, "- " lines = list.
 // Each post maps to a solution page (sol) so every article ends in a relevant call to action.
 const RAW = [
@@ -1352,5 +1353,20 @@ const ai = AI_RAW.map((s, i) => {
   return { slug, category, sol, title, meta, description, excerpt: description, keywords: kw.split(';'), body, date: d.toISOString().slice(0, 10), read: `${Math.max(2, Math.round(words(body) / 200))} min read`, cover: `/images/blog/${slug}.webp`, words: words(body) };
 });
 POSTS.push(...ai);
+
+// Long-form guides: metadata is in blog-long.json (built by scripts/blog-index.mjs); each body is its own
+// lazily loaded .md chunk so the blog list never downloads 100+ long articles.
+const BODIES = import.meta.glob('./posts/*.md', { query: '?raw', import: 'default' });
+const cache = {};
+POSTS.push(...LONG.map((p) => ({ ...p, excerpt: p.description, body: null })));
+/** Article text if already loaded (short posts always are). */
+export const bodyOf = (p) => p.body ?? cache[p.slug] ?? null;
+/** Load a long article's text (used before prerender/hydration and on client navigation). */
+export function loadBody(slug) {
+  if (cache[slug] != null) return Promise.resolve(cache[slug]);
+  const load = BODIES[`./posts/${slug}.md`];
+  if (!load) return Promise.resolve(null);
+  return load().then((raw) => (cache[slug] = raw.replace(/\r\n/g, '\n').split('\n').slice(1).join('\n').trim()));
+}
 POSTS.sort((a, b) => b.date.localeCompare(a.date));
 export const CATEGORIES = [...new Set(POSTS.map((p) => p.category))];

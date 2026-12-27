@@ -23,20 +23,28 @@ const Legal = page(() => import('@/pages/Legal'));
 const SolutionPage = page(() => import('@/pages/Solution'), (m) => m.SolutionPage);
 const LocationPage = page(() => import('@/pages/Solution'), (m) => m.LocationPage);
 const SolutionsIndex = page(() => import('@/pages/Solution'), (m) => m.SolutionsIndex);
+const Pricing = page(() => import('@/pages/Pricing'));
+const Package = page(() => import('@/pages/Package'));
+const Admin = page(() => import('@/pages/Admin'));
 
 const LAZY = [
   [/^\/?$/, Home],
   [/^\/insights\/?$/, Insights], [/^\/insights\/.+/, Post], [/^\/services/, Services], [/^\/work/, Work],
   [/^\/products/, Products], [/^\/industries/, Industries], [/^\/company/, Company], [/^\/contact/, Contact],
-  [/^\/(privacy|terms)/, Legal], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\//, LocationPage],
+  [/^\/(privacy|terms)/, Legal], [/^\/pricing/, Pricing], [/^\/packages\//, Package], [/^\/admin/, Admin], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\//, LocationPage],
 ];
 /** Load the page chunk for a path before render/hydrate. */
-export const preloadRoute = (path) => LAZY.find(([re]) => re.test(path))?.[1].preload() ?? Promise.resolve();
+export const preloadRoute = (path) => {
+  const page = LAZY.find(([re]) => re.test(path))?.[1].preload() ?? Promise.resolve();
+  const post = path.match(/^\/insights\/([^/]+)/);
+  // long articles: load the text too, so prerender and hydration render it immediately
+  return post ? Promise.all([page, import('@/data/blog').then((m) => m.loadBody(post[1]))]) : page;
+};
 import Layout from '@/components/Layout';
 import NotFound from '@/pages/NotFound';
 import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
 
-export const ROUTES = ['/', '/services', '/products', '/work', '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), ...LOCATIONS.map((l) => `/locations/${l.slug}`)];
+export const ROUTES = ['/', '/services', '/products', '/work', '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', '/pricing', '/packages/website-seo-growth-package', '/admin', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), ...LOCATIONS.map((l) => `/locations/${l.slug}`)];
 
 export default function App() {
   return (
@@ -54,6 +62,9 @@ export default function App() {
         <Route path="/solutions" element={<SolutionsIndex />} />
         <Route path="/solutions/:slug" element={<SolutionPage />} />
         <Route path="/locations/:slug" element={<LocationPage />} />
+        <Route path="/pricing" element={<Pricing />} />
+        <Route path="/packages/:slug" element={<Package />} />
+        <Route path="/admin" element={<Admin />} />
         <Route path="/privacy" element={<Legal kind="privacy" />} />
         <Route path="/terms" element={<Legal kind="terms" />} />
         <Route path="*" element={<NotFound />} />

@@ -2,7 +2,11 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
 import * as fa from '@fortawesome/free-solid-svg-icons';
-import { POSTS } from '../src/data/blog.js';
+// Long guides come from the generated index; older posts from blog.js when Node can load it.
+const LONG = JSON.parse(fs.readFileSync('src/data/blog-long.json', 'utf8'));
+let OLD = [];
+try { ({ POSTS: OLD } = await import('../src/data/blog.js')); } catch { /* blog.js uses Vite-only imports; its covers already exist */ }
+const POSTS = [...LONG, ...OLD.filter((p) => !p.long)];
 
 const W = 1200, H = 630;
 const THEME = {
@@ -24,6 +28,10 @@ const THEME = {
   'Vibe Coding': ['faCode', '#7c3aed', '#fb923c'],
   'AI for Business': ['faBrain', '#5b21b6', '#f472b6'],
   'AI Search & SEO': ['faMagnifyingGlass', '#4338ca', '#a3e635'],
+  'Country Guides': ['faEarthAmericas', '#4f46e5', '#38bdf8'],
+  'Cost & Pricing': ['faCalculator', '#6a3df0', '#4ade80'],
+  'Hiring & Outsourcing': ['faUsers', '#5b21b6', '#fbbf24'],
+  'Industry Guides': ['faBuilding', '#4338ca', '#fb7185'],
 };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const wrap = (text, max) => {

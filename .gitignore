@@ -11,3 +11,6 @@ Thumbs.db
 assets-archive
 .vite
 dist-ssr
+
+# leads storage (server only)
+nexolio-data

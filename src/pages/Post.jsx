@@ -5,17 +5,57 @@ import Seo from '@/components/Seo';
 import Ribbons from '@/components/Ribbons';
 import { Btn, Cta } from '@/components/Ui';
 import { SITE } from '@/data/site';
-import { POSTS } from '@/data/blog';
+import { POSTS, bodyOf, loadBody } from '@/data/blog';
+import LeadForm from '@/components/LeadForm';
+import { faqSchema } from '@/components/Faq';
 import { SOLUTIONS } from '@/data/solutions';
 import { fmt } from '@/pages/Insights';
 import NotFound from '@/pages/NotFound';
 
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-const parse = (body) => body.split(/\n\n+/).map((b) => {
+const parse = (body) => body.split(/\n\n+/).map((b) => b.trim()).filter(Boolean).map((b) => {
   if (b.startsWith('## ')) return { t: 'h2', text: b.slice(3), id: slugify(b.slice(3)) };
-  if (b.split('\n').every((l) => l.startsWith('- '))) return { t: 'ul', items: b.split('\n').map((l) => l.slice(2)) };
+  if (b.startsWith('### ')) return { t: 'h3', text: b.slice(4) };
+  const lines = b.split('\n');
+  if (lines.every((l) => l.startsWith('- '))) return { t: 'ul', items: lines.map((l) => l.slice(2)) };
+  if (lines.every((l) => /^\d+\.\s/.test(l))) return { t: 'ol', items: lines.map((l) => l.replace(/^\d+\.\s/, '')) };
   return { t: 'p', text: b };
 });
+
+/** Inline markup: [anchor](/internal-path) becomes a router link. */
+const LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+function Inline({ text }) {
+  const out = []; let last = 0;
+  for (const m of text.matchAll(LINK)) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    out.push(<Link key={m.index} to={m[2]}>{m[1]}</Link>);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+const plain = (t) => t.replace(LINK, '$1');
+
+/** "## Frequently asked questions" section: ### question + answer paragraphs become FAQ rich results. */
+function faqsOf(blocks) {
+  const start = blocks.findIndex((b) => b.t === 'h2' && /frequently asked|faq/i.test(b.text));
+  if (start < 0) return [];
+  const out = [];
+  for (const b of blocks.slice(start + 1)) {
+    if (b.t === 'h2') break;
+    if (b.t === 'h3') out.push([b.text, '']);
+    else if (out.length && b.t === 'p') out[out.length - 1][1] += (out[out.length - 1][1] ? ' ' : '') + plain(b.text);
+  }
+  return out.filter(([, a]) => a);
+}
+
+function Block({ b }) {
+  if (b.t === 'h2') return <h2 id={b.id} className="scroll-mt-28">{b.text}</h2>;
+  if (b.t === 'h3') return <h3>{b.text}</h3>;
+  if (b.t === 'ul') return <ul>{b.items.map((it, i) => <li key={i}><Inline text={it} /></li>)}</ul>;
+  if (b.t === 'ol') return <ol>{b.items.map((it, i) => <li key={i}><Inline text={it} /></li>)}</ol>;
+  return <p><Inline text={b.text} /></p>;
+}
 
 function InlineCta({ sol }) {
   return (
@@ -24,8 +64,8 @@ function InlineCta({ sol }) {
       <p className="mt-2 text-xl tracking-tight text-ink">Need {sol.name.toLowerCase()} for your business?</p>
       <p className="mt-1.5 text-[15px] leading-6 text-slate">Tell us what you need and get a fixed-price proposal within 24 hours.</p>
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow>Get my estimate</Btn>
-        <Btn to={`/solutions/${sol.slug}`} variant="ghost">Learn about {sol.name}</Btn>
+        <Btn to="/pricing" arrow>Calculate my cost</Btn>
+        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} variant="ghost">Get a free estimate</Btn>
       </div>
     </aside>
   );
@@ -48,7 +88,12 @@ export default function Post() {
   const { slug } = useParams();
   const p = POSTS.find((x) => x.slug === slug);
   const [active, setActive] = useState('');
-  const blocks = p ? parse(p.body) : [];
+  // Long articles load their text on demand (the prerendered HTML already contains it).
+  const [, setLoaded] = useState(0);
+  const body = p && bodyOf(p);
+  useEffect(() => { if (p && body == null) loadBody(p.slug).then(() => setLoaded((n) => n + 1)); }, [p, body]);
+  const blocks = body ? parse(body) : [];
+  const faqs = faqsOf(blocks);
   const toc = blocks.filter((b) => b.t === 'h2');
 
   useEffect(() => {
@@ -56,11 +101,15 @@ export default function Post() {
     const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setActive(e.target.id)), { rootMargin: '-20% 0px -70% 0px' });
     toc.forEach((h) => { const el = document.getElementById(h.id); el && io.observe(el); });
     return () => io.disconnect();
-  }, [slug]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [slug, toc.length]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!p) return <NotFound />;
   const sol = SOLUTIONS.find((s) => s.slug === p.sol) || SOLUTIONS[0];
   const url = `${SITE.url}/insights/${p.slug}`;
+  // Neighbours in the same category (wrapping), so internal links spread evenly across every guide.
+  const same = POSTS.filter((x) => x.category === p.category);
+  const at = same.findIndex((x) => x.slug === p.slug);
+  const more = [...same.slice(at + 1), ...same.slice(0, at)].slice(3, 11);
   const related = [...POSTS.filter((x) => x.slug !== p.slug && x.category === p.category), ...POSTS.filter((x) => x.slug !== p.slug && x.category !== p.category && x.sol === p.sol)].slice(0, 3);
   const ctaAt = toc.length > 2 ? blocks.indexOf(toc[2]) : -1;
 
@@ -72,11 +121,12 @@ export default function Post() {
     author: { '@type': 'Organization', name: 'Nexolio IT', url: SITE.url }, publisher: { '@id': `${SITE.url}/#org` },
     about: { '@type': 'Service', name: sol.name, url: `${SITE.url}/solutions/${sol.slug}` },
   };
+  const schemas = faqs.length ? [schema, faqSchema(faqs)] : schema;
 
   return (
     <>
       <Seo fullTitle={`${p.meta} | Nexolio IT`} title={p.title} crumb={p.title} trail={[['Insights', '/insights']]} description={p.description} image={p.cover} type="article" keywords={p.keywords}
-        article={{ published: p.date, section: p.category, tags: p.keywords }} schema={schema} />
+        article={{ published: p.date, section: p.category, tags: p.keywords }} schema={schemas} />
 
       <article>
         <header className="hero hero-sm grid-lines relative overflow-hidden">
@@ -114,9 +164,16 @@ export default function Post() {
                 {blocks.map((b, i) => (
                   <div key={i} className="contents">
                     {i === ctaAt && <InlineCta sol={sol} />}
-                    {b.t === 'h2' ? <h2 id={b.id} className="scroll-mt-28">{b.text}</h2> : b.t === 'ul' ? <ul>{b.items.map((it) => <li key={it}>{it}</li>)}</ul> : <p>{b.text}</p>}
+                    <Block b={b} />
                   </div>
                 ))}
+                {!blocks.length && <div className="grid gap-4" aria-busy="true">{[90, 100, 80, 95, 70].map((w, i) => <div key={i} className="skel" style={{ width: `${w}%` }} />)}</div>}
+              </div>
+              <div className="post-end">
+                <p className="relative text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Free estimate · 24h reply</p>
+                <p className="relative mt-2 text-2xl tracking-tight text-white">Ready to build your {sol.name.toLowerCase()} project?</p>
+                <p className="relative mt-1.5 max-w-lg text-sm leading-6 text-white/60">Tell us what you need. A senior engineer replies within 24 hours with a fixed-price proposal.</p>
+                <LeadForm source="blog" dark service={sol.name} extra={{ extra: { article: p.slug } }} className="mt-6" />
               </div>
               <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-y py-5">
                 <div className="flex flex-wrap gap-1.5">{p.keywords.slice(0, 3).map((k) => <span key={k} className="rounded-full bg-mist px-3 py-1 text-xs text-slate">{k}</span>)}</div>
@@ -136,7 +193,8 @@ export default function Post() {
                 <ul className="mt-5 grid gap-2.5 text-sm text-white/70">
                   {['Reply within 24 hours', 'Fixed-price proposal', 'You own 100% of the code', '5.0 rating from clients'].map((x) => <li key={x} className="flex items-center gap-2.5"><span className="h-px w-3 bg-[#b9a4ff]" />{x}</li>)}
                 </ul>
-                <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow className="mt-6 h-11 w-full justify-center">Start my project</Btn>
+                <LeadForm source="blog-sidebar" dark service={sol.name} fields={[]} cta="Get my estimate" extra={{ extra: { article: p.slug } }} className="post-lead-form mt-6" />
+                <Link to="/pricing" className="mt-4 flex items-center justify-center gap-1.5 text-sm text-white/60 hover:text-white">Or use the cost calculator <Icon className="fa-solid fa-arrow-right text-[10px]" /></Link>
                 <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I read "${p.title}" and want to discuss a project.`)}`} target="_blank" rel="noopener" className="mt-2.5 flex h-11 items-center justify-center gap-2 rounded-full border border-white/15 text-sm text-white/85 transition hover:bg-white/10"><Icon className="fa-brands fa-whatsapp" /> Chat on WhatsApp</a>
               </div>
             </aside>
@@ -156,6 +214,16 @@ export default function Post() {
                 </Link>
               ))}
             </div>
+          </div>
+        </section>
+      )}
+      {more.length > 0 && (
+        <section className="section border-t pt-14" aria-labelledby="more-guides">
+          <div className="shell">
+            <p id="more-guides" className="eyebrow">More {p.category.toLowerCase()} guides</p>
+            <ul className="mt-6 grid gap-x-10 gap-y-3 md:grid-cols-2">
+              {more.map((r) => <li key={r.slug}><Link to={`/insights/${r.slug}`} className="group flex items-start gap-3 text-[15px] leading-6 text-slate hover:text-brand-600"><span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-brand-300" />{r.title}</Link></li>)}
+            </ul>
           </div>
         </section>
       )}

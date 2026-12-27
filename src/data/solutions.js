@@ -34,7 +34,7 @@ export const SOLUTIONS = [
     why: ['Mobile-first and tuned for Core Web Vitals', 'On-page and technical SEO included', 'Editable by your team after launch', 'Launch support and training included'],
     work: ['greg-deskin', 'fluidstream', 'ascent'],
     faqs: [
-      ['How much does a business website cost?', 'A professional business website typically costs $1,500 to $8,000 depending on page count, design depth and integrations. You get a fixed quote after a short call.'],
+      ['How much does a business website cost?', 'A professional business website typically costs $1,199 to $8,000 depending on page count, design depth and integrations. You get a fixed quote after a short call.'],
       ['How long does website development take?', 'Most websites launch in 2 to 5 weeks from kickoff, depending on content readiness and the number of pages.'],
       ['Will my website be SEO friendly?', 'Yes. Every site includes clean semantic markup, fast loading, meta tags, structured data, a sitemap and Google Search Console setup.'],
       ['Can I update the website myself?', 'Yes. We set up a CMS such as WordPress or a headless CMS and show your team how to edit pages, posts and images.'],
@@ -74,7 +74,7 @@ export const SOLUTIONS = [
     why: ['We run our own SaaS products', 'MVP scoped to what proves the idea', 'Stripe billing and auth done right', 'Architecture ready to scale'],
     work: ['tiktokslang', 'midpoint', 'vuy'],
     faqs: [
-      ['How much does it cost to build a SaaS MVP?', 'A focused SaaS MVP usually costs $8,000 to $40,000 depending on features and integrations. We help you cut scope to what validates the idea fastest.'],
+      ['How much does it cost to build a SaaS MVP?', 'A focused SaaS MVP usually costs $6,399 to $40,000 depending on features and integrations. We help you cut scope to what validates the idea fastest.'],
       ['How long does it take to build a SaaS?', 'Most MVPs launch in 6 to 12 weeks. We release working builds every one to two weeks so you can test with users early.'],
       ['Can you add subscription payments?', 'Yes. We implement Stripe subscriptions with plans, trials, coupons, invoices and a self-serve billing portal.'],
       ['Will the SaaS scale as we grow?', 'Yes. We design the data model, caching and infrastructure for growth from the start, then optimise as real usage appears.'],
@@ -114,7 +114,7 @@ export const SOLUTIONS = [
     why: ['Copywriting focused on one action', 'Sub-two-second mobile load times', 'Analytics and pixels installed', 'Delivered in days, not weeks'],
     work: ['greg-deskin', 'flexible-learning', 'ascent'],
     faqs: [
-      ['How much does a landing page cost?', 'A single high-converting landing page typically costs $500 to $2,500 depending on copywriting, design depth and integrations.'],
+      ['How much does a landing page cost?', 'A single high-converting landing page typically costs $399 to $2,500 depending on copywriting, design depth and integrations.'],
       ['How fast can you deliver a landing page?', 'Most landing pages are delivered in 3 to 7 days once the offer and assets are confirmed.'],
       ['Do you write the copy?', 'Yes. We write conversion-focused copy based on your offer, audience and ad messaging, then refine it with you.'],
       ['Can you connect it to my CRM and ads?', 'Yes. We connect forms to your CRM or email tool and install Google Ads, Meta and analytics tracking.'],
@@ -135,7 +135,7 @@ export const SOLUTIONS = [
     work: ['vuy', 'tiktokslang', 'midpoint'],
     faqs: [
       ['Is custom ERP better than off-the-shelf ERP?', 'Custom ERP fits your exact processes and has no per-user licence fees. Off-the-shelf ERP is faster to start but often forces process changes and costly customisation. We help you decide honestly.'],
-      ['How much does custom ERP development cost?', 'A focused ERP with core modules typically starts around $10,000, with additional modules priced separately. You receive a fixed-scope proposal before work begins.'],
+      ['How much does custom ERP development cost?', 'A focused ERP with core modules typically starts around $7,999, with additional modules priced separately. You receive a fixed-scope proposal before work begins.'],
       ['Can the ERP integrate with our accounting software?', 'Yes. We integrate with tools such as QuickBooks and Xero, payment gateways and e-commerce platforms through their APIs.'],
       ['Can we start small and add modules later?', 'Yes. Most clients start with one or two modules such as inventory and sales, then add HR, purchasing or reporting later.'],
     ],
@@ -155,7 +155,7 @@ export const SOLUTIONS = [
     work: ['vuy', 'monty-tutor', 'ascent'],
     faqs: [
       ['Should we build a custom LMS or use Moodle?', 'Moodle and similar tools are fine for basic course delivery. A custom LMS makes sense when you need your own brand, unique workflows, paid enrolments or a better student experience without per-user fees.'],
-      ['How much does a custom LMS cost?', 'A custom LMS typically ranges from $8,000 to $40,000 depending on roles, exam features, live classes and payments.'],
+      ['How much does a custom LMS cost?', 'A custom LMS typically ranges from $6,399 to $40,000 depending on roles, exam features, live classes and payments.'],
       ['Can the LMS handle exams and rankings?', 'Yes. We build question banks, timed exams, auto-marking, leaderboards and mistake tracking.'],
       ['Can students use it on mobile?', 'Yes. Every LMS we build is responsive and can be installed as a progressive web app.'],
     ],
@@ -175,7 +175,7 @@ export const SOLUTIONS = [
     work: ['mega-carpets', 'keshoriya', 'midpoint'],
     faqs: [
       ['Shopify or WooCommerce: which is better?', 'Shopify is quicker to launch and easier to run. WooCommerce gives more control and lower ongoing fees. Custom builds suit unique catalogues or marketplaces. We recommend based on your products and team.'],
-      ['How much does an e-commerce website cost?', 'Most e-commerce stores we build cost $2,000 to $15,000 depending on platform, product count and integrations.'],
+      ['How much does an e-commerce website cost?', 'Most e-commerce stores we build cost $1,599 to $15,000 depending on platform, product count and integrations.'],
       ['Can you integrate local payment gateways?', 'Yes. Alongside Stripe and PayPal we integrate regional gateways, including options popular in Nigeria and South Asia.'],
       ['Will my products rank on Google?', 'We add product structured data, clean URLs, fast pages and optimised titles so products are eligible for rich results in Google.'],
     ],
@@ -196,7 +196,7 @@ export const SOLUTIONS = [
     faqs: [
       ['What can AI automation do for a small business?', 'Common wins include answering customer questions instantly, drafting emails and quotes, extracting data from documents and syncing information between tools, often saving 10 or more hours a week.'],
       ['Is my business data safe with AI?', 'Yes. We use providers with strict data policies, never use your data to train public models, and keep sensitive data in your own infrastructure where needed.'],
-      ['How much does an AI chatbot cost?', 'A custom AI assistant trained on your content typically costs $1,500 to $8,000, plus modest monthly usage fees.'],
+      ['How much does an AI chatbot cost?', 'A custom AI assistant trained on your content typically costs $1,199 to $8,000, plus modest monthly usage fees.'],
       ['Can AI connect to our CRM and WhatsApp?', 'Yes. We integrate AI with CRMs, email, WhatsApp, Slack and most tools that offer an API.'],
     ],
   },

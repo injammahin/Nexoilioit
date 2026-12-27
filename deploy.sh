@@ -35,3 +35,14 @@ find "$WEB_DIR" -mindepth 1 -maxdepth 1 ! -name '.well-known' ! -name 'cgi-bin' 
 cp -a dist/. "$WEB_DIR/"
 
 echo "✓ Deployed $(git log -1 --format='%h %s')"
+
+# Tell Bing, Yandex and other IndexNow engines about every URL (Bing also feeds ChatGPT search). Never fails the deploy.
+KEY_FILE=$(ls dist/ | grep -E '^[0-9a-f]{32}\.txt$' | head -1 || true)
+if [ -n "$KEY_FILE" ] && [ -f dist/urls.txt ] && command -v curl >/dev/null; then
+  KEY="${KEY_FILE%.txt}"
+  URLS=$(sed 's/.*/"&"/' dist/urls.txt | paste -sd, -)
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST 'https://api.indexnow.org/indexnow' \
+    -H 'Content-Type: application/json; charset=utf-8' \
+    -d "{\"host\":\"nexolioit.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://nexolioit.com/$KEY_FILE\",\"urlList\":[$URLS]}" || true)
+  echo "→ IndexNow notified ($(wc -l < dist/urls.txt) URLs, HTTP $CODE)"
+fi

@@ -1,8 +1,10 @@
 import { useLocation } from 'react-router-dom';
 import { SITE } from '@/data/site';
 
+const HREFLANG = ['x-default', 'en', 'en-US', 'en-GB', 'en-CA', 'en-AU', 'en-NG', 'en-IE', 'en-NZ', 'en-AE', 'en-SG', 'en-ZA'];
+
 /** React 19 hoists <title>, <meta>, <link> into <head> automatically. */
-export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, keywords, article, fullTitle }) {
+export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, keywords, article, fullTitle, noindex }) {
   const { pathname } = useLocation();
   const url = SITE.url + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''));
   const full = fullTitle || (title ? `${title} | Nexolio IT` : 'Nexolio IT | Web, SaaS & AI Automation Studio');
@@ -26,6 +28,9 @@ export default function Seo({ title, description = SITE.description, image = '/i
       {article && <meta property="og:image:height" content="630" />}
       <meta property="og:image:alt" content={full} />
       <link rel="canonical" href={url} />
+      {/* One English site for every market: tell search engines it serves all of them */}
+      {HREFLANG.map((l) => <link key={l} rel="alternate" hrefLang={l} href={url} />)}
+      {noindex && <meta name="robots" content="noindex, nofollow" />}
       <meta property="og:title" content={full} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />

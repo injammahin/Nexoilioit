@@ -12,6 +12,7 @@ import { SOLUTIONS } from '@/data/solutions';
 import { Btn, Head, Cta, Products } from '@/components/Ui';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { FAQS, PROCESS, SERVICES, SITE, STACK, STATS } from '@/data/site';
+import { PACKAGE, FROM } from '@/data/pricing';
 
 const faqSchema = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -110,6 +111,30 @@ export default function Home() {
         <div className="shell">
           <Head eyebrow="Our products" title="We build our own products, too." lead="Shipping our own software keeps our craft sharp. The same engineering goes into every client project." />
           <div className="mt-16"><Products /></div>
+        </div>
+      </section>
+
+      {/* PRICING: featured package + calculator */}
+      <section className="section pt-0">
+        <div className="shell grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+          <Link to={`/packages/${PACKAGE.slug}`} className="price-card group block" data-reveal>
+            <div className="aurora aurora-dark" aria-hidden="true"><span /><span /><span /></div>
+            <p className="relative text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Most popular · {PACKAGE.name}</p>
+            <p className="relative mt-4 max-w-lg text-[clamp(1.6rem,3vw,2.3rem)] leading-tight tracking-tight text-white">Website, full SEO, social media and digital marketing. Live in {PACKAGE.days} days.</p>
+            <div className="relative mt-8 flex flex-wrap items-end justify-between gap-4">
+              <p className="text-5xl tabular-nums tracking-[-0.03em] text-white">${PACKAGE.price.toLocaleString('en-US')}</p>
+              <span className="link-x !text-white">See what's included <Icon className="fa-solid fa-arrow-right arrow" /></span>
+            </div>
+          </Link>
+          <Link to="/pricing" className="plan-card group flex flex-col" data-reveal>
+            <span className="icon-tile"><Icon className="fa-solid fa-chart-line" /></span>
+            <p className="mt-5 text-xl tracking-tight text-ink">Know your cost in 60 seconds</p>
+            <p className="mt-2 text-[15px] leading-6 text-slate">Pick a service and features, see a real price range and timeline, then lock in a fixed price.</p>
+            <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm">
+              {FROM.slice(0, 6).map((f) => <li key={f.id} className="flex justify-between gap-2 text-slate"><span className="truncate">{f.name}</span><span className="tabular-nums text-ink">${f.from.toLocaleString('en-US')}+</span></li>)}
+            </ul>
+            <span className="link-x mt-auto pt-6">Open the cost calculator <Icon className="fa-solid fa-arrow-right arrow" /></span>
+          </Link>
         </div>
       </section>
 

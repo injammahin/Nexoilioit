@@ -6,6 +6,8 @@ import { SOLUTIONS, LOCATIONS } from '@/data/solutions';
 import { Btn } from '@/components/Ui';
 import useFx from '@/hooks/useFx';
 import { isLite } from '@/lib/perf';
+import { trackSource } from '@/lib/leads';
+import LeadPopup from '@/components/LeadPopup';
 
 function Logo({ className = 'h-11' }) {
   return <img src="/images/logo-light.png" alt="Nexolio IT" width="147" height="44" className={`${className} w-auto select-none`} draggable="false" />;
@@ -52,7 +54,7 @@ function Footer() {
   const cols = [
     ['Solutions', SOLUTIONS.map((s) => [s.name, `/solutions/${s.slug}`])],
     ['Where we work', LOCATIONS.map((l) => [`Software development in ${l.short}`, `/locations/${l.slug}`])],
-    ['Company', [...NAV.map((n) => [n.label, n.to]), ['Contact', '/contact']]],
+    ['Company', [...NAV.map((n) => [n.label, n.to]), ['$1,899 Website + SEO package', '/packages/website-seo-growth-package'], ['Contact', '/contact']]],
     ['Legal', [['Privacy', '/privacy'], ['Terms', '/terms'], ['Sitemap', '/sitemap.xml']]],
   ];
   return (
@@ -60,7 +62,7 @@ function Footer() {
       <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_1.1fr_1fr_.8fr]">
         <div>
           <Logo className="h-12" />
-          <p className="mt-5 max-w-xs text-sm leading-6 text-slate">Product engineering for ambitious companies in the United States, Canada, the United Kingdom and Nigeria.</p>
+          <p className="mt-5 max-w-xs text-sm leading-6 text-slate">Software, website and AI development for ambitious companies in the USA, UK, Canada, Australia, Nigeria, Europe and the Middle East.</p>
           <div className="mt-5 grid gap-1 text-sm">
             <a href={`mailto:${SITE.email}`} className="text-ink hover:text-brand-500">{SITE.email}</a>
             <a href={`https://wa.me/${SITE.whatsapp}`} className="text-ink hover:text-brand-500">{SITE.phone}</a>
@@ -105,16 +107,20 @@ export default function Layout({ children }) {
     else scrollTo(0, 0);
   }, [pathname, hash]);
   useFx(pathname);
+  useEffect(() => trackSource(), []);
+
+  // The leads dashboard has its own full-screen layout.
+  if (pathname.startsWith('/admin')) return <main id="main">{children}</main>;
 
   return (
     <>
-
       <Header />
       <main id="main">{children}</main>
       <Footer />
       <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener" className="wa-float" aria-label="Chat on WhatsApp">
         <Icon className="fa-brands fa-whatsapp" />
       </a>
+      <LeadPopup />
     </>
   );
 }

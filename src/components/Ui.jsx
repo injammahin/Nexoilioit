@@ -1,3 +1,4 @@
+import LeadForm from '@/components/LeadForm';
 import Icon from '@/components/Icon';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
@@ -59,9 +60,13 @@ export function Cta() {
           <p className="eyebrow relative !text-brand-300">Let's build</p>
           <h2 className="h2 mx-auto max-w-3xl !text-white">Ship your next product with a team that cares about the details.</h2>
           <p className="lead mx-auto mt-5 max-w-xl !text-white/65">Book a free 30-minute discovery call. You'll leave with a clear plan, whether or not you work with us.</p>
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
-            <Btn to="/contact" arrow className="h-12 px-7 text-base">Start a project</Btn>
-            <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="h-12 border-white/20 bg-white/10 px-7 text-base text-white hover:bg-white/20 hover:text-white"><Icon className="fa-brands fa-whatsapp" /> Chat on WhatsApp</Btn>
+          <div className="cta-form relative mx-auto mt-10 max-w-2xl text-left">
+            <LeadForm source="cta" dark fields={['phone', 'message']} cta="Get my free estimate" />
+          </div>
+          <div className="relative mt-6 flex flex-wrap justify-center gap-3 text-sm">
+            <Link to="/pricing" className="inline-flex items-center gap-1.5 text-white/70 hover:text-white">Price it in 60 seconds <Icon className="fa-solid fa-arrow-right text-[10px]" /></Link>
+            <span className="text-white/25">·</span>
+            <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 text-white/70 hover:text-white"><Icon className="fa-brands fa-whatsapp" /> Chat on WhatsApp</a>
           </div>
         </div>
       </div>

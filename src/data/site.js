@@ -18,6 +18,7 @@ export const SITE = {
 export const NAV = [
   { label: 'Services', to: '/services' },
   { label: 'Solutions', to: '/solutions' },
+  { label: 'Pricing', to: '/pricing' },
   { label: 'Products', to: '/products' },
   { label: 'Work', to: '/work' },
   { label: 'Industries', to: '/industries' },

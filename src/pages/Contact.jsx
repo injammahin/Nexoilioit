@@ -5,6 +5,7 @@ import { PageHero } from '@/components/Ui';
 import Ribbons from '@/components/Ribbons';
 import CountrySelect from '@/components/CountrySelect';
 import { SERVICES, SITE } from '@/data/site';
+import { Honeypot, LeadDone, Submit, FormError, useLead } from '@/components/LeadForm';
 
 const BUDGETS = ['Under $2.5k', '$2.5k – $10k', '$10k – $25k', '$25k+'];
 const CLOCKS = [['New York', 'America/New_York'], ['Toronto', 'America/Toronto'], ['London', 'Europe/London'], ['Lagos', 'Africa/Lagos']];
@@ -41,12 +42,7 @@ const F = ({ label, children, className = '' }) => <label className={`grid gap-2
 
 export default function Contact() {
   const [params] = useSearchParams();
-  const submit = (e) => {
-    e.preventDefault();
-    const f = Object.fromEntries(new FormData(e.target));
-    const msg = ['New project enquiry', ...Object.entries(f).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)].join('\n');
-    window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-  };
+  const [state, submit] = useLead('contact');
   const pre = params.get('service');
   const base = SERVICES.map((s) => s.title);
   const svc = pre && !base.includes(pre) ? [pre, ...base] : base;
@@ -92,23 +88,26 @@ export default function Contact() {
           </aside>
 
           {/* right: form */}
-          <form onSubmit={submit} className="form-x grid gap-x-5 gap-y-6 md:grid-cols-2" data-reveal>
+          {state.status === 'done' ? <div className="form-x grid place-items-center text-center" data-reveal><LeadDone name={state.name} /></div> : <form onSubmit={submit} className="form-x relative grid gap-x-5 gap-y-6 md:grid-cols-2" data-reveal>
+            <Honeypot />
             <div className="md:col-span-2">
               <h2 className="text-2xl tracking-tight text-ink">Tell us about your project</h2>
               <p className="mt-1.5 text-sm text-slate">Takes about a minute. Fields marked * are required.</p>
             </div>
-            <F label="Full name *"><input name="Name" required autoComplete="name" placeholder="Jane Cooper" className="field-x" /></F>
-            <F label="Work email *"><input type="email" name="Email" required autoComplete="email" placeholder="jane@company.com" className="field-x" /></F>
-            <F label="Company"><input name="Company" autoComplete="organization" placeholder="Company name" className="field-x" /></F>
-            <div className="grid gap-2"><span className="text-sm text-ink">Country</span><CountrySelect /></div>
-            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">What do you need?</span><Chips name="Service" options={svc} defaultValue={svc.includes(pre) ? pre : svc[0]} /></div>
-            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">Budget</span><Chips name="Budget" options={BUDGETS} defaultValue={BUDGETS[1]} /></div>
-            <F label="Project details *" className="md:col-span-2"><textarea name="Details" rows={5} required placeholder="Goals, timeline, links to anything we should see…" className="field-x h-auto resize-y py-3" /></F>
+            <F label="Full name *"><input name="name" required autoComplete="name" placeholder="Jane Cooper" className="field-x" /></F>
+            <F label="Work email *"><input type="email" name="email" required autoComplete="email" placeholder="jane@company.com" className="field-x" /></F>
+            <F label="WhatsApp / phone"><input type="tel" name="phone" autoComplete="tel" placeholder="+1 555 000 0000" className="field-x" /></F>
+            <F label="Company"><input name="company" autoComplete="organization" placeholder="Company name" className="field-x" /></F>
+            <div className="grid gap-2"><span className="text-sm text-ink">Country</span><CountrySelect name="country" /></div>
+            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">What do you need?</span><Chips name="service" options={svc} defaultValue={svc.includes(pre) ? pre : svc[0]} /></div>
+            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">Budget</span><Chips name="budget" options={BUDGETS} defaultValue={BUDGETS[1]} /></div>
+            <F label="Project details *" className="md:col-span-2"><textarea name="message" rows={5} required placeholder="Goals, timeline, links to anything we should see…" className="field-x h-auto resize-y py-3" /></F>
             <div className="flex flex-wrap items-center justify-between gap-4 border-t pt-6 md:col-span-2">
-              <p className="flex items-center gap-2 text-sm text-slate"><Icon className="fa-brands fa-whatsapp text-brand-500" /> Opens WhatsApp with your details pre-filled.</p>
-              <button type="submit" className="group inline-flex h-12 items-center gap-2 rounded-full bg-brand-500 px-7 text-[15px] text-white shadow-[0_8px_24px_-10px_rgba(106,61,240,.7)] transition hover:bg-brand-700">Send enquiry <Icon className="fa-solid fa-arrow-right arrow" /></button>
+              <p className="flex items-center gap-2 text-sm text-slate"><Icon className="fa-solid fa-bolt text-brand-500" /> We reply within 24 hours. Your details stay private.</p>
+              <Submit state={state}>Send enquiry</Submit>
             </div>
-          </form>
+            <div className="md:col-span-2"><FormError state={state} /></div>
+          </form>}
         </div>
       </section>
     </>

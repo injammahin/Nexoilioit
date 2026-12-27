@@ -127,6 +127,29 @@ export default function Insights() {
         </div>
       </section>
 
+      {/* Full archive: plain links to every guide, so readers (and search engines) can reach all of them. */}
+      <section className="section border-t" aria-labelledby="archive-title">
+        <div className="shell">
+          <p className="eyebrow">Guide library</p>
+          <h2 id="archive-title" className="h2 max-w-2xl">All {POSTS.length} guides, by topic.</h2>
+          <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2 xl:grid-cols-3">
+            {CATEGORIES.map((c) => {
+              const items = POSTS.filter((p) => p.category === c);
+              return (
+                <details key={c} className="archive-group" open={items.length <= 8}>
+                  <summary className="flex cursor-pointer items-center justify-between gap-3 border-b pb-3 text-[15px] text-ink">
+                    <span>{c} <span className="tabular-nums text-slate">({items.length})</span></span><span className="archive-sign text-brand-500" aria-hidden="true">+</span>
+                  </summary>
+                  <ul className="mt-3 grid gap-2">
+                    {items.map((p) => <li key={p.slug}><Link to={`/insights/${p.slug}`} className="text-sm leading-6 text-slate hover:text-brand-600">{p.title}</Link></li>)}
+                  </ul>
+                </details>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       <section className="section border-t bg-mist">
         <div className="shell">
           <p className="eyebrow">Ready to build?</p>
