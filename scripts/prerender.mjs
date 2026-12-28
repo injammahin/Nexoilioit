@@ -14,7 +14,7 @@ const HEAD_TAG = /<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*rel="(?:can
 // Each page's code chunk is preloaded from the HTML, so it downloads alongside the main bundle (no waterfall).
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
 const PAGE_SRC = [
-  [/^\/$/, 'Home'], [/^\/insights$/, 'Insights'], [/^\/insights\/.+/, 'Post'], [/^\/services/, 'Services'], [/^\/work/, 'Work'],
+  [/^\/$/, 'Home'], [/^\/insights$/, 'Insights'], [/^\/insights\/.+/, 'Post'], [/^\/services/, 'Services'], [/^\/work$/, 'Work'], [/^\/work\/.+/, 'CaseStudyPage'],
   [/^\/products/, 'Products'], [/^\/industries$/, 'Industries'], [/^\/company/, 'Company'], [/^\/contact/, 'Contact'],
   [/^\/(privacy|terms)/, 'Legal'], [/^\/solutions/, 'Solution'], [/^\/(locations|industries\/.)/, 'Landing'], [/^\/pricing/, 'Pricing'], [/^\/packages\//, 'Package'], [/^\/admin/, 'Admin'],
 ];

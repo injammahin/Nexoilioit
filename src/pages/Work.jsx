@@ -38,7 +38,7 @@ function Project({ w, n, flip }) {
         </dl>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
           {w.url && <a href={w.url} target="_blank" rel="noopener" className="btn-proj">Visit live site <Icon className="fa-solid fa-arrow-up-right-from-square text-xs" /></a>}
-          <Link to="/contact" className="text-sm text-ink underline decoration-line underline-offset-4 transition hover:decoration-brand-500">Build something similar</Link>
+          <Link to={`/work/${w.slug}`} className="text-sm text-ink underline decoration-line underline-offset-4 transition hover:decoration-brand-500">Read the case study</Link>
         </div>
       </div>
     </article>

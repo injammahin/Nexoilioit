@@ -15,6 +15,7 @@ const Insights = page(() => import('@/pages/Insights'));
 const Post = page(() => import('@/pages/Post'));
 const Services = page(() => import('@/pages/Services'));
 const Work = page(() => import('@/pages/Work'));
+const CaseStudyPage = page(() => import('@/pages/CaseStudyPage'));
 const Products = page(() => import('@/pages/Products'));
 const Industries = page(() => import('@/pages/Industries'));
 const Company = page(() => import('@/pages/Company'));
@@ -31,7 +32,7 @@ const Admin = page(() => import('@/pages/Admin'));
 
 const LAZY = [
   [/^\/?$/, Home],
-  [/^\/insights\/?$/, Insights], [/^\/insights\/.+/, Post], [/^\/services/, Services], [/^\/work/, Work],
+  [/^\/insights\/?$/, Insights], [/^\/insights\/.+/, Post], [/^\/services/, Services], [/^\/work\/?$/, Work], [/^\/work\/.+/, CaseStudyPage],
   [/^\/products/, Products], [/^\/industries\/?$/, Industries], [/^\/industries\/.+/, IndustryPage], [/^\/company/, Company], [/^\/contact/, Contact],
   [/^\/(privacy|terms)/, Legal], [/^\/pricing/, Pricing], [/^\/packages\//, Package], [/^\/admin/, Admin], [/^\/solutions\/?$/, SolutionsIndex], [/^\/solutions\/.+/, SolutionPage], [/^\/locations\/?$/, LocationsIndex], [/^\/locations\/.+/, LocationPage],
 ];
@@ -46,8 +47,9 @@ import Layout from '@/components/Layout';
 import NotFound from '@/pages/NotFound';
 import { SOLUTIONS } from '@/data/solutions';
 import { PLACES, SECTORS } from '@/data/places';
+import { WORK } from '@/data/site';
 
-export const ROUTES = ['/', '/services', '/products', '/work', '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', '/pricing', '/packages/website-seo-growth-package', '/admin', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), '/locations', ...PLACES.map((l) => `/locations/${l.slug}`), ...SECTORS.map((x) => `/industries/${x.slug}`)];
+export const ROUTES = ['/', '/services', '/products', '/work', ...WORK.map((w) => `/work/${w.slug}`), '/industries', '/company', '/insights', '/contact', '/privacy', '/terms', '/solutions', '/pricing', '/packages/website-seo-growth-package', '/admin', ...SOLUTIONS.map((s) => `/solutions/${s.slug}`), '/locations', ...PLACES.map((l) => `/locations/${l.slug}`), ...SECTORS.map((x) => `/industries/${x.slug}`)];
 
 export default function App() {
   return (
@@ -57,6 +59,7 @@ export default function App() {
         <Route path="/services" element={<Services />} />
         <Route path="/products" element={<Products />} />
         <Route path="/work" element={<Work />} />
+        <Route path="/work/:slug" element={<CaseStudyPage />} />
         <Route path="/industries" element={<Industries />} />
         <Route path="/company" element={<Company />} />
         <Route path="/insights" element={<Insights />} />

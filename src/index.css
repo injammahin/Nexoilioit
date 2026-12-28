@@ -610,3 +610,23 @@ button.calc-mod:hover { border-color: #c4b5fd; }
 .book-slot { height: 40px; border: 1px solid #e5e3ee; border-radius: 5px; font-size: 14px; color: #1b1f3b; background: #fff; transition: all .15s; }
 .book-slot:hover { border-color: #c9b8ff; }
 .book-slot.is-on { border-color: #6a3df0; background: #6a3df0; color: #fff; }
+
+/* case study pages */
+.btn-proj-ghost { background: #fff; color: var(--color-ink); border: 1px solid #e5e3ee; }
+.btn-proj-ghost:hover { background: #f3efff; color: var(--color-ink); }
+.case-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; overflow: hidden; border: 1px solid #ebe9f2; border-radius: 5px; background: #ebe9f2; }
+.case-facts > div { padding: 18px 20px; background: #fff; }
+.case-facts dt { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #6b7088; }
+.case-facts dd { margin-top: 6px; color: var(--color-ink); }
+@media (min-width: 768px) { .case-facts { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.case-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; padding: 28px; border-radius: 5px; background: #faf8ff; border: 1px solid #e4dcfd; }
+.case-list { display: grid; gap: 12px; }
+.case-list li { display: flex; gap: 12px; align-items: flex-start; color: #4a4f66; line-height: 1.6; }
+.case-list li svg, .case-list li i { margin-top: 6px; font-size: 11px; color: #6a3df0; flex-shrink: 0; }
+.case-gallery { display: grid; gap: 16px; }
+@media (min-width: 768px) { .case-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.case-gallery img { width: 100%; height: auto; border: 1px solid #ebe9f2; border-radius: 5px; }
+.case-quote { padding: 36px; border-left: 3px solid #6a3df0; border-radius: 5px; background: #faf8ff; }
+.case-quote blockquote { font-size: 1.35rem; line-height: 1.6; color: var(--color-ink); }
+.case-facts > div:last-child:nth-child(odd) { grid-column: span 2; }
+@media (min-width: 768px) { .case-facts > div:last-child:nth-child(odd) { grid-column: auto; } }
