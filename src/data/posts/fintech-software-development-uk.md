@@ -80,7 +80,7 @@ Building regulated components yourself when an authorised provider already offer
 
 ### How much does it cost to build a fintech app in the UK?
 
-A focused fintech MVP usually costs from about $8,000 with Nexolio IT, while platforms with multiple roles, payments, integrations and reporting range from $15,000 to $40,000. UK agencies often charge significantly more. The biggest cost drivers are integrations with regulated providers, security requirements and how complex the admin side is.
+A focused fintech MVP usually costs from about $6,399 with Nexolio IT, while platforms with multiple roles, payments, integrations and reporting range from $15,000 to $40,000. UK agencies often charge significantly more. The biggest cost drivers are integrations with regulated providers, security requirements and how complex the admin side is.
 
 ### Do I need FCA authorisation to launch a fintech product?
 

@@ -22,7 +22,7 @@ A single-task agent, such as one that triages incoming enquiries and drafts repl
 
 A multi-step agent that works across three or four tools, holds context and escalates to staff commonly lands between $6,000 and $15,000. An agent embedded in a custom application, with its own dashboard, user accounts and audit history, is a software project with AI inside it, and budgets of $15,000 to $40,000 are realistic.
 
-As reference points for planning, AI agent features added to a project start around $3,500, a general AI feature around $2,500, and an admin dashboard around $950. You can combine these in our [cost calculator](/pricing) to get a first estimate before speaking to anyone.
+As reference points for planning, AI agent features added to a project start around $2,800, a general AI feature around $2,000, and an admin dashboard around $950. You can combine these in our [cost calculator](/pricing) to get a first estimate before speaking to anyone.
 
 ## Running costs after launch
 

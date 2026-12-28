@@ -4,6 +4,7 @@ import { useSearchParams } from 'react-router-dom';
 import { PageHero } from '@/components/Ui';
 import Ribbons from '@/components/Ribbons';
 import CountrySelect from '@/components/CountrySelect';
+import BookCall from '@/components/BookCall';
 import { SERVICES, SITE } from '@/data/site';
 import { Honeypot, LeadDone, Submit, FormError, useLead } from '@/components/LeadForm';
 
@@ -42,7 +43,7 @@ const F = ({ label, children, className = '' }) => <label className={`grid gap-2
 
 export default function Contact() {
   const [params] = useSearchParams();
-  const [state, submit] = useLead('contact');
+  const [state, submit] = useLead('contact', (f) => (f.call_utc ? { extra: { 'Call booked': f.call_local, 'Call time (Dhaka)': f.call_dhaka, 'Call time (UTC)': f.call_utc } } : {}));
   const pre = params.get('service');
   const base = SERVICES.map((s) => s.title);
   const svc = pre && !base.includes(pre) ? [pre, ...base] : base;
@@ -81,6 +82,7 @@ export default function Contact() {
                 </a>
               ))}
             </div>
+            <p className="relative flex items-start gap-3 text-sm leading-6 text-white/70"><Icon className="fa-solid fa-location-dot mt-1 text-[#b9a4ff]" /><span>Studio: {SITE.address}</span></p>
             <div className="relative mt-auto">
               <p className="mb-3 text-xs uppercase tracking-[.12em] text-white/45">Local time for our clients</p>
               <Clocks />
@@ -101,6 +103,7 @@ export default function Contact() {
             <div className="grid gap-2"><span className="text-sm text-ink">Country</span><CountrySelect name="country" /></div>
             <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">What do you need?</span><Chips name="service" options={svc} defaultValue={svc.includes(pre) ? pre : svc[0]} /></div>
             <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">Budget</span><Chips name="budget" options={BUDGETS} defaultValue={BUDGETS[1]} /></div>
+            <BookCall />
             <F label="Project details *" className="md:col-span-2"><textarea name="message" rows={5} required placeholder="Goals, timeline, links to anything we should see…" className="field-x h-auto resize-y py-3" /></F>
             <div className="flex flex-wrap items-center justify-between gap-4 border-t pt-6 md:col-span-2">
               <p className="flex items-center gap-2 text-sm text-slate"><Icon className="fa-solid fa-bolt text-brand-500" /> We reply within 24 hours. Your details stay private.</p>

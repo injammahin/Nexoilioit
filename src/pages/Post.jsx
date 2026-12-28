@@ -71,6 +71,37 @@ function InlineCta({ sol }) {
   );
 }
 
+function PriceCta({ sol }) {
+  return (
+    <aside className="post-cta post-cta-2 not-prose">
+      <p className="text-xs uppercase tracking-[.12em] text-brand-600">Know your budget in 60 seconds</p>
+      <p className="mt-2 text-xl tracking-tight text-ink">What would this cost for your business?</p>
+      <p className="mt-1.5 text-[15px] leading-6 text-slate">Pick your features in our calculator and see a real price range, or send a WhatsApp message and talk to a senior engineer today.</p>
+      <div className="mt-5 flex flex-wrap gap-2.5">
+        <Btn to="/pricing" arrow>See my price</Btn>
+        <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need help with ${sol.name.toLowerCase()}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
+      </div>
+    </aside>
+  );
+}
+
+// Phones: the sidebar form sits below the article, so keep a slim bar in reach once the reader is engaged.
+function StickyBar({ sol, title }) {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const end = () => document.querySelector('.post-end');
+    const f = () => { const e = end(); const past = window.scrollY > 900; const atForm = e && e.getBoundingClientRect().top < window.innerHeight; const v = past && !atForm; setOn(v); document.body.classList.toggle('bar-on', v); };
+    window.addEventListener('scroll', f, { passive: true }); f();
+    return () => { window.removeEventListener('scroll', f); document.body.classList.remove('bar-on'); };
+  }, []);
+  return (
+    <div className={`post-bar lg:hidden ${on ? 'is-on' : ''}`} aria-hidden={!on}>
+      <a href="#get-estimate" className="post-bar-main" tabIndex={on ? 0 : -1}>Free estimate in 24h</a>
+      <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I read "${title}" and want to discuss a project.`)}`} target="_blank" rel="noopener" className="post-bar-wa" aria-label="Chat on WhatsApp" tabIndex={on ? 0 : -1}><Icon className="fa-brands fa-whatsapp" /></a>
+    </div>
+  );
+}
+
 function Share({ url, title }) {
   const [copied, setCopied] = useState(false);
   const u = encodeURIComponent(url), t = encodeURIComponent(title);
@@ -112,6 +143,7 @@ export default function Post() {
   const more = [...same.slice(at + 1), ...same.slice(0, at)].slice(3, 11);
   const related = [...POSTS.filter((x) => x.slug !== p.slug && x.category === p.category), ...POSTS.filter((x) => x.slug !== p.slug && x.category !== p.category && x.sol === p.sol)].slice(0, 3);
   const ctaAt = toc.length > 2 ? blocks.indexOf(toc[2]) : -1;
+  const cta2At = toc.length > 5 ? blocks.indexOf(toc[Math.floor(toc.length * 0.7)]) : -1;
 
   const schema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
@@ -164,12 +196,13 @@ export default function Post() {
                 {blocks.map((b, i) => (
                   <div key={i} className="contents">
                     {i === ctaAt && <InlineCta sol={sol} />}
+                    {i === cta2At && <PriceCta sol={sol} />}
                     <Block b={b} />
                   </div>
                 ))}
                 {!blocks.length && <div className="grid gap-4" aria-busy="true">{[90, 100, 80, 95, 70].map((w, i) => <div key={i} className="skel" style={{ width: `${w}%` }} />)}</div>}
               </div>
-              <div className="post-end">
+              <div className="post-end" id="get-estimate">
                 <p className="relative text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Free estimate · 24h reply</p>
                 <p className="relative mt-2 text-2xl tracking-tight text-white">Ready to build your {sol.name.toLowerCase()} project?</p>
                 <p className="relative mt-1.5 max-w-lg text-sm leading-6 text-white/60">Tell us what you need. A senior engineer replies within 24 hours with a fixed-price proposal.</p>
@@ -228,6 +261,7 @@ export default function Post() {
         </section>
       )}
       <Cta />
+      <StickyBar sol={sol} title={p.title} />
     </>
   );
 }

@@ -43,7 +43,7 @@ If you need several skills and lack a technical lead, an agency is usually the s
 
 Freelance rates range enormously by country and experience. In-house cost includes salary, benefits, equipment and recruiting. With agencies, compare project totals and what they include.
 
-As a reference, our business websites start at $1,199, web applications at $5,000 and custom software at $5,000. Monthly developers start around $2,200 and hourly work is $29. Use the [cost calculator](/pricing) for a project figure.
+As a reference, our business websites start at $1,199, web applications at $3,999 and custom software at $3,999. Monthly developers start around $2,200 and hourly work is $29. Use the [cost calculator](/pricing) for a project figure.
 
 ## Combining options
 

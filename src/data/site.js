@@ -5,6 +5,7 @@ export const SITE = {
   email: 'nexolioit@gmail.com',
   phone: '+880 1978675507',
   whatsapp: '8801978675507',
+  address: 'Mirpur 12, Pallabi, Dhaka 1216, Bangladesh',
   description:
     'Nexolio IT is a product engineering studio building high-performance websites, SaaS platforms and AI automation for companies in the United States, Canada, the United Kingdom and Nigeria.',
   regions: [

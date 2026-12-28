@@ -26,7 +26,7 @@ The PDPPL applies to personal data, and Qatar Financial Centre entities have the
 
 ## Budget
 
-AI software and automation starts at $2,399. A chatbot starts at $1,199, an AI agent that performs actions is a $3,500 add-on, an admin dashboard $950 and bilingual support $700. An AI/ML engineer on monthly engagement is $3,900. Combine these in the [AI cost calculator](/pricing).
+AI software and automation starts at $2,399. A chatbot starts at $1,199, an AI agent that performs actions is a $2,800 add-on, an admin dashboard $950 and bilingual support $700. An AI/ML engineer on monthly engagement is $3,900. Combine these in the [AI cost calculator](/pricing).
 
 Usage fees from the model provider depend on volume, so ask for an estimate based on your monthly document count.
 

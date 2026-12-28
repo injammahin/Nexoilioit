@@ -68,7 +68,7 @@ Growth features such as referral codes, loyalty points or agent accounts are wor
 
 ### How much does it cost to build an app in Kenya?
 
-With our team, mobile apps start at $4,799 USD and web apps at $5,000. Local quotes range widely. Payments, admin tools, offline use and number of user types are the main price drivers. Ask for a phased quote, so the first release can be funded and tested before the rest is committed.
+With our team, mobile apps start at $4,799 USD and web apps at $3,999. Local quotes range widely. Payments, admin tools, offline use and number of user types are the main price drivers. Ask for a phased quote, so the first release can be funded and tested before the rest is committed.
 
 ### Can you integrate M-Pesa into my app?
 

@@ -28,7 +28,7 @@ Integrate MTN Mobile Money, Telecel Cash and cards through a provider such as Hu
 
 ## Cost
 
-The LMS base is $8,000, payments $650, AI features such as practice question drafting $2,500, and iOS plus Android apps $4,800. Model your plan in the [LMS cost calculator](/pricing). Hosting, video delivery, SMS and transaction fees are running costs to budget each term.
+The LMS base is $6,399, payments $650, AI features such as practice question drafting $2,000, and iOS plus Android apps $4,800. Model your plan in the [LMS cost calculator](/pricing). Hosting, video delivery, SMS and transaction fees are running costs to budget each term.
 
 If that is beyond the current budget, start with a hosted or Moodle-based option and move to custom once enrolment proves demand. Honest sequencing is better than a half-finished platform.
 

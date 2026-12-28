@@ -34,7 +34,7 @@ Tool calling lets the model trigger actions in your system, such as creating a t
 
 A narrow feature on a clean codebase with good documentation can be delivered in two to three weeks. Legacy code, missing APIs or unclear data ownership can double that.
 
-For planning, an AI feature add-on starts around $2,500, AI agent capability around $3,500, and standalone AI and automation projects from $2,399. A multi-feature rollout across a SaaS product often reaches $10,000 to $30,000. If you prefer continuous work, a dedicated AI or ML engineer is $3,900 per month. Try the combinations in our [cost calculator](/pricing).
+For planning, an AI feature add-on starts around $2,000, AI agent capability around $2,800, and standalone AI and automation projects from $2,399. A multi-feature rollout across a SaaS product often reaches $10,000 to $30,000. If you prefer continuous work, a dedicated AI or ML engineer is $3,900 per month. Try the combinations in our [cost calculator](/pricing).
 
 ## Controlling usage costs after launch
 

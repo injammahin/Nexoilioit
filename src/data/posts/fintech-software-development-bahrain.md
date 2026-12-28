@@ -79,7 +79,7 @@ Building before understanding the regulatory path leads to expensive redesigns. 
 
 ### How much does it cost to build a fintech app in Bahrain?
 
-With Nexolio IT a focused fintech MVP usually costs $8,000 to $15,000, depending on integrations and whether mobile apps are included. Platforms with several providers, compliance dashboards and advanced features range from $15,000 to $40,000. Regulatory, legal and provider fees are separate from development.
+With Nexolio IT a focused fintech MVP usually costs $6,399 to $15,000, depending on integrations and whether mobile apps are included. Platforms with several providers, compliance dashboards and advanced features range from $15,000 to $40,000. Regulatory, legal and provider fees are separate from development.
 
 ### What is the CBB regulatory sandbox?
 

@@ -40,7 +40,7 @@ Speed matters, so compress photos and load maps only when needed.
 
 ## Real estate portal development cost
 
-A business website starts at $1,199 and a web application at $5,000. Add accounts at $500, payments for paid listings at $650 and an admin dashboard at $950 as planning figures. Map search, feeds and custom matching add more, and mobile apps about $4,800.
+A business website starts at $1,199 and a web application at $3,999. Add accounts at $500, payments for paid listings at $650 and an admin dashboard at $950 as planning figures. Map search, feeds and custom matching add more, and mobile apps about $4,800.
 
 Try your combination in the [cost calculator](/pricing), and see our [web application](/solutions/web-application-development) and [website development](/solutions/website-development) services.
 

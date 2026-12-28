@@ -29,7 +29,7 @@ Under the PDPA, you remain responsible for personal data the system handles. Lim
 
 ## Cost structure
 
-Automation starts at $2,399, chatbots at $1,500 and the AI agents add-on is $2,800. An admin screen for approvals is $1,200. Model usage is billed by the provider, and care plans run $79, $249 or $549 monthly. Assemble your pilot in the [pricing calculator](/pricing).
+Automation starts at $2,399, chatbots at $1,199 and the AI agents add-on is $2,800. An admin screen for approvals is $1,200. Model usage is billed by the provider, and care plans run $79, $249 or $549 monthly. Assemble your pilot in the [pricing calculator](/pricing).
 
 Grant funding may exist for some digital solutions, but eligibility rules change and often specify approved vendors, so verify before counting on it.
 

@@ -59,7 +59,7 @@ Name one person who decides scope. Two founders giving different priorities to d
 
 ### What is a realistic MVP budget in Sweden?
 
-With a remote team, many focused SaaS MVPs fit between $8,000 and $20,000, while complex ones reach $40,000. Local consultancy delivery is often considerably more. Keep a reserve for iteration and early marketing. Spend the first portion on learning, and only scale the budget once users return without being chased.
+With a remote team, many focused SaaS MVPs fit between $6,399 and $20,000, while complex ones reach $40,000. Local consultancy delivery is often considerably more. Keep a reserve for iteration and early marketing. Spend the first portion on learning, and only scale the budget once users return without being chased.
 
 ### Should my MVP include a mobile app?
 

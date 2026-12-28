@@ -14,7 +14,7 @@ export const SOLUTIONS = [
     why: ['Fixed-scope proposals with clear milestones', 'You own 100% of the source code', 'Senior engineers from kickoff to launch', 'Working software every one to two weeks'],
     work: ['tiktokslang', 'trafficflow-3d', 'vuy'],
     faqs: [
-      ['How much does custom software development cost?', 'Most custom software projects we deliver fall between $5,000 and $50,000 depending on scope, integrations and user roles. After a free discovery call we send a fixed-scope proposal so you know the price before any work starts.'],
+      ['How much does custom software development cost?', 'Most custom software projects we deliver fall between $3,999 and $40,000 depending on scope, integrations and user roles. After a free discovery call we send a fixed-scope proposal so you know the price before any work starts.'],
       ['How long does it take to build custom software?', 'A focused MVP usually takes 4 to 10 weeks. Larger platforms are delivered in phases, with a working release every one to two weeks so you see progress continuously.'],
       ['Do I own the source code?', 'Yes. You own all source code, designs and data. Everything lives in repositories and accounts under your name.'],
       ['Can you work with our existing systems?', 'Yes. We regularly integrate with CRMs, payment providers, accounting tools and existing databases through their APIs.'],
@@ -34,7 +34,7 @@ export const SOLUTIONS = [
     why: ['Mobile-first and tuned for Core Web Vitals', 'On-page and technical SEO included', 'Editable by your team after launch', 'Launch support and training included'],
     work: ['greg-deskin', 'fluidstream', 'ascent'],
     faqs: [
-      ['How much does a business website cost?', 'A professional business website typically costs $1,199 to $8,000 depending on page count, design depth and integrations. You get a fixed quote after a short call.'],
+      ['How much does a business website cost?', 'A professional business website typically costs $1,199 to $6,500 depending on page count, design depth and integrations. You get a fixed quote after a short call.'],
       ['How long does website development take?', 'Most websites launch in 2 to 5 weeks from kickoff, depending on content readiness and the number of pages.'],
       ['Will my website be SEO friendly?', 'Yes. Every site includes clean semantic markup, fast loading, meta tags, structured data, a sitemap and Google Search Console setup.'],
       ['Can I update the website myself?', 'Yes. We set up a CMS such as WordPress or a headless CMS and show your team how to edit pages, posts and images.'],
@@ -196,7 +196,7 @@ export const SOLUTIONS = [
     faqs: [
       ['What can AI automation do for a small business?', 'Common wins include answering customer questions instantly, drafting emails and quotes, extracting data from documents and syncing information between tools, often saving 10 or more hours a week.'],
       ['Is my business data safe with AI?', 'Yes. We use providers with strict data policies, never use your data to train public models, and keep sensitive data in your own infrastructure where needed.'],
-      ['How much does an AI chatbot cost?', 'A custom AI assistant trained on your content typically costs $1,199 to $8,000, plus modest monthly usage fees.'],
+      ['How much does an AI chatbot cost?', 'A custom AI assistant trained on your content typically costs $1,199 to $6,500, plus modest monthly usage fees.'],
       ['Can AI connect to our CRM and WhatsApp?', 'Yes. We integrate AI with CRMs, email, WhatsApp, Slack and most tools that offer an API.'],
     ],
   },

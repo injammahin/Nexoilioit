@@ -25,7 +25,7 @@ Employment-related bots used by staff may raise works council considerations, so
 
 ## Cost and what drives it
 
-A website assistant answering from your documents and capturing leads starts at $1,199. Extra languages use the $700 multi-language add-on. Actions such as booking or creating tickets use an AI agent at $3,500. Broader AI automation starts at $2,399, and model usage is billed by volume.
+A website assistant answering from your documents and capturing leads starts at $1,199. Extra languages use the $700 multi-language add-on. Actions such as booking or creating tickets use an AI agent at $2,800. Broader AI automation starts at $2,399, and model usage is billed by volume.
 
 The [chatbot cost calculator](/pricing) helps you see which combination fits your budget.
 

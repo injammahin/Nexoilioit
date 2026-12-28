@@ -32,8 +32,8 @@ export default function Home() {
         <Ribbons className="ribbons-home-l" strands={50} angle={0.55} speed={0.8} />
         <div className="shell relative pt-36 text-center lg:pt-44">
           <Link to="/products" className="pill mx-auto" data-reveal><span className="pill-dot" /> New: Velo AI builds online shops from your voice <Icon className="fa-solid fa-chevron-right text-[9px] text-slate" /></Link>
-          <h1 className="h1 mx-auto mt-8 max-w-5xl !text-[clamp(2.75rem,7.2vw,5.75rem)]" data-reveal>
-            Software that moves<br className="hidden sm:block" /> your business <span className="text-grad">worldwide.</span>
+          <h1 className="h1 mx-auto mt-8 max-w-5xl !text-[clamp(2.4rem,6.2vw,5rem)]" data-reveal>
+            Custom software and web development<br className="hidden sm:block" /> <span className="text-grad">for growing businesses.</span>
           </h1>
           <p className="lead mx-auto mt-7 max-w-2xl" data-reveal>
             We design and engineer <Rotator words={['high-converting websites', 'SaaS platforms', 'AI automation', 'e-commerce stores', 'real-time 3D apps']} /><br className="hidden sm:block" /> for ambitious teams in the USA, UK, Canada, Nigeria and beyond.

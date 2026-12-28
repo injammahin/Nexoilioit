@@ -1,5 +1,5 @@
 website-development-cost-spain-2027|Country Guides|website-development|Website Development Cost in Spain 2027: Prices and Hidden Extras|Website Development Cost in Spain 2027: Price Guide|Website development cost in Spain for 2027: landing page, business site and store prices, multilingual extras, legal pages and yearly running fees.|website development cost Spain;how much does a website cost in Spain;web design prices Spain;multilingual website Spain;precio pagina web;website for business Barcelona
-In Spain, website prices in 2027 range from a few hundred euro for a simple page to many thousands for multilingual stores and booking systems. Nexolio IT starts landing pages at $500, business websites at $1,199 and e-commerce at $2,000.
+In Spain, website prices in 2027 range from a few hundred euro for a simple page to many thousands for multilingual stores and booking systems. Nexolio IT starts landing pages at $399, business websites at $1,199 and e-commerce at $1,599.
 
 ## Typical price levels
 
@@ -19,7 +19,7 @@ Our multi-language add-on is $700 and covers the technical structure. Profession
 
 ## Features that change the total
 
-Booking or payment integration is $650, user accounts $500, an admin dashboard $950 and AI features such as a multilingual assistant $2,500. A chatbot on its own starts at $1,199. Choose priority delivery at about 25% extra if you must open before the season, or a flexible schedule for about 5% less. The [website cost calculator](/pricing) totals these.
+Booking or payment integration is $650, user accounts $500, an admin dashboard $950 and AI features such as a multilingual assistant $2,000. A chatbot on its own starts at $1,199. Choose priority delivery at about 25% extra if you must open before the season, or a flexible schedule for about 5% less. The [website cost calculator](/pricing) totals these.
 
 ## Legal content your site needs
 

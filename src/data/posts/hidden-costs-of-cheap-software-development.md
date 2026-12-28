@@ -52,7 +52,7 @@ Working with a senior team in a lower cost location can also be efficient. Nexol
 
 ## What fair pricing looks like
 
-For reference, our business websites start at $1,199, web applications at $5,000 and SaaS MVPs at $8,000. These are starting prices for a base scope and rise with features. You can check your own combination with the [cost calculator](/pricing) and see examples on our [work page](/work).
+For reference, our business websites start at $1,199, web applications at $3,999 and SaaS MVPs at $6,399. These are starting prices for a base scope and rise with features. You can check your own combination with the [cost calculator](/pricing) and see examples on our [work page](/work).
 
 ### If you already bought cheap
 

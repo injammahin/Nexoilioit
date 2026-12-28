@@ -120,7 +120,8 @@ function nx_lead_email(array $lead): array {
   foreach ($rows as [$k, $v]) $text .= "$k: $v\n";
   if ($lead['message'] !== '') $text .= "\nMessage:\n" . $lead['message'] . "\n";
   $text .= "\nDashboard: https://nexolioit.com/admin\n";
-  $subject = 'New lead: ' . $title . (($lead['package'] ?: $lead['service']) ? ' - ' . ($lead['package'] ?: $lead['service']) : '');
+  $call = $lead['extra']['Call booked'] ?? '';
+  $subject = ($call ? 'Call booked: ' : 'New lead: ') . $title . ($call ? ' - ' . $call : (($lead['package'] ?: $lead['service']) ? ' - ' . ($lead['package'] ?: $lead['service']) : ''));
   return [$subject, $html, $text];
 }
 

@@ -50,7 +50,7 @@ This path protects your budget because every extra spend is justified by evidenc
 
 Ask why they recommend their approach and what score the simpler option achieved. Ask who owns the training data and tuned model, what happens when the base model is retired and how much each request will cost at your volume.
 
-A vendor who proposes training a model before looking at your data is selling effort, not outcomes. Nexolio IT starts with a small evaluation and quotes each stage separately. You can see starting figures in the [cost calculator](/pricing), where AI software begins at $2,399 and chatbots at $1,500.
+A vendor who proposes training a model before looking at your data is selling effort, not outcomes. Nexolio IT starts with a small evaluation and quotes each stage separately. You can see starting figures in the [cost calculator](/pricing), where AI software begins at $2,399 and chatbots at $1,199.
 
 ## Combining the methods
 

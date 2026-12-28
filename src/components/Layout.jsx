@@ -67,6 +67,7 @@ function Footer() {
           <div className="mt-5 grid gap-1 text-sm">
             <a href={`mailto:${SITE.email}`} className="text-ink hover:text-brand-500">{SITE.email}</a>
             <a href={`https://wa.me/${SITE.whatsapp}`} className="text-ink hover:text-brand-500">{SITE.phone}</a>
+            <address className="mt-1 not-italic text-slate">{SITE.address}</address>
           </div>
         </div>
         {cols.map(([h, links]) => (
