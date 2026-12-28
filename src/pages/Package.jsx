@@ -29,7 +29,7 @@ export default function Package() {
   };
   return (
     <>
-      <Seo title="$1,899 Website + SEO + Social Media Package (28 Days)" description={`${PACKAGE.name}: a custom website, full SEO, Facebook and Instagram managed for 2 months and digital marketing for ${usd(PACKAGE.price)}. Live in ${PACKAGE.days} days. USA, UK, Canada, Australia, Nigeria.`}
+      <Seo title="$1,899 Website + SEO + Social Media Package (28 Days)" description={`${PACKAGE.name}: a custom website, full SEO, Facebook and Instagram managed for 2 months and digital marketing for ${usd(PACKAGE.price)}. Live in ${PACKAGE.days} days.`}
         schema={[schema, faqSchema(FAQS)]} crumb={PACKAGE.name} trail={[['Pricing', '/pricing']]}
         keywords={['website and seo package', 'website design and seo package price', 'small business website package', 'seo and social media package', 'website development package', 'affordable website and digital marketing']} />
 

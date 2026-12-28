@@ -132,7 +132,7 @@ export function SolutionsIndex() {
   const schema = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: SOLUTIONS.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE.url}/solutions/${s.slug}`, name: s.name })) };
   return (
     <>
-      <PageHero seo={{ title: 'Software Development Solutions: Websites, SaaS, ERP, LMS, CMS & AI', description: 'Every type of software we build: custom software, websites, web apps, SaaS, CMS, landing pages, ERP, LMS, e-commerce and AI automation.', schema, crumb: 'Solutions' }}
+      <PageHero seo={{ title: 'Software Solutions: Websites, SaaS, ERP, LMS & AI', description: 'Every type of software we build: custom software, websites, web apps, SaaS, CMS, landing pages, ERP, LMS, e-commerce and AI automation.', schema, crumb: 'Solutions' }}
         eyebrow="Solutions" title={<>Whatever you need to build, <span className="text-grad">we build it.</span></>} lead="Custom software, websites, SaaS, ERP, LMS, CMS, e-commerce and AI, delivered by one senior team." />
       <section className="section pt-8">
         <div className="shell grid gap-5 md:grid-cols-2 lg:grid-cols-3">

@@ -8,7 +8,7 @@ export default function Industries() {
   return (
     <>
       <PageHero
-        seo={{ title: 'Industries: Fintech, Education, E-commerce, Healthcare & SaaS', description: 'Nexolio IT builds software for fintech, education, retail, healthcare, startups, professional services, travel and logistics.' }}
+        seo={{ title: 'Industry Software: Fintech, Education, Health & Retail', description: 'Nexolio IT builds software for fintech, education, retail, healthcare, startups, professional services, travel and logistics.' }}
         eyebrow="Industries"
         title={<>Domain knowledge that <span className="text-grad">shortens the path</span> to launch.</>}
         lead="We have shipped across regulated, high-traffic and fast-moving sectors, so you spend less time explaining and more time building."

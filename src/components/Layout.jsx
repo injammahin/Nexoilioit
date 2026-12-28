@@ -68,6 +68,7 @@ function Footer() {
             <a href={`mailto:${SITE.email}`} className="text-ink hover:text-brand-500">{SITE.email}</a>
             <a href={`https://wa.me/${SITE.whatsapp}`} className="text-ink hover:text-brand-500">{SITE.phone}</a>
             <address className="mt-1 not-italic text-slate">{SITE.address}</address>
+            <a href={SITE.linkedin} target="_blank" rel="noopener" className="mt-2 inline-flex items-center gap-2 text-ink hover:text-brand-500"><Icon className="fa-brands fa-linkedin" /> LinkedIn</a>
           </div>
         </div>
         {cols.map(([h, links]) => (

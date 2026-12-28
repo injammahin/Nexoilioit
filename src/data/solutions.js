@@ -3,7 +3,7 @@ export const SOLUTIONS = [
   {
     slug: 'custom-software-development', icon: 'fa-solid fa-layer-group', name: 'Custom Software Development',
     title: 'Custom Software Development Company',
-    description: 'Custom software development for startups and growing businesses in the USA, UK, Canada and Nigeria. Web apps, internal tools, portals and platforms built around how you work.',
+    description: 'Custom software development for growing businesses worldwide: web apps, internal tools, portals and platforms built around how you work. Fixed price from $3,999.',
     h1: 'Custom software, built around how your business works.',
     lead: 'Off-the-shelf tools force you to change your process. We design and build software that fits it, then grows with you.',
     intro: [
@@ -22,7 +22,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'website-development', icon: 'fa-solid fa-globe', name: 'Website Development',
-    title: 'Website Development Company: Fast, SEO-Ready Business Websites',
+    title: 'Website Development Company: Fast, SEO-Ready Sites',
     description: 'Professional website development for businesses in the USA, UK, Canada and Nigeria. Fast, mobile-first, SEO-ready websites designed to turn visitors into customers.',
     h1: 'Business websites that load fast and win customers.',
     lead: 'Your website is your hardest-working salesperson. We build it to be fast, findable on Google and clear about why customers should choose you.',
@@ -62,7 +62,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'saas-development', icon: 'fa-solid fa-rocket', name: 'SaaS Development',
-    title: 'SaaS Development Company: Build and Launch Your SaaS Product',
+    title: 'SaaS Development Company: Build & Launch Your SaaS',
     description: 'SaaS development from MVP to scale: subscriptions, multi-tenant architecture, dashboards and onboarding. Launch your SaaS product with a team that ships its own.',
     h1: 'Launch your SaaS product with a team that ships its own.',
     lead: 'We have built and launched our own SaaS products. We bring the same playbook to yours: lean MVP, fast feedback, solid foundations.',
@@ -162,7 +162,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'ecommerce-development', icon: 'fa-solid fa-bag-shopping', name: 'E-commerce Development',
-    title: 'E-commerce Website Development: Shopify, WooCommerce & Custom',
+    title: 'E-commerce Development: Shopify, WooCommerce & Custom',
     description: 'E-commerce website development on Shopify, WooCommerce or custom stacks. Fast online stores with secure checkout, payments and inventory for brands worldwide.',
     h1: 'Online stores that load fast and sell more.',
     lead: 'Shopify, WooCommerce or fully custom: we build e-commerce stores with fast pages, smooth checkout and the integrations you need to scale.',

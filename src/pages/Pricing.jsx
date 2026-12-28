@@ -265,7 +265,7 @@ export default function Pricing() {
   return (
     <>
       <PageHero
-        seo={{ title: 'Pricing & Cost Calculator: Website, Software & AI Development', description: 'Transparent prices for websites, web apps, SaaS, ERP, LMS, e-commerce and AI software. Estimate your project cost in 60 seconds and get a fixed-price quote in 24 hours.', schema: [schema, faq], keywords: ['website development cost', 'software development pricing', 'app development cost calculator', 'AI development cost', 'hire dedicated developers price'] }}
+        seo={{ title: 'Pricing & Cost Calculator: Websites, Software & AI', description: 'Transparent prices for websites, web apps, SaaS, ERP, LMS, e-commerce and AI software. Estimate your cost in 60 seconds, fixed quote in 24h.', schema: [schema, faq], keywords: ['website development cost', 'software development pricing', 'app development cost calculator', 'AI development cost', 'hire dedicated developers price'] }}
         eyebrow="Pricing"
         title={<>Know your cost <span className="text-grad">in 60 seconds.</span></>}
         lead="Pick what you want to build, choose features, and see a real price range and timeline instantly. Then lock in a fixed price with a free proposal."

@@ -22,7 +22,7 @@ const faqSchema = {
 export default function Home() {
   return (
     <>
-      <Seo title="Custom Software & Website Development Company" description="Nexolio IT builds custom software, websites, web apps, SaaS, ERP, LMS, CMS, landing pages, e-commerce stores and AI automation for businesses in the USA, UK, Canada and Nigeria." schema={faqSchema} />
+      <Seo title="Custom Software & Website Development Company" description="Custom software and web development for growing businesses: websites, web apps, SaaS, ERP, e-commerce and AI automation. Fixed prices, reply within 24 hours." schema={faqSchema} />
 
       {/* HERO */}
       <section className="hero-x relative overflow-hidden">

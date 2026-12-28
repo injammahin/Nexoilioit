@@ -52,7 +52,7 @@ export default function Work() {
   return (
     <>
       <PageHero
-        seo={{ title: 'Work: Client Websites, Platforms & Case Studies', description: 'Websites and software Nexolio IT has built for clients in fintech, mortgage, energy, healthcare education, childcare and retail across the USA, Canada, UK, Nigeria and Australia.', schema }}
+        seo={{ title: 'Work: Client Websites, Platforms & Case Studies', description: 'Websites and software Nexolio IT built for clients in fintech, mortgage, energy, healthcare education, childcare and retail in the USA, Canada, UK and Australia.', schema }}
         eyebrow="Work"
         title={<>Built for real businesses, <span className="text-grad">in every sector.</span></>}
         lead="From escrow fintech in Lagos to mortgage brokers in California and energy tech in Alberta, here's a selection of what we've shipped."

@@ -1,5 +1,6 @@
 import { useLocation } from 'react-router-dom';
 import { SITE } from '@/data/site';
+import { KEYWORDS } from '@/data/seo-keywords';
 
 const HREFLANG = ['x-default', 'en', 'en-US', 'en-GB', 'en-CA', 'en-AU', 'en-NG', 'en-IE', 'en-NZ', 'en-AE', 'en-SG', 'en-ZA'];
 
@@ -7,7 +8,10 @@ const HREFLANG = ['x-default', 'en', 'en-US', 'en-GB', 'en-CA', 'en-AU', 'en-NG'
 export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, keywords, article, fullTitle, noindex }) {
   const { pathname } = useLocation();
   const url = SITE.url + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''));
-  const full = fullTitle || (title ? `${title} | Nexolio IT` : 'Nexolio IT | Web, SaaS & AI Automation Studio');
+  // Google shows about 60 characters: add the brand only when it still fits.
+  const brand = (t) => (`${t} | Nexolio IT`.length <= 60 ? `${t} | Nexolio IT` : t);
+  const full = fullTitle ? brand(fullTitle.replace(/ \| Nexolio IT$/, '')) : title ? brand(title) : 'Nexolio IT | Web, SaaS & AI Automation Studio';
+  keywords = keywords || KEYWORDS[pathname.replace(/\/$/, '') || '/'];
   const img = image.startsWith('http') ? image : SITE.url + image;
   const items = [['Home', '/'], ...trail, [crumb || title, pathname]];
   const crumbs = pathname !== '/' && {
