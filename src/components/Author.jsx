@@ -4,7 +4,7 @@ import { AUTHOR } from '@/data/growth';
 
 export function AuthorAvatar({ size = 'size-12' }) {
   return AUTHOR.photo
-    ? <img src={AUTHOR.photo} alt={`${AUTHOR.name}, ${AUTHOR.role}`} className={`${size} rounded-full border object-cover`} width="96" height="96" />
+    ? <img src={/size-(8|10|12|14|16)\b/.test(size) ? AUTHOR.photo.replace('.webp', '-sm.webp') : AUTHOR.photo} alt={`${AUTHOR.name}, ${AUTHOR.role}`} className={`${size} rounded-full border object-cover`} width="96" height="96" decoding="async" />
     : <span className={`${size} author-avatar`} aria-hidden="true">MN</span>;
 }
 

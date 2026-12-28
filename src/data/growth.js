@@ -54,9 +54,9 @@ export const HUBS = [
   { slug: 'landing-pages', sol: 'landing-page-design', name: 'Landing Page Guide', topic: 'landing pages', lead: 'Guides on landing pages that turn visitors into leads.' },
 ];
 
-/** The author of every article. Photo: add /images/team/mahin-nur.webp and set `photo` to show it. */
+/** The author of every article. Photo: /images/team/mahin-nur.webp */
 export const AUTHOR = {
-  slug: 'mahin-nur', name: 'Mahin Nur', role: 'Founder and Lead Engineer, Nexolio IT', photo: '',
+  slug: 'mahin-nur', name: 'Mahin Nur', role: 'Founder and Lead Engineer, Nexolio IT', photo: '/images/team/mahin-nur.webp',
   linkedin: 'https://www.linkedin.com/company/113028621/',
   bio: 'Mahin Nur founded Nexolio IT in Dhaka and leads every project from the first call to launch: websites, web apps, LMS platforms, online stores and AI tools for clients across North America, Europe, Africa and Australia. These guides come from that work, with real prices, real timelines and the mistakes that cost buyers money.',
   expertise: ['Custom software and SaaS', 'LMS and e-learning platforms', 'E-commerce', 'AI automation', 'Laravel, React and Node.js'],

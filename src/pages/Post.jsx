@@ -204,7 +204,7 @@ export default function Post() {
     headline: p.title, description: p.description, image: { '@type': 'ImageObject', url: SITE.url + p.cover, width: 1200, height: 630 },
     datePublished: p.date, dateModified: updated, articleSection: p.category, keywords: p.keywords.join(', '), wordCount: p.words, inLanguage: 'en',
     mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url,
-    author: { '@type': 'Person', '@id': `${SITE.url}/authors/${AUTHOR.slug}#person`, name: AUTHOR.name, jobTitle: AUTHOR.role, url: `${SITE.url}/authors/${AUTHOR.slug}`, sameAs: [AUTHOR.linkedin] }, publisher: { '@id': `${SITE.url}/#org` },
+    author: { '@type': 'Person', '@id': `${SITE.url}/authors/${AUTHOR.slug}#person`, name: AUTHOR.name, ...(AUTHOR.photo ? { image: SITE.url + AUTHOR.photo } : {}), jobTitle: AUTHOR.role, url: `${SITE.url}/authors/${AUTHOR.slug}`, sameAs: [AUTHOR.linkedin] }, publisher: { '@id': `${SITE.url}/#org` },
     about: { '@type': 'Service', name: sol.name, url: `${SITE.url}/solutions/${sol.slug}` },
   };
   const schemas = faqs.length ? [schema, faqSchema(faqs)] : schema;

@@ -271,7 +271,7 @@ export function HubsIndex() {
 
 export function AuthorPage() {
   const posts = POSTS.slice(0, 12);
-  const schema = { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', '@id': `${SITE.url}/authors/${AUTHOR.slug}#person`, name: AUTHOR.name, jobTitle: AUTHOR.role, worksFor: ORG, sameAs: [AUTHOR.linkedin], knowsAbout: AUTHOR.expertise, description: AUTHOR.bio, url: `${SITE.url}/authors/${AUTHOR.slug}` } };
+  const schema = { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', '@id': `${SITE.url}/authors/${AUTHOR.slug}#person`, name: AUTHOR.name, ...(AUTHOR.photo ? { image: SITE.url + AUTHOR.photo } : {}), jobTitle: AUTHOR.role, worksFor: ORG, sameAs: [AUTHOR.linkedin], knowsAbout: AUTHOR.expertise, description: AUTHOR.bio, url: `${SITE.url}/authors/${AUTHOR.slug}` } };
   return (
     <>
       <Seo title="Mahin Nur, Founder of Nexolio IT" description={AUTHOR.bio.slice(0, 155)} schema={schema} type="profile" crumb={AUTHOR.name} trail={[['Insights', '/insights']]} />
