@@ -124,6 +124,7 @@ try {
   if (strpos($src, 'quote') === 0) nx_send_quote($lead);                         // the estimate they built
   elseif (strpos($src, 'checklist-') === 0) nx_subscribe($lead, substr($src, 10)); // the free checklist + 3 follow-ups
   elseif ($src === 'project-brief') nx_send_brief($lead);                        // their written brief
+  elseif ($src === 'email-page') nx_send_page_link($lead);                     // the link they saved
   elseif ($src !== 'virtual-gift') nx_send_confirm($lead);                                                  // what happens next + booking link + case study
 } catch (\Throwable $e) { /* never affects the saved lead */ }
 exit;

@@ -10,6 +10,7 @@ import useFx from '@/hooks/useFx';
 import { isLite } from '@/lib/perf';
 import { trackSource } from '@/lib/leads';
 import LeadPopup from '@/components/LeadPopup';
+import EmailPage from '@/components/EmailPage';
 
 function Logo({ className = 'h-11' }) {
   return <img src="/images/logo-light.png" alt="Nexolio IT" width="147" height="44" className={`${className} w-auto select-none`} draggable="false" />;
@@ -122,6 +123,7 @@ export default function Layout({ children }) {
     <>
       <Header />
       <main id="main">{children}</main>
+      <EmailPage />
       <Footer />
       <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener" className="wa-float" aria-label="Chat on WhatsApp">
         <Icon className="fa-brands fa-whatsapp" />

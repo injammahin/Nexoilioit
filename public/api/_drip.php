@@ -69,6 +69,21 @@ function nx_send_brief(array $lead): void {
   nx_smtp_send($c, $lead['email'], 'Your project brief', nx_frame('Nexolio IT', 'Your project brief', $inner), $text . "Fixed price within 24 hours: reply to this email.", $c['to'] ?? NX_NOTIFY_EMAIL);
 }
 
+/** "Email me this page": send the visitor the link they asked for. */
+function nx_send_page_link(array $lead): void {
+  if (!filter_var($lead['email'] ?? '', FILTER_VALIDATE_EMAIL)) return;
+  $c = nx_smtp_config(); if (!$c) return;
+  $url = (string)($lead['extra']['Page link'] ?? '');
+  if (strpos($url, NX_SITE . '/') !== 0 && $url !== NX_SITE) $url = NX_SITE;   // only ever link to our own site
+  $title = preg_replace('/\s*\|\s*Nexolio IT$/', '', (string)($lead['extra']['Page title'] ?? 'Nexolio IT'));
+  $inner = '<p style="margin:0">Here is the page you saved on your phone, ready to read on a bigger screen.</p>'
+    . '<p style="margin:18px 0 6px;color:#111;font-size:17px">' . nx_h($title) . '</p>'
+    . '<p style="margin:0 0 18px"><a href="' . nx_h($url) . '" style="color:#6a3df0">' . nx_h($url) . '</a></p>'
+    . '<p style="margin:0">' . nx_btn($url, 'Open the page') . '</p>'
+    . '<p style="margin:22px 0 0">Questions about your project? Reply to this email or message us on WhatsApp. We reply with a fixed price within 24 hours.</p>';
+  nx_smtp_send($c, $lead['email'], 'Your saved page: ' . $title, nx_frame('Nexolio IT', 'Your saved page', $inner), "Your saved page: $title\n$url", $c['to'] ?? NX_NOTIFY_EMAIL);
+}
+
 function nx_checklists(): array {
   static $all = null;
   if ($all === null) { $all = json_decode((string)@file_get_contents(__DIR__ . '/_checklists.json'), true) ?: []; }

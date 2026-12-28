@@ -151,6 +151,7 @@ export function SolutionPage() {
             <Link to="/sample-proposal" className="link-x">See a sample proposal and timeline <Icon className="fa-solid fa-arrow-right arrow" /></Link>
             {tool && <Link to={`/tools/${tool.slug}`} className="link-x">Free {lower(tool.name)} <Icon className="fa-solid fa-arrow-right arrow" /></Link>}
             {hub && <Link to={`/guides/${hub.slug}`} className="link-x">{hub.name}: every article <Icon className="fa-solid fa-arrow-right arrow" /></Link>}
+            <a href={`/pdf/${s.slug}.pdf`} download className="link-x">Download a one-page PDF for your team <Icon className="fa-solid fa-arrow-right arrow" /></a>
           </div>
           <div className="mt-10 flex flex-wrap justify-center gap-2" data-reveal>{STACK.map((t) => <span key={t} className="rounded-full border bg-white px-4 py-1.5 text-sm text-slate">{t}</span>)}</div>
         </div>
