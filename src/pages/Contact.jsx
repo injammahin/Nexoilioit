@@ -94,20 +94,25 @@ export default function Contact() {
             <Honeypot />
             <div className="md:col-span-2">
               <h2 className="text-2xl tracking-tight text-ink">Tell us about your project</h2>
-              <p className="mt-1.5 text-sm text-slate">Takes about a minute. Fields marked * are required.</p>
+              <p className="mt-1.5 text-sm text-slate">Three fields and you are done. Everything else is optional.</p>
             </div>
             <F label="Full name *"><input name="name" required autoComplete="name" placeholder="Jane Cooper" className="field-x" /></F>
             <F label="Work email *"><input type="email" name="email" required autoComplete="email" placeholder="jane@company.com" className="field-x" /></F>
-            <F label="WhatsApp / phone"><input type="tel" name="phone" autoComplete="tel" placeholder="+1 555 000 0000" className="field-x" /></F>
-            <F label="Company"><input name="company" autoComplete="organization" placeholder="Company name" className="field-x" /></F>
-            <div className="grid gap-2"><span className="text-sm text-ink">Country</span><CountrySelect name="country" /></div>
-            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">What do you need?</span><Chips name="service" options={svc} defaultValue={svc.includes(pre) ? pre : svc[0]} /></div>
-            <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">Budget</span><Chips name="budget" options={BUDGETS} defaultValue={BUDGETS[1]} /></div>
+            <F label="Project details *" className="md:col-span-2"><textarea name="message" rows={4} required placeholder="Goals, timeline, links to anything we should see…" className="field-x h-auto resize-y py-3" /></F>
             <BookCall />
-            <F label="Project details *" className="md:col-span-2"><textarea name="message" rows={5} required placeholder="Goals, timeline, links to anything we should see…" className="field-x h-auto resize-y py-3" /></F>
+            <details className="more-x md:col-span-2">
+              <summary><span>Add more details</span><span className="text-sm text-slate">Optional: WhatsApp, company, country, service and budget</span></summary>
+              <div className="mt-5 grid gap-x-5 gap-y-6 md:grid-cols-2">
+                <F label="WhatsApp / phone"><input type="tel" name="phone" autoComplete="tel" placeholder="+1 555 000 0000" className="field-x" /></F>
+                <F label="Company"><input name="company" autoComplete="organization" placeholder="Company name" className="field-x" /></F>
+                <div className="grid gap-2"><span className="text-sm text-ink">Country</span><CountrySelect name="country" /></div>
+                <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">What do you need?</span><Chips name="service" options={svc} defaultValue={svc.includes(pre) ? pre : svc[0]} /></div>
+                <div className="grid gap-2.5 md:col-span-2"><span className="text-sm text-ink">Budget</span><Chips name="budget" options={BUDGETS} defaultValue={BUDGETS[1]} /></div>
+              </div>
+            </details>
             <div className="flex flex-wrap items-center justify-between gap-4 border-t pt-6 md:col-span-2">
               <p className="flex items-center gap-2 text-sm text-slate"><Icon className="fa-solid fa-bolt text-brand-500" /> We reply within 24 hours. Your details stay private.</p>
-              <Submit state={state}>Send enquiry</Submit>
+              <Submit state={state}>Get a fixed price in 24 hours</Submit>
             </div>
             <div className="md:col-span-2"><FormError state={state} /></div>
           </form>}

@@ -1,6 +1,7 @@
 import Icon from '@/components/Icon';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
+import { pageView } from '@/lib/track';
 import { NAV, SERVICES, SITE } from '@/data/site';
 import { SOLUTIONS } from '@/data/solutions';
 import { TOP_PLACES } from '@/data/places';
@@ -20,6 +21,7 @@ function Header() {
   const { pathname } = useLocation();
 
   useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => { pageView(pathname); }, [pathname]);
   useEffect(() => {
     const fn = () => setScrolled(scrollY > 8);
     addEventListener('scroll', fn, { passive: true });
@@ -34,8 +36,8 @@ function Header() {
           {NAV.map((n) => <NavLink key={n.to} to={n.to} className="nav-link">{n.label}</NavLink>)}
         </nav>
         <div className="flex items-center gap-2">
-          <Btn to="/contact" variant="ghost" className="hidden xl:inline-flex">Contact</Btn>
-          <Btn to="/contact" variant="dark" className="hidden sm:inline-flex">Start a project</Btn>
+          <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="hidden xl:inline-flex" aria-label="WhatsApp us"><Icon className="fa-brands fa-whatsapp" /> WhatsApp</Btn>
+          <Btn to="/contact" variant="dark" className="hidden sm:inline-flex"><span className="hidden 2xl:inline">Get a fixed price in 24 hours</span><span className="2xl:hidden">Fixed price in 24h</span></Btn>
           <button onClick={() => setOpen(!open)} className="grid size-10 place-items-center rounded-[5px] border lg:hidden" aria-label="Toggle menu" aria-expanded={open}>
             <Icon className={`fa-solid ${open ? 'fa-xmark' : 'fa-bars'}`} />
           </button>
@@ -44,7 +46,7 @@ function Header() {
       {open && (
         <nav className="shell grid gap-1 border-t bg-white pb-6 pt-3 lg:hidden" aria-label="Mobile">
           {NAV.map((n) => <NavLink key={n.to} to={n.to} className="rounded-[5px] px-3 py-3 text-lg font-medium hover:bg-mist">{n.label}</NavLink>)}
-          <Btn to="/contact" variant="dark" className="mt-3 w-full">Start a project</Btn>
+          <Btn to="/contact" variant="dark" className="mt-3 w-full">Get a fixed price in 24 hours</Btn>
         </nav>
       )}
     </header>

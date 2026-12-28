@@ -52,7 +52,7 @@ Tell visitors they are talking to AI, publish how chat data is used and keep ret
 
 ## A sensible launch timeline
 
-A content-based bot can be ready in one to three weeks. Integrated assistants take three to six weeks. Start on a few pages, watch real conversations for two weeks, then expand. Our [AI automation](/solutions/ai-automation) work follows this measured approach, and the [growth package](/packages/website-seo-growth-package) is worth a look if you also need the website and traffic to feed the bot.
+A content-based bot can be ready in one to three weeks. Integrated assistants take three to six weeks. Start on a few pages, watch real conversations for two weeks, then expand. Our [AI automation](/solutions/ai-automation) work follows this measured approach,, and you can [get a fixed price for your chatbot in 24 hours](/contact?service=AI%20chatbot).
 
 ### How to compare two chatbot quotes
 

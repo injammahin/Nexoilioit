@@ -42,7 +42,7 @@ switch ($a) {
 
   case 'list':
     $mail = is_file(nx_dir() . '/mail-status.json') ? json_decode((string)file_get_contents(nx_dir() . '/mail-status.json'), true) : null;
-    nx_json(['ok' => true, 'leads' => nx_read('leads'), 'statuses' => NX_STATUSES, 'mail' => $mail]);
+    nx_json(['ok' => true, 'leads' => nx_read('leads'), 'events' => array_slice(nx_read('events'), 0, 10000), 'statuses' => NX_STATUSES, 'mail' => $mail]);
 
   case 'update':
     if (!$post) break;
@@ -71,6 +71,11 @@ switch ($a) {
     $new = (string)($in['next'] ?? '');
     if (strlen($new) < 8) nx_json(['ok' => false, 'error' => 'Use at least 8 characters.'], 400);
     nx_update('admin', function (&$d) use ($new) { $d['hash'] = password_hash($new, PASSWORD_DEFAULT); $d['changed'] = true; });
+    nx_json(['ok' => true]);
+
+  case 'clear-events':
+    if (!$post) break;
+    nx_update('events', function (&$d) { $d = []; });
     nx_json(['ok' => true]);
 
   case 'export':

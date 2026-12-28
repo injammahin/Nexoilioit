@@ -43,7 +43,7 @@ export function useLead(source, extra) {
   return [state, onSubmit];
 }
 
-export function Submit({ state, children = 'Get my free estimate', className = '' }) {
+export function Submit({ state, children = 'Get a fixed price in 24 hours', className = '' }) {
   const busy = state.status === 'sending';
   return (
     <button type="submit" disabled={busy} className={`group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-brand-500 px-7 text-[15px] text-white shadow-[0_8px_24px_-10px_rgba(106,61,240,.7)] transition hover:bg-brand-700 disabled:opacity-70 ${className}`}>
@@ -58,7 +58,7 @@ export const FormError = ({ state, dark }) => state.status === 'error' && <p rol
  * Compact lead form used in the CTA band, blog posts, popup and package pages.
  * variant: 'light' | 'dark'. fields: which optional fields to show.
  */
-export default function LeadForm({ source, dark, service, extra, fields = ['phone', 'message'], cta = 'Get my free estimate', note, title, className = '', narrow }) {
+export default function LeadForm({ source, dark, service, extra, fields = ['phone', 'message'], cta = 'Get a fixed price in 24 hours', note, title, className = '', narrow }) {
   const [state, onSubmit] = useLead(source, (f) => ({ service: f.service || service, ...(typeof extra === 'function' ? extra(f) : extra) }));
   if (state.status === 'done') return <LeadDone dark={dark} name={state.name} note={note} />;
   const fx = `field-x ${dark ? 'field-dark' : ''}`;
@@ -81,7 +81,7 @@ export default function LeadForm({ source, dark, service, extra, fields = ['phon
       <FormError state={state} dark={dark} />
       <div className="lead-actions">
         <Submit state={state}>{cta}</Submit>
-        <p className={`flex items-center gap-2 text-[13px] ${dark ? 'text-white/55' : 'text-slate'}`}><span className="live-dot" />Free, no obligation · Reply within 24 hours</p>
+        <p className={`flex items-center gap-2 text-[13px] ${dark ? 'text-white/55' : 'text-slate'}`}><span className="live-dot" />Free, no obligation · or <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-brand-500">WhatsApp us</a></p>
       </div>
     </form>
   );

@@ -1,7 +1,7 @@
 // Inline-SVG icons: only the icons listed here ship (no icon font, no extra CSS).
 import {
   faArrowLeft, faArrowRight, faArrowTrendUp, faArrowUp, faArrowUpRightFromSquare, faBagShopping, faBars, faBolt,
-  faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faEnvelope, faGlobe,
+  faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faChevronLeft, faEnvelope, faGlobe,
   faGraduationCap, faHeartPulse, faIndustry, faLayerGroup, faMicrophone, faPlane, faRocket, faWandMagicSparkles,
   faXmark, faStar, faQuoteLeft, faLocationDot, faHouse, faTruck, faHandHoldingHeart, faClock, faShieldHalved, faCreditCard, faLock, faCity, faPlus, faCalculator, faMinus, faCalendarDays,
 } from '@fortawesome/free-solid-svg-icons';
@@ -9,7 +9,7 @@ import { faWhatsapp, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 
 const ICONS = Object.fromEntries(
   [faArrowLeft, faArrowRight, faArrowTrendUp, faArrowUp, faArrowUpRightFromSquare, faBagShopping, faBars, faBolt,
-    faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faEnvelope, faGlobe,
+    faBriefcase, faBuildingColumns, faBullseye, faChartLine, faChevronRight, faChevronLeft, faEnvelope, faGlobe,
     faGraduationCap, faHeartPulse, faIndustry, faLayerGroup, faMicrophone, faPlane, faRocket, faWandMagicSparkles,
     faXmark, faStar, faQuoteLeft, faLocationDot, faHouse, faTruck, faHandHoldingHeart, faClock, faShieldHalved, faCreditCard, faLock, faCity, faPlus, faCalculator, faMinus, faCalendarDays, faWhatsapp, faLinkedin].map((i) => [i.iconName, i.icon])
 );

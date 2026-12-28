@@ -51,7 +51,7 @@ If you only need a modern clinic website with a simple booking form, a business 
 5. Import future appointments carefully.
 6. Launch with staff booking first, then open online access.
 
-Add the booking button to your website, business profile and social pages, and tell patients at the desk. Adoption grows when people hear about it from your team. For a wider web presence with marketing, look at the [Launch and Grow Package](/packages/website-seo-growth-package).
+Add the booking button to your website, business profile and social pages, and tell patients at the desk. Adoption grows when people hear about it from your team. [Get a fixed price for your clinic booking system in 24 hours](/contact?service=Web%20application).
 
 ## Choosing your developer
 

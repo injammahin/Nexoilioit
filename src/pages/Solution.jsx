@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import { SOLUTIONS } from '@/data/solutions';
 import { PLACES as LOCATIONS } from '@/data/places';
 import { PROCESS, SITE, STACK, WORK } from '@/data/site';
+import { ServicePricing, BuyerAnswers, BUYER_FAQS, tiersFor } from '@/components/ServicePricing';
 
 const ORG = { '@id': 'https://nexolioit.com/#org' };
 const AREAS = ['United States', 'Canada', 'United Kingdom', 'Nigeria', 'Australia'].map((name) => ({ '@type': 'Country', name }));
@@ -69,18 +70,19 @@ export function SolutionPage() {
   const { slug } = useParams();
   const s = SOLUTIONS.find((x) => x.slug === slug);
   if (!s) return <NotFound />;
+  const base = tiersFor(s.slug)?.tiers[0].price;
   const schema = {
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'Service', name: s.name, serviceType: s.name, description: s.description, provider: ORG, areaServed: AREAS, url: `${SITE.url}/solutions/${s.slug}`,
+      { '@type': 'Service', ...(base ? { offers: { '@type': 'Offer', price: base, priceCurrency: 'USD', description: `${s.name} from $${base.toLocaleString('en-US')}`, url: `${SITE.url}/solutions/${s.slug}#pricing` } } : {}), name: s.name, serviceType: s.name, description: s.description, provider: ORG, areaServed: AREAS, url: `${SITE.url}/solutions/${s.slug}`,
         hasOfferCatalog: { '@type': 'OfferCatalog', name: s.name, itemListElement: s.builds.map(([n, d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: d } })) } },
-      faqLd(s.faqs),
+      faqLd([...s.faqs, ...BUYER_FAQS]),
     ],
   };
   return (
     <>
       <PageHero seo={{ title: s.title, description: s.description, schema, trail: [['Solutions', '/solutions']], crumb: s.name }} eyebrow={s.name} title={s.h1} lead={s.lead}>
-        <Btn to={`/contact?service=${encodeURIComponent(s.name)}`} arrow className="h-12 px-7 text-base">Get a free proposal</Btn>
-        <Btn to="/work" variant="ghost" className="h-12 px-7 text-base">See our work</Btn>
+        <Btn to={`/contact?service=${encodeURIComponent(s.name)}`} arrow className="h-12 px-7 text-base">Get a fixed price in 24 hours</Btn>
+        <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="h-12 px-7 text-base"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
       </PageHero>
 
       <section className="section pt-8">
@@ -120,7 +122,9 @@ export function SolutionPage() {
         </div>
       </section>
 
+      <ServicePricing sol={s.slug} name={s.name} />
       <WorkStrip slugs={s.work} title={`${s.name} projects we have shipped.`} />
+      <BuyerAnswers />
       <Faq faqs={s.faqs} />
       <Related current={s.slug} />
       <Cta />

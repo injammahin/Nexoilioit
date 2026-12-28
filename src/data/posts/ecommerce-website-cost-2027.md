@@ -73,7 +73,7 @@ Resist installing many apps. Each adds cost, slows pages and creates another thi
 
 ## Build the store or build the store plus traffic?
 
-A new store has no visitors by default. If you need both, the [Launch and Grow Package](/packages/website-seo-growth-package) at $1,899 includes a custom website, SEO setup, two months of Facebook and Instagram management and digital marketing, live in 28 days. Check during the discovery call whether its scope suits your catalogue.
+A new store has no visitors by default. [Get a fixed price for your online store in 24 hours](/contact?service=E-commerce%20store), with SEO setup available as an add-on. Check during the discovery call whether its scope suits your catalogue.
 
 For larger or integrated stores, see our [ecommerce development](/solutions/ecommerce-development) service and our overview for [retail brands](/industries/ecommerce-retail). Nexolio IT provides a fixed-price proposal within 24 hours and you own the code we write.
 

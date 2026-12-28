@@ -39,8 +39,8 @@ export default function Home() {
             We design and engineer <Rotator words={['high-converting websites', 'SaaS platforms', 'AI automation', 'e-commerce stores', 'real-time 3D apps']} /><br className="hidden sm:block" /> for ambitious teams in the USA, UK, Canada, Nigeria and beyond.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-3" data-reveal>
-            <Btn to="/contact" arrow className="h-12 px-7 text-base">Start a project</Btn>
-            <Btn to="/work" variant="ghost" className="h-12 px-7 text-base">Explore our work</Btn>
+            <Btn to="/contact" arrow className="h-12 px-7 text-base">Get a fixed price in 24 hours</Btn>
+            <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="h-12 px-7 text-base"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate" data-reveal>
             <span className="flex items-center gap-1.5"><span className="flex text-amber-400">{[...Array(5)].map((_, i) => <Icon key={i} className="fa-star text-xs" />)}</span><span className="font-medium text-ink">5.0</span> client rating</span>

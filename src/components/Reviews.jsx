@@ -29,17 +29,6 @@ function Card({ r }) {
   );
 }
 
-function Row({ list, reverse }) {
-  const loop = [...list, ...list, ...list];
-  return (
-    <div className="marquee review-row">
-      <div className={`marquee-track !gap-5 ${reverse ? 'is-reverse' : ''}`} style={{ animationDuration: `${list.length * 9}s` }}>
-        {loop.map((r, i) => <Card key={i} r={r} />)}
-      </div>
-    </div>
-  );
-}
-
 export default function Reviews() {
   const featured = REVIEWS.filter((r) => r.featured);
   const [f, setF] = useState(0);
@@ -48,7 +37,6 @@ export default function Reviews() {
     return () => clearInterval(t);
   }, [featured.length]);
   const top = featured[f];
-  const half = Math.ceil(REVIEWS.length / 2);
 
   return (
     <>
@@ -75,10 +63,9 @@ export default function Reviews() {
         </div>
       </div>
 
-      {/* endless rows: stays compact no matter how many reviews are added */}
-      <div className="-mx-5 mt-5 space-y-5 md:-mx-8 xl:-mx-12" data-reveal>
-        <Row list={REVIEWS.slice(0, half)} />
-        <Row list={REVIEWS.slice(half)} reverse />
+      {/* every other review once (featured ones are shown above), no looping repeats */}
+      <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-reveal>
+        {REVIEWS.filter((r) => !r.featured).map((r) => <Card key={r.user} r={r} />)}
       </div>
       <p className="mt-6 text-xs text-slate">Reviews are quoted from Fiverr. The freelancer's name and pronouns are replaced with Nexolio IT.</p>
     </>

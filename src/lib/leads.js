@@ -146,7 +146,8 @@ export async function sendLead(from, fields, started) {
     const { r, j } = res;
     if (!r.ok || !j.ok) throw new Error(j.error || 'Could not send. Please try again or message us on WhatsApp.');
     try { localStorage.setItem('nx_lead', String(Date.now())); } catch { /* ignore */ }
-    window.gtag?.('event', 'generate_lead', { source: from });
+    window.gtag?.('event', 'generate_lead', { form: from, page_path: location.pathname, service: fields.service || '', booked_call: !!fields.call_utc });
+    if (fields.call_utc) window.gtag?.('event', 'book_call', { form: from, page_path: location.pathname });
     window.fbq?.('track', 'Lead');
     return j;
   } catch (e) {

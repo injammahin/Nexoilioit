@@ -39,7 +39,7 @@ function LeadHero({ seo, eyebrow, title, lead, chips, source, service, formTitle
         <div className="land-form" data-reveal>
           <p className="eyebrow !mb-1">Free estimate in 24 hours</p>
           <h2 className="text-xl tracking-tight text-ink">{formTitle}</h2>
-          <LeadForm source={source} service={service} fields={['phone', 'message']} className="mt-5" cta="Get my free estimate" narrow />
+          <LeadForm source={source} service={service} fields={['phone', 'message']} className="mt-5" cta="Get a fixed price in 24 hours" narrow />
           <p className="mt-4 flex items-center gap-2 text-xs text-slate"><Icon className="fa-solid fa-lock" /> Private. No spam, no obligation.</p>
         </div>
       </div>
@@ -99,7 +99,19 @@ function FaqBlock({ faqs, title }) {
   );
 }
 
-function PackageBand() {
+// The offer matches the page: the website package only where websites are the main need, otherwise a quote for that service.
+function PackageBand({ sol, label }) {
+  if (sol && sol !== 'website-development' && sol !== 'landing-page-design') {
+    const name = label || SOLUTIONS.find((s) => s.slug === sol)?.name || 'your project';
+    return (
+      <Link to={`/contact?service=${encodeURIComponent(name)}`} className="pkg-band mt-10 text-white" data-reveal>
+        <span className="pkg-tag rounded-full bg-white px-3 py-1 text-[11px] uppercase tracking-[.08em] text-brand-600">Fixed price</span>
+        <span className="min-w-0 flex-1"><span className="block text-xl tracking-tight">Get a fixed price for your {name.toLowerCase()} in 24 hours</span>
+          <span className="mt-1 block text-sm text-white/70">Free 30-minute call, a written scope and milestone payments. You own 100% of the code.</span></span>
+        <span className="inline-flex items-center gap-2 text-sm">Get my fixed price <Icon className="fa-solid fa-arrow-right text-xs" /></span>
+      </Link>
+    );
+  }
   return (
     <Link to={`/packages/${PACKAGE.slug}`} className="pkg-band mt-10 text-white" data-reveal>
       <span className="pkg-tag rounded-full bg-white px-3 py-1 text-[11px] uppercase tracking-[.08em] text-brand-600">Most popular</span>
@@ -194,7 +206,7 @@ export function LocationPage() {
               </Link>
             ))}
           </div>
-          <PackageBand />
+          <PackageBand sol="custom-software-development" label="software or website" />
         </div>
       </section>
 
@@ -322,7 +334,7 @@ export function IndustryPage() {
               </Link>
             ))}
           </div>
-          <PackageBand />
+          <PackageBand sol={x.sol[0]} label={`${x.name} software`} />
         </div>
       </section>
 

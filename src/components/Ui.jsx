@@ -61,7 +61,7 @@ export function Cta() {
           <h2 className="h2 mx-auto max-w-3xl !text-white">Ship your next product with a team that cares about the details.</h2>
           <p className="lead mx-auto mt-5 max-w-xl !text-white/65">Book a free 30-minute discovery call. You'll leave with a clear plan, whether or not you work with us.</p>
           <div className="cta-form relative mx-auto mt-10 max-w-2xl text-left">
-            <LeadForm source="cta" dark fields={['phone', 'message']} cta="Get my free estimate" />
+            <LeadForm source="cta" dark fields={['phone', 'message']} cta="Get a fixed price in 24 hours" />
           </div>
           <div className="relative mt-6 flex flex-wrap justify-center gap-3 text-sm">
             <Link to="/pricing" className="inline-flex items-center gap-1.5 text-white/70 hover:text-white">Price it in 60 seconds <Icon className="fa-solid fa-arrow-right text-[10px]" /></Link>

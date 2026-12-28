@@ -46,7 +46,7 @@ A worked example for a renovation or cleaning company quoting from its website, 
 
 That totals $3,999. Adding an admin dashboard to manage pricing rules, approvals and quote reports ($950) brings it to $4,949. Adding a website AI chatbot that collects job details conversationally ($1,450) takes it to $6,399. Complex trades with many materials and site surveys can reach around $8,000.
 
-Plan three weeks for a focused tool and up to five with chatbot and integrations. Try your own configuration in the [cost calculator](/pricing). If your website itself needs a refresh to capture more enquiries, the [Launch and Grow package](/packages/website-seo-growth-package) combines a new site with SEO setup and marketing.
+Plan three weeks for a focused tool and up to five with chatbot and integrations. Try your own configuration in the [cost calculator](/pricing). Ready to automate your quotes? [Get a fixed price for your AI quote generator in 24 hours](/contact?service=AI%20automation).
 
 ## Safeguards to build in
 

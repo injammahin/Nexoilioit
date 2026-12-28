@@ -4,6 +4,10 @@ import { BrowserRouter } from 'react-router-dom';
 import '@fontsource-variable/inter';
 import './index.css';
 import App, { preloadRoute } from './App';
+import { initGa, watchContactClicks } from './lib/track';
+
+initGa();
+watchContactClicks();
 
 const root = document.getElementById('root');
 const app = (

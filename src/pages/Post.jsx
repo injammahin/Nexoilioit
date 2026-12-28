@@ -4,7 +4,8 @@ import Icon from '@/components/Icon';
 import Seo from '@/components/Seo';
 import Ribbons from '@/components/Ribbons';
 import { Btn, Cta } from '@/components/Ui';
-import { SITE } from '@/data/site';
+import { SITE, WORK } from '@/data/site';
+import { FROM } from '@/data/pricing';
 import { POSTS, bodyOf, loadBody } from '@/data/blog';
 import LeadForm from '@/components/LeadForm';
 import { faqSchema } from '@/components/Faq';
@@ -64,8 +65,8 @@ function InlineCta({ sol }) {
       <p className="mt-2 text-xl tracking-tight text-ink">Need {sol.name.toLowerCase()} for your business?</p>
       <p className="mt-1.5 text-[15px] leading-6 text-slate">Tell us what you need and get a fixed-price proposal within 24 hours.</p>
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <Btn to="/pricing" arrow>Calculate my cost</Btn>
-        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} variant="ghost">Get a free estimate</Btn>
+        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow>Get a fixed price in 24 hours</Btn>
+        <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need a price for ${sol.name.toLowerCase()}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
       </div>
     </aside>
   );
@@ -78,7 +79,7 @@ function PriceCta({ sol }) {
       <p className="mt-2 text-xl tracking-tight text-ink">What would this cost for your business?</p>
       <p className="mt-1.5 text-[15px] leading-6 text-slate">Pick your features in our calculator and see a real price range, or send a WhatsApp message and talk to a senior engineer today.</p>
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <Btn to="/pricing" arrow>See my price</Btn>
+        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow>Get a fixed price in 24 hours</Btn>
         <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need help with ${sol.name.toLowerCase()}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
       </div>
     </aside>
@@ -96,9 +97,39 @@ function StickyBar({ sol, title }) {
   }, []);
   return (
     <div className={`post-bar lg:hidden ${on ? 'is-on' : ''}`} aria-hidden={!on}>
-      <a href="#get-estimate" className="post-bar-main" tabIndex={on ? 0 : -1}>Free estimate in 24h</a>
+      <a href="#get-estimate" className="post-bar-main" tabIndex={on ? 0 : -1}>Get a fixed price in 24 hours</a>
       <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I read "${title}" and want to discuss a project.`)}`} target="_blank" rel="noopener" className="post-bar-wa" aria-label="Chat on WhatsApp" tabIndex={on ? 0 : -1}><Icon className="fa-brands fa-whatsapp" /></a>
     </div>
+  );
+}
+
+// Every article leads to one sales page and one relevant case study.
+const CASE_FOR = {
+  'website-development': ['greg-deskin', 'ascent', 'fluidstream', 'flexible-learning'], 'landing-page-design': ['greg-deskin', 'ascent'],
+  'ecommerce-development': ['mega-carpets', 'keshoriya'], 'lms-development': ['vuy'], 'web-application-development': ['midpoint', 'tiktokslang'],
+  'saas-development': ['midpoint', 'tiktokslang'], 'custom-software-development': ['midpoint', 'trafficflow-3d'], 'erp-development': ['midpoint', 'vuy'],
+  'cms-development': ['monty-tutor', 'flexible-learning'], 'ai-automation': ['vuy', 'tiktokslang'],
+};
+const pickCase = (p) => { const l = CASE_FOR[p.sol] || ['midpoint']; let h = 0; for (const c of p.slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return WORK.find((w) => w.slug === l[h % l.length]) || WORK[0]; };
+
+function NextStep({ p, sol }) {
+  const w = pickCase(p);
+  const from = FROM.find((x) => x.sol === sol.slug);
+  return (
+    <section className="post-next not-prose" aria-label="Next step">
+      <Link to={`/solutions/${sol.slug}`} className="post-next-card">
+        <span className="text-xs uppercase tracking-[.12em] text-brand-600">The service</span>
+        <span className="mt-2 block text-xl tracking-tight text-ink">{sol.name}</span>
+        {from && <span className="mt-1 block text-sm text-slate">From ${from.from.toLocaleString('en-US')} · about {from.weeks} weeks · fixed price</span>}
+        <span className="link-x mt-4 text-sm">See scope and pricing <Icon className="fa-solid fa-arrow-right arrow" /></span>
+      </Link>
+      <Link to={`/work/${w.slug}`} className="post-next-card post-next-case">
+        <img src={w.cover} alt={`${w.title} project`} width="1200" height="750" loading="lazy" />
+        <span className="relative"><span className="text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Case study</span>
+          <span className="mt-2 block text-xl tracking-tight text-white">{w.title}</span>
+          <span className="mt-1 block text-sm text-white/70">{w.type} · {w.country.replace(/^\S+\s/, '')}</span></span>
+      </Link>
+    </section>
   );
 }
 
@@ -202,6 +233,7 @@ export default function Post() {
                 ))}
                 {!blocks.length && <div className="grid gap-4" aria-busy="true">{[90, 100, 80, 95, 70].map((w, i) => <div key={i} className="skel" style={{ width: `${w}%` }} />)}</div>}
               </div>
+              <NextStep p={p} sol={sol} />
               <div className="post-end" id="get-estimate">
                 <p className="relative text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Free estimate · 24h reply</p>
                 <p className="relative mt-2 text-2xl tracking-tight text-white">Ready to build your {sol.name.toLowerCase()} project?</p>
@@ -226,7 +258,7 @@ export default function Post() {
                 <ul className="mt-5 grid gap-2.5 text-sm text-white/70">
                   {['Reply within 24 hours', 'Fixed-price proposal', 'You own 100% of the code', '5.0 rating from clients'].map((x) => <li key={x} className="flex items-center gap-2.5"><span className="h-px w-3 bg-[#b9a4ff]" />{x}</li>)}
                 </ul>
-                <LeadForm source="blog-sidebar" dark service={sol.name} fields={[]} cta="Get my estimate" extra={{ extra: { article: p.slug } }} className="post-lead-form mt-6" />
+                <LeadForm source="blog-sidebar" dark service={sol.name} fields={[]} cta="Get a fixed price in 24 hours" extra={{ extra: { article: p.slug } }} className="post-lead-form mt-6" />
                 <Link to="/pricing" className="mt-4 flex items-center justify-center gap-1.5 text-sm text-white/60 hover:text-white">Or use the cost calculator <Icon className="fa-solid fa-arrow-right text-[10px]" /></Link>
                 <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I read "${p.title}" and want to discuss a project.`)}`} target="_blank" rel="noopener" className="mt-2.5 flex h-11 items-center justify-center gap-2 rounded-full border border-white/15 text-sm text-white/85 transition hover:bg-white/10"><Icon className="fa-brands fa-whatsapp" /> Chat on WhatsApp</a>
               </div>

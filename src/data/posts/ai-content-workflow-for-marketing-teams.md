@@ -39,7 +39,7 @@ Scope and pricing:
 - Multi-language support for two extra markets: $700
 - Integration with the CMS and project management tool: $950
 
-Build total: $6,049. A $249 per month care plan covers updating brand rules and templates. Model usage is generally modest for marketing volumes. Want help with search too? The [Launch and Grow Package](/packages/website-seo-growth-package) at $1,899 covers a custom website, full SEO setup and managed social media for two months. Compare costs in the [cost calculator](/pricing).
+Build total: $6,049. A $249 per month care plan covers updating brand rules and templates. Model usage is generally modest for marketing volumes. Want this workflow built for your team? [Get a fixed price in 24 hours](/contact?service=AI%20automation) for your AI content pipeline. Compare costs in the [cost calculator](/pricing).
 
 ## Rollout steps
 

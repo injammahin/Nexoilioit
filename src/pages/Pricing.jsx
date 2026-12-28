@@ -6,6 +6,7 @@ import { Faq } from '@/components/Faq';
 import { Honeypot, LeadDone, Submit, FormError, useLead } from '@/components/LeadForm';
 import CountrySelect from '@/components/CountrySelect';
 import { SITE } from '@/data/site';
+import { BuyerAnswers } from '@/components/ServicePricing';
 import { SERVICES, MODULES, DESIGN, SPEED, TEAM, CARE, HOURLY, WEEKS_PER_MONTH, FROM, PACKAGE, estimate } from '@/data/pricing';
 
 export const usd = (n) => '$' + Math.round(n).toLocaleString('en-US');
@@ -340,6 +341,7 @@ export default function Pricing() {
           <Faq items={FAQS} />
         </div>
       </section>
+      <BuyerAnswers />
       <Cta />
     </>
   );

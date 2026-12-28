@@ -43,7 +43,7 @@ function LeadBanner({ i }) {
       <div className="relative flex flex-wrap items-center justify-between gap-6">
         <div className="max-w-xl"><p className="text-2xl tracking-tight md:text-3xl">{copy[0]}</p><p className="mt-2 text-white/60">{copy[1]}</p></div>
         <div className="flex flex-wrap gap-3">
-          <Btn to="/contact" arrow className="h-12 px-6">Get a free estimate</Btn>
+          <Btn to="/contact" arrow className="h-12 px-6">Get a fixed price in 24 hours</Btn>
           <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="h-12 border-white/20 bg-white/10 px-6 text-white hover:bg-white/20 hover:text-white"><Icon className="fa-brands fa-whatsapp" /> WhatsApp</Btn>
         </div>
       </div>

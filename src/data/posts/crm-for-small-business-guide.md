@@ -68,7 +68,7 @@ A CRM holds personal data, so data protection laws apply: GDPR in the EU, UK GDP
 
 The biggest quick win is ensuring every website enquiry goes straight to the CRM with the page and channel it came from. That gives you real data on which pages and campaigns bring revenue.
 
-Nexolio IT builds websites from $1,199 with form-to-CRM integration, and the integrations add-on ($950) covers more complex connections. The [Launch & Grow Package](/packages/website-seo-growth-package) at $1,899 includes a custom website, SEO setup and two months of managed social media. Estimate your project in the [cost calculator](/pricing).
+Nexolio IT builds websites from $1,199 with form-to-CRM integration, and the integrations add-on ($950) covers more complex connections. [Get a fixed price for your custom CRM in 24 hours](/contact?service=Custom%20software). Estimate your project in the [cost calculator](/pricing).
 
 ## CRM mistakes
 
