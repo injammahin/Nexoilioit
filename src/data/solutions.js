@@ -4,7 +4,7 @@ export const SOLUTIONS = [
     slug: 'custom-software-development', icon: 'fa-solid fa-layer-group', name: 'Custom Software Development',
     title: 'Custom Software Development Company',
     description: 'Custom software development for growing businesses worldwide: web apps, internal tools, portals and platforms built around how you work. Fixed price from $3,999.',
-    h1: 'Custom software, built around how your business works.',
+    h1: 'Custom software development for growing businesses.',
     lead: 'Off-the-shelf tools force you to change your process. We design and build software that fits it, then grows with you.',
     intro: [
       'Custom software development means building an application specifically for your workflows, data and customers rather than renting a generic tool and working around its limits. It is the right choice when spreadsheets break down, when you pay for five SaaS tools that do not talk to each other, or when your product idea simply does not exist yet.',
@@ -24,7 +24,7 @@ export const SOLUTIONS = [
     slug: 'website-development', icon: 'fa-solid fa-globe', name: 'Website Development',
     title: 'Website Development Company: Fast, SEO-Ready Sites',
     description: 'Professional website development for businesses in the USA, UK, Canada and Nigeria. Fast, mobile-first, SEO-ready websites designed to turn visitors into customers.',
-    h1: 'Business websites that load fast and win customers.',
+    h1: 'Business website development that wins customers.',
     lead: 'Your website is your hardest-working salesperson. We build it to be fast, findable on Google and clear about why customers should choose you.',
     intro: [
       'A modern business website needs more than good looks. It has to load in under two seconds on a phone, rank on Google for the searches your customers make, and guide every visitor to a clear next step such as a call, a booking or a purchase.',
@@ -44,7 +44,7 @@ export const SOLUTIONS = [
     slug: 'web-application-development', icon: 'fa-solid fa-bolt', name: 'Web Application Development',
     title: 'Web Application Development Services',
     description: 'Web application development with React, Next.js, Laravel and Node.js. Secure, scalable web apps, portals and dashboards for teams in the USA, UK, Canada and Nigeria.',
-    h1: 'Web applications that are fast, secure and built to scale.',
+    h1: 'Web application development: portals, dashboards and apps.',
     lead: 'From marketplaces to booking platforms and admin dashboards, we build web apps your users trust and your team can maintain.',
     intro: [
       'A web application runs in the browser but behaves like software: user accounts, roles, payments, real-time data and complex workflows. Done well, it works on every device without an app store and can be updated instantly.',
@@ -63,8 +63,8 @@ export const SOLUTIONS = [
   {
     slug: 'saas-development', icon: 'fa-solid fa-rocket', name: 'SaaS Development',
     title: 'SaaS Development Company: Build & Launch Your SaaS',
-    description: 'SaaS development from MVP to scale: subscriptions, multi-tenant architecture, dashboards and onboarding. Launch your SaaS product with a team that ships its own.',
-    h1: 'Launch your SaaS product with a team that ships its own.',
+    description: 'SaaS development from MVP to scale: subscriptions, multi-tenant architecture, dashboards and onboarding. SaaS development, from MVP to a product that scales.',
+    h1: 'SaaS development, from MVP to a product that scales.',
     lead: 'We have built and launched our own SaaS products. We bring the same playbook to yours: lean MVP, fast feedback, solid foundations.',
     intro: [
       'Building a SaaS product means solving more than features: authentication, subscriptions and billing, multi-tenant data, onboarding, analytics and a codebase that will not collapse at the first thousand users.',
@@ -84,7 +84,7 @@ export const SOLUTIONS = [
     slug: 'cms-development', icon: 'fa-solid fa-layer-group', name: 'CMS Development',
     title: 'CMS Development: Custom, Headless & WordPress CMS',
     description: 'CMS development services: custom CMS, headless CMS and WordPress development so your team can publish content quickly without a developer.',
-    h1: 'A CMS your team will actually enjoy publishing with.',
+    h1: 'WordPress and CMS development your team can edit.',
     lead: 'Custom, headless or WordPress: we build content management systems shaped around your content and your editors.',
     intro: [
       'A content management system (CMS) lets your team publish pages, articles, products and media without touching code. The wrong CMS makes every update a ticket for a developer; the right one makes publishing fast and safe.',
@@ -104,7 +104,7 @@ export const SOLUTIONS = [
     slug: 'landing-page-design', icon: 'fa-solid fa-bullseye', name: 'Landing Page Design',
     title: 'Landing Page Design & Development That Converts',
     description: 'High-converting landing page design and development for ads, launches and lead generation. Fast, tested and built to turn paid traffic into customers.',
-    h1: 'Landing pages that turn clicks into customers.',
+    h1: 'Landing page design that turns clicks into leads.',
     lead: 'Every ad dollar lands somewhere. We design landing pages with one goal, sharp messaging and load times that keep visitors on the page.',
     intro: [
       'A landing page is a focused page built for one action: book a call, start a trial, buy a product or download a guide. Unlike a homepage it removes distractions, matches the promise of the ad, and answers objections before they stop a sale.',
@@ -124,7 +124,7 @@ export const SOLUTIONS = [
     slug: 'erp-development', icon: 'fa-solid fa-industry', name: 'ERP Development',
     title: 'Custom ERP Software Development',
     description: 'Custom ERP development for growing businesses: inventory, sales, purchasing, HR, accounting and reporting in one system built around your operations.',
-    h1: 'One ERP system for your whole operation.',
+    h1: 'Custom ERP development for your whole operation.',
     lead: 'Inventory, sales, purchasing, people and finance connected in one place, built around your processes instead of a generic template.',
     intro: [
       'Enterprise resource planning (ERP) software connects the core of your business: stock, orders, suppliers, staff, invoices and reports. When those live in separate spreadsheets and apps, errors multiply and nobody trusts the numbers.',
@@ -144,7 +144,7 @@ export const SOLUTIONS = [
     slug: 'lms-development', icon: 'fa-solid fa-graduation-cap', name: 'LMS Development',
     title: 'LMS Development: Custom Learning Management Systems',
     description: 'Custom LMS development for schools, universities, training centres and companies: courses, exams, live classes, certificates and parent and admin portals.',
-    h1: 'Learning platforms students and teachers love to use.',
+    h1: 'Custom LMS development for schools and training companies.',
     lead: 'Courses, exams, live classes and progress tracking in one learning management system designed for your institution.',
     intro: [
       'A learning management system (LMS) delivers courses, tracks progress and manages students, teachers and administrators in one platform. Generic LMS tools often feel clunky and charge per student; a custom LMS fits your curriculum and your brand.',
@@ -164,7 +164,7 @@ export const SOLUTIONS = [
     slug: 'ecommerce-development', icon: 'fa-solid fa-bag-shopping', name: 'E-commerce Development',
     title: 'E-commerce Development: Shopify, WooCommerce & Custom',
     description: 'E-commerce website development on Shopify, WooCommerce or custom stacks. Fast online stores with secure checkout, payments and inventory for brands worldwide.',
-    h1: 'Online stores that load fast and sell more.',
+    h1: 'E-commerce website development that sells more.',
     lead: 'Shopify, WooCommerce or fully custom: we build e-commerce stores with fast pages, smooth checkout and the integrations you need to scale.',
     intro: [
       'Every second of load time and every extra checkout step costs sales. A strong e-commerce website combines fast product pages, clear photography, trust signals and a checkout that works perfectly on phones.',
@@ -184,7 +184,7 @@ export const SOLUTIONS = [
     slug: 'ai-automation', icon: 'fa-solid fa-wand-magic-sparkles', name: 'AI Development & Automation',
     title: 'AI Development & Business Automation Services',
     description: 'AI development and automation: custom AI assistants, chatbots, document processing and workflow automation that save your team hours every week.',
-    h1: 'Put repetitive work on autopilot with AI.',
+    h1: 'AI automation and chatbots for your business.',
     lead: 'Assistants, chatbots and automated workflows that answer customers, process documents and keep your systems in sync.',
     intro: [
       'AI automation combines large language models with your data and tools to handle work that used to need a person: answering common questions, drafting replies, extracting data from documents, qualifying leads and moving information between systems.',

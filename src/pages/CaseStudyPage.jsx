@@ -3,6 +3,7 @@ import Icon from '@/components/Icon';
 import Seo from '@/components/Seo';
 import { Cta } from '@/components/Ui';
 import DeviceStage from '@/components/DeviceStage';
+import { SOLUTIONS } from '@/data/solutions';
 import LeadForm from '@/components/LeadForm';
 import { SITE, WORK } from '@/data/site';
 import NotFound from '@/pages/NotFound';
@@ -25,6 +26,7 @@ export default function CaseStudyPage() {
     ...(w.url ? { mentions: { '@type': 'WebSite', name: w.title, url: w.url } } : {}),
   };
   const services = [focus, ...(w.tech || [])];
+  const sol = SOLUTIONS.find((x) => x.slug === w.sol);
 
   return (
     <>
@@ -56,7 +58,8 @@ export default function CaseStudyPage() {
             <div><dt>Industry</dt><dd>{industry}</dd></div>
             <div><dt>Market</dt><dd>{market(w)}</dd></div>
             <div><dt>Scope</dt><dd>{focus}</dd></div>
-            <div><dt>Status</dt><dd>{w.url ? 'Live' : 'Delivered'}</dd></div>
+            <div><dt>Our role</dt><dd>{(w.role || ['Design', 'Development']).join(', ')}</dd></div>
+            <div><dt>Status</dt><dd>{w.status || (w.url ? 'Live' : 'Delivered')}</dd></div>
           </dl>
 
           {w.results?.length > 0 && (
@@ -94,6 +97,15 @@ export default function CaseStudyPage() {
               <blockquote>“{w.quote.text}”</blockquote>
               <figcaption className="mt-4 text-sm text-slate">{w.quote.name}{w.quote.role ? `, ${w.quote.role}` : ''}</figcaption>
             </figure>
+          )}
+
+          {sol && (
+            <Link to={`/solutions/${sol.slug}`} className="check-cta mt-16">
+              <span className="eyebrow !mb-1">Matching service</span>
+              <span className="block text-xl tracking-tight text-ink">{sol.name}</span>
+              <span className="mt-1 block text-[15px] text-slate">{sol.lead}</span>
+              <span className="link-x mt-3 text-sm">See prices, process and what is included <Icon className="fa-solid fa-arrow-right arrow" /></span>
+            </Link>
           )}
 
           <section id="similar" className="post-end mt-16">

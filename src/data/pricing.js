@@ -146,3 +146,36 @@ export const PACKAGE = {
   ],
   note: 'Advertising spend is paid directly to Meta or Google and is not included.',
 };
+
+/** Payment stages used in every proposal. */
+export const PAYMENT = [
+  ['30%', 'To start', 'Paid when you sign the proposal. It books your team and covers discovery and design.'],
+  ['40%', 'Midway', 'Paid when you approve the working staging build of the core features.'],
+  ['30%', 'At launch', 'Paid when the project is live and the code and accounts are handed over to you.'],
+];
+
+/** Support after launch (edit these if your terms change). */
+export const SUPPORT = {
+  bugDays: 30,
+  bug: 'Anything we built that does not work as agreed is fixed free for 30 days after launch, on any plan.',
+  urgent: 'Site or app down: we start on it within 4 hours on any care plan.',
+  response: [['Care', 79, 'Reply within 2 business days', 'Updates, daily backups, uptime monitoring'], ['Growth', 249, 'Reply next business day', 'Care + 8 hours of changes a month'], ['Scale', 549, 'Same-day priority reply', 'Growth + 20 hours a month and priority support']],
+};
+
+/** What every starting price includes, and what is billed separately. */
+export const INCLUDED = ['Discovery call and a written scope', 'Custom design for desktop, tablet and phone', 'Development of the base scope', 'Testing on real phones and browsers', 'Technical SEO basics and fast loading', 'Launch, hosting setup on your account and handover', 'A training call and short documentation', `30 days of free bug fixes after launch`, 'Full ownership of the code and designs'];
+export const EXTRA = ['Features beyond the base scope (priced in the list above)', 'Hosting and domain, paid by you to the provider (usually $10 to $60 a month)', 'Third-party fees, such as Stripe or PayPal transaction fees and Zoom or AI usage', 'Writing your content and product photos, unless added', 'Ongoing changes after launch (pay per request or a care plan)'];
+
+/** Tools and services we connect, per service page. */
+export const INTEGRATIONS = {
+  'lms-development': ['Stripe', 'PayPal', 'Zoom', 'Google Meet', 'Google Classroom', 'Microsoft Teams', 'Vimeo', 'YouTube', 'SCORM packages', 'Google Workspace login', 'Mailchimp', 'Zapier'],
+  'ecommerce-development': ['Stripe', 'PayPal', 'Shopify', 'WooCommerce', 'Klarna', 'Afterpay', 'Paystack', 'Flutterwave', 'ShipStation', 'Google Merchant Center', 'Meta Pixel', 'Mailchimp'],
+  'saas-development': ['Stripe Billing', 'Paddle', 'Auth0', 'Google login', 'AWS', 'Vercel', 'Postmark', 'Twilio', 'Slack', 'HubSpot', 'Intercom', 'OpenAI'],
+  'ai-automation': ['OpenAI', 'Claude', 'Google Gemini', 'Zapier', 'Make', 'HubSpot', 'Salesforce', 'Slack', 'WhatsApp Business', 'Google Sheets', 'Notion', 'Zendesk'],
+  'website-development': ['Google Analytics', 'Google Business Profile', 'Calendly', 'HubSpot', 'Mailchimp', 'Stripe', 'WhatsApp', 'Meta Pixel', 'reCAPTCHA', 'Cloudflare'],
+  'web-application-development': ['Stripe', 'Google login', 'Microsoft 365', 'Twilio', 'Firebase', 'AWS', 'Google Maps', 'Slack', 'Zapier', 'Xero', 'QuickBooks', 'OpenAI'],
+  'custom-software-development': ['QuickBooks', 'Xero', 'Salesforce', 'HubSpot', 'Microsoft 365', 'Google Workspace', 'Stripe', 'Twilio', 'Slack', 'AWS', 'REST and GraphQL APIs', 'Zapier'],
+  'erp-development': ['QuickBooks', 'Xero', 'Sage', 'Stripe', 'Shopify', 'WooCommerce', 'Microsoft 365', 'Google Workspace', 'Barcode scanners', 'Bank feeds', 'E-invoicing portals', 'Power BI'],
+  'cms-development': ['WordPress', 'WooCommerce', 'Sanity', 'Strapi', 'Contentful', 'Yoast SEO', 'Google Analytics', 'Mailchimp', 'HubSpot', 'Cloudflare', 'WPML', 'Calendly'],
+  'landing-page-design': ['Google Ads', 'Meta Pixel', 'Google Analytics', 'HubSpot', 'Mailchimp', 'ActiveCampaign', 'Calendly', 'Stripe', 'Zapier', 'Hotjar'],
+};

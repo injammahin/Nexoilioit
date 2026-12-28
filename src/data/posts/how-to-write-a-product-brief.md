@@ -1,4 +1,6 @@
 how-to-write-a-product-brief|Hiring & Outsourcing|custom-software-development|How to Write a Product Brief That Gets You Accurate Quotes|How to Write a Product Brief That Gets Accurate Quotes|How to write a product brief for a software, app or website project: goals, users, features, constraints and examples, plus a template agencies can quote from.|how to write a product brief;product brief template;software project brief;app development brief;website project brief;brief for development agency;product requirements brief example
+TLDR: A product brief is a short document, usually two to five pages, explaining what you want to build, why, for whom, what success looks like and what constraints apply. It helps development partners ask better questions and give accurate, comparable quotes. Focus on outcomes and priorities, with measurable goals such as reducing booking calls by half.
+
 A product brief is a short document, usually two to five pages, that explains what you want to build, why, for whom, what success looks like and what constraints apply. A good brief lets development partners understand your idea quickly, ask better questions and give you accurate, comparable quotes. It is lighter than a full requirements specification and should focus on outcomes and priorities rather than technical detail.
 
 ## Why a brief saves money

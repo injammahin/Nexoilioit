@@ -20,7 +20,7 @@ export function Btn({ to, href, variant = 'primary', arrow, className, children,
   const inner = <>{children}{arrow && <Icon className="fa-solid fa-arrow-right arrow" />}</>;
   return (
     <Button asChild className={cls}>
-      {href ? <a href={href} target="_blank" rel="noopener" {...p}>{inner}</a> : <Link to={to} {...p}>{inner}</Link>}
+      {href ? <a href={href} {...(href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' })} {...p}>{inner}</a> : <Link to={to} {...p}>{inner}</Link>}
     </Button>
   );
 }

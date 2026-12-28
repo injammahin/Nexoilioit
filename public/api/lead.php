@@ -118,4 +118,12 @@ else { while (ob_get_level()) ob_end_flush(); flush(); }
 // Email notification: SMTP (nexolio-data/smtp.json) or PHP mail(); never affects the visitor.
 require __DIR__ . '/_mail.php';
 nx_notify($lead);
+require __DIR__ . '/_drip.php';
+$src = (string)$lead['source'];
+try {
+  if (strpos($src, 'quote') === 0) nx_send_quote($lead);                         // the estimate they built
+  elseif (strpos($src, 'checklist-') === 0) nx_subscribe($lead, substr($src, 10)); // the free checklist + 3 follow-ups
+  elseif ($src === 'project-brief') nx_send_brief($lead);                        // their written brief
+  elseif ($src !== 'virtual-gift') nx_send_confirm($lead);                                                  // what happens next + booking link + case study
+} catch (\Throwable $e) { /* never affects the saved lead */ }
 exit;

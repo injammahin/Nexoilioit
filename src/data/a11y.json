@@ -1,0 +1,54 @@
+{
+  "slug": "accessibility-check",
+  "title": "Website Accessibility Check and Repair from $399",
+  "description": "Fixed-price accessibility check against WCAG 2.2 AA for online shops and digital services, with repairs quoted up front. From $399. No legal advice.",
+  "h1": "Accessibility check and repair for your website or shop",
+  "lead": "We test your website or online shop against WCAG 2.2 AA, show you what blocks people from using it and fix the issues at a fixed price. You get a clear report your team can act on.",
+  "price": "Check from $399, repairs quoted at a fixed price",
+  "packages": [
+    ["Accessibility check", "$399", "A manual and automated review of up to 10 key pages or templates against WCAG 2.2 AA. You get a written report with each issue, where it is and how to fix it."],
+    ["Check and repair", "from $999", "The full check, then we fix the issues in your code, templates and content. The repair price is fixed in the quote before work starts, and we retest the fixed pages."],
+    ["Ongoing monitoring", "$79 a month", "Monthly automated scans plus a short manual review of new or changed pages. You get a monthly summary so new issues are caught before they pile up."]
+  ],
+  "why": [
+    "The European Accessibility Act applies from June 2025 to many products and services sold in the EU, including many online shops, e-commerce checkouts, banking services, e-books and ticketing. It can apply to businesses outside the EU if they sell to customers in EU countries. Very small businesses providing services may be exempt, and each country sets its own enforcement rules. Beyond the law, an accessible site works better for everyone, including people using phones in bright light, older users and anyone navigating by keyboard.",
+    "Most standards and regulators point to the Web Content Accessibility Guidelines, usually WCAG 2.1 or 2.2 at level AA, as the technical reference. In Europe, the harmonized standard EN 301 549 builds on WCAG. A check measures your site against these success criteria. It covers how the site works with a keyboard, with screen readers, with zoom, and for people with low vision or color blindness. It also covers forms, error messages, media and the checkout or sign-up flows where most real problems hide.",
+    "We are a software studio, not a law firm. We do not provide legal advice, and we do not certify that your site complies with the European Accessibility Act or any other law. What we do is test your site against WCAG criteria, report what fails, and fix it so the site is more accessible. Our report shows exactly what was tested and what was fixed, which can help you and your legal adviser assess your position. For legal questions about your obligations, please speak to a qualified lawyer in the relevant country."
+  ],
+  "checks": [
+    "Keyboard navigation through every menu, form and checkout step",
+    "Visible focus indicators on links, buttons and fields",
+    "Color contrast of text, buttons and icons",
+    "Alt text on images, icons and product photos",
+    "Form labels, instructions and error messages",
+    "Heading structure and page landmarks",
+    "Screen reader spot checks with NVDA on Windows and VoiceOver on Mac and iPhone",
+    "Zoom to 200 percent and text resizing without broken layouts",
+    "Captions and transcripts for video and audio",
+    "Pop-ups, modals and cookie banners that trap or hide content",
+    "Link and button names that make sense out of context",
+    "Page language, titles and reading order"
+  ],
+  "steps": [
+    ["Scope", "You tell us which pages and flows matter most, and we confirm a fixed price within 24 hours."],
+    ["Check", "We run automated scans and manual tests with keyboard and screen readers against WCAG 2.2 AA."],
+    ["Report", "You get a clear list of issues ranked by impact, with where each one is and how to fix it."],
+    ["Repair and retest", "If you choose repair, we fix the issues at the quoted price and retest every fixed page."]
+  ],
+  "faqs": [
+    ["Do you guarantee legal compliance?", "No. We do not provide legal advice and we cannot certify that your site meets the European Accessibility Act or any other law. Whether a law applies to you, and how it is enforced, depends on your business and country. What we do is test against WCAG 2.2 AA, fix what fails and document it. For legal questions, please speak to a qualified lawyer."],
+    ["What does the $399 check include?", "The check covers up to 10 key pages or templates, such as your home page, a product page, cart, checkout and contact form. We use automated tools plus manual testing with a keyboard and screen readers. You get a written report listing each issue, the WCAG criterion it relates to, where it appears and how to fix it."],
+    ["How much do repairs cost?", "Repairs start from $999 and depend on how many issues we find and how your site is built. After the check, we give you a fixed price for the fixes before any work starts. Payments on repair projects are split 30 percent to start, 40 percent midway and 30 percent at launch."],
+    ["Can you check a Shopify, WordPress or Wix site?", "Yes, we can check any public website. Repairs depend on the platform. On WordPress and custom sites we can usually fix most issues in the code. On hosted platforms like Shopify or Wix, some issues come from the platform itself, so we fix what the theme and settings allow and tell you clearly what we cannot change."],
+    ["Does the European Accessibility Act apply to my business?", "It may, if you sell products or services covered by the Act to customers in the EU, such as through an online shop. Some very small service businesses are exempt, and rules vary by country. We cannot give you a legal answer, but we can make your site more accessible against WCAG, which is the usual technical reference."]
+  ],
+  "keywords": [
+    "website accessibility check",
+    "accessibility audit",
+    "european accessibility act website",
+    "wcag 2.2 audit",
+    "accessibility repair",
+    "online shop accessibility",
+    "eaa accessibility check"
+  ]
+}

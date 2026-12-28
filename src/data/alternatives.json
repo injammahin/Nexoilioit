@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "custom-alternative-to-thinkific",
+    "sol": "lms-development",
+    "project": "vuy",
+    "title": "Custom Alternative to Thinkific: When to Build Your Own",
+    "description": "Thinkific vs a custom LMS: monthly fees, ownership, features and when each makes sense. A fair guide, including when Thinkific is still the better choice.",
+    "h1": "A custom alternative to Thinkific",
+    "lead": "Thinkific is a good way to start selling courses. A custom LMS makes sense when your school needs roles, workflows or ownership that a hosted platform cannot give you.",
+    "short": "Stay on Thinkific if you sell a handful of courses and want to launch this week. Consider a custom LMS, from $6,399, when you need several user roles, custom enrollment rules, deep integrations or full ownership of your code and student data, and when monthly fees keep growing with your school.",
+    "options": [
+      {
+        "name": "Custom LMS (Nexolio IT)",
+        "best": "Best for schools and training companies with several user roles, custom rules or plans to grow into a full platform.",
+        "cost": "From $6,399 for about 10 screens, typically 6 weeks. Add-ons such as courses and lessons ($1,200), exams and certificates ($1,300) or live classes ($1,100) are priced up front. You pay your own hosting.",
+        "pros": [
+          "You own all code and student data",
+          "Any roles you need, such as parents, staff or corporate managers",
+          "Enrollment, grading and payment rules built around your school",
+          "No platform fees that grow with your student count",
+          "Can connect to your CRM, accounting or HR tools"
+        ],
+        "cons": [
+          "Higher upfront cost than a subscription",
+          "Takes weeks to build instead of days",
+          "You are responsible for hosting and updates, or pay someone to handle them"
+        ]
+      },
+      {
+        "name": "Thinkific",
+        "best": "Best for creators and small teams who want to sell online courses quickly without managing software.",
+        "cost": "Free plan with limits, paid plans from roughly $50 a month, with higher tiers for more features and admins. Check Thinkific's site for current pricing.",
+        "pros": [
+          "Launch a course in a day or two",
+          "No hosting, security or updates to manage",
+          "Built-in checkout, course player and community features",
+          "App store for common integrations",
+          "Low cost to test an idea"
+        ],
+        "cons": [
+          "Limited control over roles, workflows and student experience",
+          "Monthly fees rise as you need more features",
+          "Your platform depends on their product decisions",
+          "Moving away later takes work"
+        ]
+      }
+    ],
+    "table": {
+      "cols": ["Custom LMS", "Thinkific"],
+      "rows": [
+        ["Upfront cost", "From $6,399 fixed price", "None or low"],
+        ["Monthly cost", "Your own hosting only", "Subscription from roughly $50 a month on paid plans"],
+        ["Time to launch", "About 6 weeks", "A day or two"],
+        ["Ownership of code and data", "You own everything", "Hosted by Thinkific, data export available"],
+        ["User roles", "Any roles you need", "Standard roles set by the platform"],
+        ["Custom workflows", "Built to your rules", "Limited to platform features and apps"],
+        ["Best fit", "Schools and platforms with complex needs", "Creators selling a few courses"]
+      ]
+    },
+    "body": [
+      "Thinkific is a strong product for what it does. If you are a coach, creator or small training business selling a few courses, it gives you a course player, checkout and student emails with almost no setup. You can test whether people will pay before you spend thousands on software. For many course sellers, that is the right choice, and we will tell you so if it fits your situation. A good first step is to prove demand on Thinkific, then decide on custom software once you know what students actually need.",
+      "The trouble starts when your school stops looking like a typical course business. You may need parents to see their child's progress, teachers to grade work, staff to manage enrollment, or companies to buy seats for their employees. You may need certificates tied to licensing rules or enrollment that depends on a placement test. A hosted platform can only bend so far, and workarounds with extra apps and spreadsheets add cost and confusion. Monthly fees also rise as you move to higher plans for features you need, even when you only use a small part of each plan.",
+      "A custom LMS is built around how your school actually runs. Our LMS starts at $6,399 for about 10 screens and takes about 6 weeks, with add-ons like exams and certificates priced up front. You pay 30 percent to start, 40 percent midway and 30 percent at launch, and you own all the code. Virtual University of Yahweh is one example: a complete online school where admins, teachers, staff, students and parents each get their own experience. We can start with the core school and add modules in later phases."
+    ],
+    "verdict": "Thinkific is the better choice if you are selling a few courses and want to launch fast at low cost. A custom LMS is worth it when you need several user roles, custom rules or full ownership, and when the platform's limits are costing you more than a one-time build would.",
+    "faqs": [
+      ["Should I leave Thinkific?", "Not unless it is holding you back. If your courses sell and the platform does what you need, stay. Consider moving when you keep paying for extra apps to fill gaps, need user roles Thinkific does not support, or want to own the platform outright as part of your business value."],
+      ["How much does a custom LMS cost?", "Our LMS starts at $6,399 for about 10 screens and takes about 6 weeks. Common add-ons are courses and lessons ($1,200), exams and certificates ($1,300), live classes ($1,100) and online payments ($650). You get a fixed-price quote within 24 hours."],
+      ["Can you move my courses and students from Thinkific?", "Usually yes. Thinkific lets you export student and course data, and our data migration module ($700) covers moving that data into your new platform. Video files may need to be re-uploaded depending on where they are hosted. We check this in the quote."],
+      ["Who owns the custom platform?", "You do. You own all the code and data once the project is paid. You can host it anywhere and hire any developer to work on it later. There are no license fees or per-student charges from us."]
+    ],
+    "keywords": [
+      "thinkific alternative",
+      "custom alternative to thinkific",
+      "custom lms development",
+      "thinkific vs custom lms",
+      "build your own course platform",
+      "leave thinkific"
+    ]
+  },
+  {
+    "slug": "when-to-leave-shopify",
+    "sol": "ecommerce-development",
+    "project": "mega-carpets",
+    "title": "When to Leave Shopify (and When You Should Stay)",
+    "description": "When Shopify stops fitting: app costs, custom workflows and ownership. A fair guide to custom e-commerce, including when Shopify is still better.",
+    "h1": "When to leave Shopify",
+    "lead": "Shopify is the right choice for most online stores. A custom store makes sense when your products, pricing or workflows no longer fit what Shopify and its apps can do well.",
+    "short": "Most stores should stay on Shopify. Consider leaving when you pay for many apps to patch gaps, need custom pricing, booking or quoting that Shopify handles poorly, or want full control of checkout and data. A custom store starts at $1,599, and the right choice depends on what is breaking.",
+    "options": [
+      {
+        "name": "Custom e-commerce store (Nexolio IT)",
+        "best": "Best for stores with unusual products, custom pricing, booking or B2B workflows that Shopify only handles through many apps.",
+        "cost": "From $1,599 for up to 5 product categories, typically 3 weeks. Add-ons such as inventory and orders ($1,450), booking ($900) or multi-language ($700) are priced up front. You pay your own hosting and payment fees.",
+        "pros": [
+          "You own all code and customer data",
+          "Checkout, pricing and product logic built for your business",
+          "No stack of monthly app fees",
+          "Can combine store, booking and quoting in one system",
+          "Connect to any supplier, ERP or accounting tool"
+        ],
+        "cons": [
+          "You handle hosting, security and updates, or pay someone to",
+          "No app store for quick add-ons",
+          "New features need a developer"
+        ]
+      },
+      {
+        "name": "Shopify",
+        "best": "Best for most online stores selling standard products who want a reliable, low-maintenance platform.",
+        "cost": "Basic plan from roughly $39 a month on monthly billing, with higher plans for more features, plus payment processing fees and paid apps. Check Shopify's site for current pricing.",
+        "pros": [
+          "Reliable hosting, security and checkout handled for you",
+          "Large app and theme ecosystem",
+          "Launch in days",
+          "Built-in payments, shipping and tax tools",
+          "Easy for non-technical staff to manage"
+        ],
+        "cons": [
+          "App fees add up as needs grow",
+          "Custom checkout and pricing logic is limited",
+          "Some features depend on higher plans",
+          "Your store depends on Shopify's rules and fees"
+        ]
+      }
+    ],
+    "table": {
+      "cols": ["Custom store", "Shopify"],
+      "rows": [
+        ["Upfront cost", "From $1,599 fixed price", "Low, mostly theme and setup"],
+        ["Monthly cost", "Your own hosting and payment fees", "Plan from roughly $39 a month, plus apps and payment fees"],
+        ["Time to launch", "About 3 weeks for a basic store", "Days"],
+        ["Ownership of code and data", "You own everything", "Hosted by Shopify, data export available"],
+        ["Custom pricing and checkout", "Built to your rules", "Limited, often through apps"],
+        ["Maintenance", "Your responsibility or a support plan", "Handled by Shopify"],
+        ["Best fit", "Unusual products or workflows", "Most standard online stores"]
+      ]
+    },
+    "body": [
+      "Let us be clear first: Shopify is a very good platform, and most stores should use it. If you sell physical products with standard variants, ship them and take payment at checkout, Shopify does that reliably for a fair monthly price. You get hosting, security, payments and a huge app ecosystem without hiring anyone. If that describes your store, a custom build is probably not worth it. Put the money into product photos, ads and customer service instead, which will usually grow sales faster.",
+      "The signs that Shopify is no longer a good fit are specific. You pay for many apps to handle things like custom quotes, measured products, bookings or B2B price lists, and they conflict with each other. You need checkout rules Shopify does not allow. Your team works around the platform with spreadsheets every day. Or you want the store to connect tightly with an ERP, a supplier system or your own booking calendar. When the monthly app bill starts to look like a salary, it is time to compare.",
+      "A custom store puts those rules in one system you own. Our e-commerce store starts at $1,599, and common add-ons include inventory and orders ($1,450), booking ($900) and third-party integrations ($950). Mega Carpets is an example: a flooring retailer storefront with product ranges, in-home measure booking and a shoppable catalog. You pay 30 percent to start, 40 percent midway and 30 percent at launch, and you own all the code. We can also plan redirects so your search rankings carry over."
+    ],
+    "verdict": "Stay on Shopify if your products are standard and the platform mostly works. Leave when app fees, workarounds and checkout limits are costing you sales or staff time, and a custom store would handle your real workflow in one place.",
+    "faqs": [
+      ["Is it worth leaving Shopify?", "Only if something specific is breaking. If you are paying for several apps that fight each other, need custom pricing or booking, or your team spends hours on workarounds, a custom store can pay for itself. If Shopify mostly works, stay and spend the money on marketing instead."],
+      ["How much does a custom online store cost?", "Our e-commerce store starts at $1,599 for up to 5 product categories and takes about 3 weeks. Extra categories cost $60 each. Inventory and orders add $1,450, booking adds $900 and multi-language adds $700. You get a fixed-price quote within 24 hours."],
+      ["Can you move my products and customers from Shopify?", "Yes, in most cases. Shopify lets you export products, customers and orders, and our data migration module ($700) covers moving them into the new store. We also plan redirects so your existing search rankings carry over as much as possible."],
+      ["Can you just improve my Shopify store instead?", "Sometimes that is the better answer. If your problem is design, speed or one missing feature, improving the current store may cost less than a rebuild. Tell us what is not working, and we will say honestly which option makes more sense."]
+    ],
+    "keywords": [
+      "when to leave shopify",
+      "shopify alternative",
+      "custom ecommerce vs shopify",
+      "leave shopify",
+      "custom online store development",
+      "shopify too expensive",
+      "migrate from shopify"
+    ]
+  },
+  {
+    "slug": "custom-alternative-to-kajabi",
+    "sol": "lms-development",
+    "project": null,
+    "title": "Custom Alternative to Kajabi: Own Your Course Platform",
+    "description": "Kajabi vs a custom course and membership platform: fees, ownership and flexibility. A fair guide, including when Kajabi is still the better choice.",
+    "h1": "A custom alternative to Kajabi",
+    "lead": "Kajabi bundles courses, coaching, email and a website in one subscription. A custom platform makes sense when you need features or ownership the bundle cannot offer.",
+    "short": "Stay on Kajabi if you are a solo creator who wants courses, email marketing and a website in one place with no technical work. Consider a custom platform, from $6,399, when you need custom roles, unique learning features, integrations or full ownership, and when the monthly fee no longer matches what you use.",
+    "options": [
+      {
+        "name": "Custom course platform (Nexolio IT)",
+        "best": "Best for course businesses that have outgrown an all-in-one tool and need custom features, roles or integrations.",
+        "cost": "From $6,399 for about 10 screens, typically 6 weeks. Add-ons such as subscriptions and billing ($1,200), courses and lessons ($1,200) or live classes ($1,100) are priced up front. You pay your own hosting and email service.",
+        "pros": [
+          "You own all code, content and customer data",
+          "Features built for how you teach and sell",
+          "Custom roles for coaches, teams or corporate clients",
+          "Connect to the email and CRM tools you prefer",
+          "No platform fee tied to plan limits"
+        ],
+        "cons": [
+          "Higher upfront cost",
+          "Email marketing and funnels need separate tools or extra build work",
+          "You handle hosting and updates, or pay someone to"
+        ]
+      },
+      {
+        "name": "Kajabi",
+        "best": "Best for solo creators and coaches who want courses, email, landing pages and payments in one tool.",
+        "cost": "Monthly plans from roughly $150 a month, with higher tiers for more products and contacts. Check Kajabi's site for current pricing.",
+        "pros": [
+          "Courses, email, website and checkout in one place",
+          "No technical setup needed",
+          "Built-in funnels and marketing tools",
+          "Launch in days",
+          "Hosting and security handled for you"
+        ],
+        "cons": [
+          "Higher monthly fee than many course tools",
+          "Limited control over the student experience",
+          "Plan limits on products and contacts",
+          "Leaving means rebuilding email, site and courses elsewhere"
+        ]
+      }
+    ],
+    "table": {
+      "cols": ["Custom platform", "Kajabi"],
+      "rows": [
+        ["Upfront cost", "From $6,399 fixed price", "None"],
+        ["Monthly cost", "Hosting and your chosen email tool", "Plan from roughly $150 a month"],
+        ["Time to launch", "About 6 weeks", "Days"],
+        ["Ownership of code and data", "You own everything", "Hosted by Kajabi, data export available"],
+        ["Email marketing", "Connect your own tool", "Built in"],
+        ["Custom learning features", "Built to your needs", "Limited to platform features"],
+        ["Best fit", "Growing course businesses with unique needs", "Solo creators wanting one simple tool"]
+      ]
+    },
+    "body": [
+      "Kajabi is popular for good reason. It puts your courses, coaching, email list, landing pages and checkout in one login. For a solo creator, that saves real time and removes the need to stitch tools together. If you are building an audience and selling a few programs, Kajabi is often the better choice than paying for a custom build, and the monthly fee is a fair price for not having to think about software. Use it to grow your audience and learn what your students want before you build anything.",
+      "A custom platform starts to make sense when your business looks different from a solo creator. You may sell to companies who need team seats and manager reports, run cohorts with assignments and grading, need a mobile-first student experience, or want learning features that no template offers. You may also be paying for a high Kajabi tier mainly for contact limits while using your own email tool anyway. At that point you are paying for a bundle you no longer fully use, and a platform built for your model may serve students better.",
+      "Our custom platforms start at $6,399 for about 10 screens and take about 6 weeks. Common add-ons include subscriptions and billing ($1,200), courses and lessons ($1,200), exams and certificates ($1,300) and live classes ($1,100). You own all the code and data, and you pay 30 percent to start, 40 percent midway and 30 percent at launch. Email marketing usually stays in a dedicated tool that we connect, so new students are added to your list automatically. We can start with the core courses and add coaching or community features later."
+    ],
+    "verdict": "Kajabi is the better choice for solo creators who want everything in one place with no technical work. A custom platform is worth it when you need features, roles or ownership Kajabi cannot provide, and the business is large enough that a one-time build beats a growing subscription.",
+    "faqs": [
+      ["Should I leave Kajabi?", "Only if it is limiting your business. If Kajabi runs your courses and marketing well, stay. Consider a custom platform when you need team or corporate accounts, unique learning features, deep integrations, or when you mainly pay for plan limits rather than features you use."],
+      ["What does a custom Kajabi alternative cost?", "Our course platforms start at $6,399 for about 10 screens and take about 6 weeks. A typical build with courses ($1,200), subscriptions ($1,200) and payments ($650) comes to $9,449. You get a fixed-price quote within 24 hours."],
+      ["Do I lose email marketing if I leave Kajabi?", "You would move email to a dedicated email tool, which many businesses prefer anyway. We connect the new platform to it so new students are added automatically. Our third-party integrations module ($950) covers this kind of connection."],
+      ["Can you move my courses and members?", "Usually yes. Kajabi lets you export contacts and member data, and our data migration module ($700) moves it into your new platform. Course videos and files may need to be re-uploaded. We check the details before quoting."]
+    ],
+    "keywords": [
+      "kajabi alternative",
+      "custom alternative to kajabi",
+      "kajabi vs custom platform",
+      "build your own course platform",
+      "custom membership site",
+      "leave kajabi"
+    ]
+  },
+  {
+    "slug": "when-to-leave-wix",
+    "sol": "website-development",
+    "project": "flexible-learning",
+    "title": "When to Leave Wix for a Custom Site, and When to Stay",
+    "description": "When Wix stops fitting your business: speed, SEO, custom features and ownership. A fair guide to a custom website, including when Wix is still better.",
+    "h1": "When to leave Wix",
+    "lead": "Wix is a fine way to get a small business online. A custom website makes sense when you need better speed, custom features or a site you fully own.",
+    "short": "Stay on Wix if you need a simple site, edit it yourself and it brings in enough leads. Consider leaving when the site is slow, you need booking, portals or integrations Wix handles poorly, or you want to own your code. A custom business website starts at $1,199 for 5 pages.",
+    "options": [
+      {
+        "name": "Custom business website (Nexolio IT)",
+        "best": "Best for businesses that need faster pages, custom features or a site that will grow into a portal or app.",
+        "cost": "From $1,199 for 5 pages, typically 2 weeks. Extra pages cost $100 each. Add-ons such as booking ($900), content management ($550) or technical SEO setup ($350) are priced up front. You pay your own hosting.",
+        "pros": [
+          "You own all code and can host anywhere",
+          "Fast pages built for your content",
+          "Custom booking, forms and portals",
+          "Can grow into a web app later",
+          "Full control over technical SEO"
+        ],
+        "cons": [
+          "Higher upfront cost than a template",
+          "Editing needs a CMS add-on or developer help",
+          "You handle hosting, or pay someone to"
+        ]
+      },
+      {
+        "name": "Wix",
+        "best": "Best for small businesses that want a simple site they can build and edit themselves.",
+        "cost": "Paid plans from roughly $17 a month, with business and e-commerce plans costing more. Check Wix's site for current pricing.",
+        "pros": [
+          "Build and edit with drag and drop",
+          "Very low upfront cost",
+          "Hosting and security included",
+          "Templates for many industries",
+          "Built-in apps for forms and simple bookings"
+        ],
+        "cons": [
+          "Pages can be slower than a custom build",
+          "Limited control over code and advanced SEO",
+          "Hard to add custom features or portals",
+          "You cannot move the site to other hosting"
+        ]
+      }
+    ],
+    "table": {
+      "cols": ["Custom website", "Wix"],
+      "rows": [
+        ["Upfront cost", "From $1,199 fixed price", "None or low"],
+        ["Monthly cost", "Your own hosting only", "Plan from roughly $17 a month, more for business features"],
+        ["Time to launch", "About 2 weeks", "A few days of your own time"],
+        ["Ownership of code", "You own everything", "Site stays on Wix"],
+        ["Speed and technical SEO", "Full control", "Good basics, limited control"],
+        ["Custom features", "Built to your needs", "Limited to Wix apps"],
+        ["Best fit", "Growing businesses with specific needs", "Simple sites you edit yourself"]
+      ]
+    },
+    "body": [
+      "Wix is a good tool for many small businesses. If you need a few pages, a contact form and maybe simple bookings, and you enjoy editing the site yourself, Wix does the job for a low monthly price. Paying for a custom site in that case often makes little sense. A better use of money might be good photos, clear copy or local SEO work on the site you already have. Many Wix sites perform well once the content is clear and the pages are set up properly.",
+      "The reasons to leave are usually practical. The site feels slow on phones, and you are losing visitors. You need booking rules, client logins, quote forms or connections to your CRM that Wix apps cannot handle well. Your team spends time fighting the editor. Or you plan to grow the site into a client portal or web app, and you want a foundation you own and can move to any host. These are good reasons to switch, while a new look alone usually is not.",
+      "A custom business website starts at $1,199 for 5 pages and takes about 2 weeks. With content management ($550) you can still edit text and images yourself. Flexible Learning is one example: a family-first childcare website with programs, tuition and tour scheduling. You pay 30 percent to start, 40 percent midway and 30 percent at launch, and you own all the code once it is paid. If the site later needs client logins or online payments, those can be added as modules without a rebuild."
+    ],
+    "verdict": "Stay on Wix if you want a simple site you can edit yourself and it is bringing in leads. Move to a custom website when speed, custom features or ownership matter more to your business than drag-and-drop editing.",
+    "faqs": [
+      ["Is it worth leaving Wix?", "Only if Wix is costing you something. If the site is slow, you cannot add the features you need, or you want to own your site, a custom build is worth it. If your Wix site loads well and brings in leads, stay and improve the content instead."],
+      ["How much does a custom website cost compared to Wix?", "Our business website starts at $1,199 for 5 pages and takes about 2 weeks. Extra pages cost $100 each. Wix costs less upfront, with plans from roughly $17 a month. Over a few years the gap narrows, but the main reason to switch is features and ownership, not savings."],
+      ["Can I still edit my site myself after leaving Wix?", "Yes. Our content management add-on ($550) lets you change text, images and blog posts without a developer. It is not drag and drop like Wix, but it is simple for everyday updates, and we show you how to use it at handover."],
+      ["Will I lose my Google rankings if I move from Wix?", "Not if the move is planned. We map your old page addresses to the new ones with redirects, keep your page titles and content where it makes sense, and set up technical SEO ($350). Rankings can move a little at first but usually settle."]
+    ],
+    "keywords": [
+      "when to leave wix",
+      "wix alternative",
+      "wix vs custom website",
+      "leave wix",
+      "custom business website",
+      "move website from wix",
+      "wix too slow"
+    ]
+  }
+]

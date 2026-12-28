@@ -16,3 +16,6 @@ dist-ssr
 nexolio-data
 .deps-installed
 .indexnow-sent
+
+# generated per-page data (scripts/route-slugs.mjs)
+src/data/pages/

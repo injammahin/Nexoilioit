@@ -1,4 +1,6 @@
 calculate-ai-automation-roi-before-building|AI Development|ai-automation|How to Calculate AI Workflow Automation ROI Before You Build|AI Workflow Automation ROI: Calculate It Before You Build|AI workflow automation ROI made practical: a simple formula, the hidden costs to include, payback examples and when a project is not worth building.|ai workflow automation roi;calculate automation roi;is ai automation worth it;automation payback period;business case for ai automation;ai automation cost benefit
+TLDR: To calculate AI automation ROI, multiply hours saved each month by the loaded hourly cost, add the value of fewer errors and faster responses, then subtract monthly running costs. Divide the build price by that net monthly gain to get the payback period. A project that pays back within about a year is usually worth serious consideration.
+
 To calculate AI workflow automation ROI, multiply the hours saved each month by the loaded hourly cost, add the value of fewer errors and faster response, then subtract monthly running costs. Divide the build price by that net monthly gain to get the payback period. A project that pays back within about a year is usually worth serious consideration.
 
 Doing this before development takes an afternoon and can save you from building the wrong thing.

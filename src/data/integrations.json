@@ -1,0 +1,1677 @@
+[
+  {
+    "slug": "paystack-integration-nigeria",
+    "name": "Paystack",
+    "country": "Nigeria",
+    "sol": "ecommerce-development",
+    "title": "Paystack Integration for Nigerian Businesses, from $650",
+    "description": "Paystack integration for Nigerian websites, stores and apps: cards, bank transfer, USSD, verified webhooks, refunds and split payments. From $650.",
+    "h1": "Paystack Integration for Nigerian Businesses",
+    "lead": "We connect Paystack to your website, online store or app so customers in Nigeria can pay by card, bank transfer or USSD and every payment is verified on your server. You get a fixed price, clean code you own and a checkout that handles failed and duplicate payments correctly.",
+    "price": 650,
+    "what": "Paystack is a payment gateway owned by Stripe that lets businesses in Nigeria and several other African markets accept online payments in naira and other supported currencies. It is widely used by online stores, schools, SaaS products and service businesses that need cards, bank transfers and USSD in one checkout.",
+    "features": [
+      [
+        "Cards, bank transfer and USSD",
+        "Customers choose the channel that suits them, including local debit cards, bank transfer and USSD codes. We enable only the channels your Paystack account supports and your customers actually use."
+      ],
+      [
+        "Server-side verification",
+        "Every payment is confirmed by calling the Paystack verify endpoint from your server before an order is marked paid. The amount and currency are checked against your own records, not the browser."
+      ],
+      [
+        "Signed webhooks",
+        "We validate the x-paystack-signature header on every webhook so fake requests are rejected. Events are processed once, even if Paystack sends the same event more than once."
+      ],
+      [
+        "Refunds from your admin",
+        "Staff can issue full or partial refunds from your dashboard, and the refund status is stored against the order. Customers can be notified by email automatically."
+      ],
+      [
+        "Split payments with subaccounts",
+        "Marketplaces and platforms can send a share of each payment to a vendor or partner subaccount. We set up the split rules and show each party what they earned."
+      ],
+      [
+        "Reconciliation reports",
+        "Each order stores the Paystack reference, so finance can match orders to settlements. We add a simple export that compares your orders with Paystack transactions."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your payment channels, currencies, refund rules and whether you need splits or subscriptions."
+      ],
+      [
+        "Test mode build",
+        "We build the checkout and webhook handling against your Paystack test keys on a staging site."
+      ],
+      [
+        "Testing",
+        "We test successful, failed, abandoned, duplicate and refunded payments before anything touches live money."
+      ],
+      [
+        "Go live",
+        "We switch to live keys, run a small real payment with you and hand over the code and notes."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Trusting the browser callback",
+        "A redirect back to your site does not prove payment. Always verify the transaction on your server before releasing goods or access."
+      ],
+      [
+        "Wrong amount units",
+        "Paystack expects amounts in the smallest currency unit, so naira is sent in kobo. Mixing these up leads to charging 100 times too little or too much."
+      ],
+      [
+        "Skipping webhook signature checks",
+        "Without checking the signature, anyone who finds your webhook URL can mark orders as paid. The check takes a few lines and should never be skipped."
+      ],
+      [
+        "Leaking secret keys",
+        "Secret keys belong on the server only, never in frontend code or a public repository. Use environment variables and rotate keys if they are ever exposed."
+      ]
+    ],
+    "body": [
+      "A reliable Paystack integration starts on the server. Your backend creates the transaction with a unique reference, the customer pays through Paystack's popup or hosted page, and your backend then verifies that reference before anything is fulfilled. Webhooks are the second safety net: if a customer closes the browser after paying, the charge.success event still reaches your server and the order is updated. We store each reference with a unique constraint so a payment can never be applied twice, and we log every webhook so support staff can see exactly what happened. For recurring billing, Paystack plans and subscriptions work well, but you still need clear rules for failed renewals and cancellations in your own app.",
+      "Testing matters more than most teams expect. Paystack provides test keys and test cards, so we run through declined cards, abandoned checkouts, slow bank transfers and refunds before going live. Paystack fees are charged per transaction and vary by channel and whether the card is local or international, so check the current pricing on your Paystack dashboard and decide whether you or the customer carries the fee. If you sell outside Nigeria, confirm which currencies your account is approved for. Finally, keep your business details and settlement account up to date with Paystack, because compliance checks can delay payouts if documents are missing."
+    ],
+    "faqs": [
+      [
+        "How much does a Paystack integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week. That covers checkout, server verification, webhooks and refunds on an existing site. Split payments, subscriptions or a full new store are scoped separately, and you get a fixed price quote within 24 hours. You own all of the code."
+      ],
+      [
+        "Do I need a registered business to use Paystack?",
+        "Paystack lets you start in test mode quickly, but to accept live payments you must complete account activation with your business or personal details as Paystack requires. Requirements can change, so check the current activation steps in your Paystack dashboard. We can build and test everything while your activation is in progress."
+      ],
+      [
+        "Can you add Paystack to my WordPress or custom site?",
+        "Yes. We work with WordPress and WooCommerce, custom PHP, Node.js and React sites, and mobile apps. For WooCommerce, an official plugin may be enough, and we will tell you if it is. For custom sites we write the integration directly against the Paystack API so you have full control."
+      ],
+      [
+        "Can Paystack handle marketplace payouts?",
+        "Yes, through subaccounts and split payments, and through the Transfers feature for paying out to bank accounts. We set up the split logic, track what each vendor is owed and handle refunds so vendor balances stay correct. Larger marketplace builds are usually priced as a web app rather than a single module."
+      ]
+    ],
+    "keywords": [
+      "paystack integration",
+      "paystack integration nigeria",
+      "paystack developer",
+      "paystack webhook",
+      "paystack payment gateway website",
+      "accept payments online nigeria",
+      "paystack split payments"
+    ]
+  },
+  {
+    "slug": "flutterwave-integration-africa",
+    "name": "Flutterwave",
+    "country": "Nigeria and Africa",
+    "sol": "ecommerce-development",
+    "title": "Flutterwave Integration for African Businesses, from $650",
+    "description": "Flutterwave integration for stores and apps in Nigeria and across Africa: cards, mobile money, bank transfer, verified webhooks and payouts. From $650.",
+    "h1": "Flutterwave Integration for Nigeria and Africa",
+    "lead": "We add Flutterwave to your website, store or app so you can take payments from customers in Nigeria and other African markets in the methods they already use. Every payment is verified on your server, and the code is yours to keep.",
+    "price": 650,
+    "what": "Flutterwave is a payments company based in Africa that lets businesses accept cards, bank transfers, mobile money and other local methods across many African countries and in several currencies. It is used by online stores, platforms and companies that sell to customers in more than one African market.",
+    "features": [
+      [
+        "Local payment methods",
+        "Cards, bank transfer, USSD and mobile money can be offered depending on the customer's country. We enable the methods that match your markets and your Flutterwave account."
+      ],
+      [
+        "Multi-currency checkout",
+        "Charge customers in their local currency where your account supports it. Each order stores the currency and amount so reports stay accurate."
+      ],
+      [
+        "Transaction verification",
+        "After each payment we call the Flutterwave verify endpoint by transaction ID and confirm the status, amount and currency match your order."
+      ],
+      [
+        "Secure webhooks",
+        "Webhooks are checked against the secret hash you set in your Flutterwave dashboard. Duplicate events are ignored so an order is never processed twice."
+      ],
+      [
+        "Payouts and transfers",
+        "Platforms can send money to vendors, agents or customers through Flutterwave transfers. We add approval steps and logs so payouts are controlled."
+      ],
+      [
+        "Subaccounts and splits",
+        "Marketplaces can split each payment between the platform and vendors. We set up the rules and show each vendor their share."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your countries, currencies, payment methods and any payout or split needs."
+      ],
+      [
+        "Sandbox build",
+        "We build checkout, verification and webhooks using your Flutterwave test keys."
+      ],
+      [
+        "Testing",
+        "We test success, failure, timeouts, mobile money delays and refunds in the test environment."
+      ],
+      [
+        "Go live",
+        "We switch to live keys, confirm a real payment with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Treating pending as paid",
+        "Mobile money and bank transfers can stay pending for a while. Only fulfil orders when verification shows a successful status."
+      ],
+      [
+        "Not checking currency",
+        "A payment can succeed in a different currency or amount than expected. Always compare both against your order before marking it paid."
+      ],
+      [
+        "Ignoring the webhook secret",
+        "If you skip the secret hash check, anyone can send fake events. Set a strong secret and reject requests that do not match."
+      ],
+      [
+        "Assuming every method works everywhere",
+        "Methods differ by country and account approval. Confirm what is enabled for each market before you promise it to customers."
+      ]
+    ],
+    "body": [
+      "Selling across several African markets is where Flutterwave is most useful, and also where integrations most often go wrong. Each country has its own popular methods, and some of them, such as mobile money and bank transfer, confirm asynchronously. We design the order flow around that: an order starts as pending, the customer completes payment, and the order only moves to paid after your server verifies the transaction by ID and a valid webhook arrives or a status check succeeds. Every transaction reference is unique and stored, so retries and duplicate events never create double orders. For platforms that pay out to vendors, we keep payouts separate from collections, with an approval step and a full log.",
+      "Before going live, we run your integration through Flutterwave's test environment with test cards and simulated failures. Flutterwave charges fees per transaction that depend on the method, the country and whether the payment is local or international, so check the current pricing in your dashboard and plan who absorbs it. If you need foreign currency settlement, confirm your account approvals early, since compliance reviews can take time. We also recommend a daily reconciliation report that compares your orders with Flutterwave transactions. It catches problems such as unverified payments or failed webhooks before your customers notice them."
+    ],
+    "faqs": [
+      [
+        "How much does a Flutterwave integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, verification, webhooks and refunds on an existing site. Payouts, split payments or several country setups add scope. We send a fixed price quote within 24 hours, and you own all of the code we write."
+      ],
+      [
+        "Paystack or Flutterwave, which should I use?",
+        "Both work well in Nigeria. The right choice depends on which countries you sell in, which methods you need, settlement options and the fees on your account. Some businesses run both for redundancy. We can build one gateway behind a clean interface so adding or switching to the other later is simpler."
+      ],
+      [
+        "Can customers in other African countries pay me?",
+        "Yes, if your Flutterwave account is approved for those countries and currencies. Mobile money, for example, depends on the customer's network and country. We show only the methods that are valid for each customer, so they do not see options that will fail."
+      ],
+      [
+        "Do you build mobile app checkouts with Flutterwave?",
+        "Yes. We integrate Flutterwave into Android, iOS and cross-platform apps. The app starts the payment, but verification still happens on your server, which is the only safe place to decide whether an order is paid. We can also add the payment flow to a web app or admin dashboard."
+      ]
+    ],
+    "keywords": [
+      "flutterwave integration",
+      "flutterwave developer",
+      "flutterwave payment gateway",
+      "flutterwave webhook",
+      "accept mobile money payments africa",
+      "flutterwave nigeria",
+      "african payment gateway integration"
+    ]
+  },
+  {
+    "slug": "mpesa-daraja-integration-kenya",
+    "name": "M-Pesa Daraja",
+    "country": "Kenya",
+    "sol": "ecommerce-development",
+    "title": "M-Pesa Daraja API Integration for Kenya, from $650",
+    "description": "M-Pesa Daraja API integration for Kenyan websites and apps: STK Push, Paybill and Till payments, callbacks, status checks and B2C payouts. From $650.",
+    "h1": "M-Pesa Daraja API Integration for Kenyan Businesses",
+    "lead": "We connect your website, store or app to Safaricom's Daraja API so customers can pay with M-Pesa from a prompt on their phone. Each payment is confirmed on your server before an order is fulfilled.",
+    "price": 650,
+    "what": "Daraja is Safaricom's developer platform for M-Pesa, the mobile money service used by most adults in Kenya. Businesses use it to receive payments to a Paybill or Till number, send STK Push prompts to customers' phones and pay out to customers through B2C.",
+    "features": [
+      [
+        "STK Push checkout",
+        "Customers enter their phone number, get an M-Pesa prompt and confirm with their PIN. No need to copy a Paybill number or account reference by hand."
+      ],
+      [
+        "Paybill and Till payments",
+        "We register C2B validation and confirmation URLs so payments made directly to your Paybill or Till are matched to the right customer or invoice."
+      ],
+      [
+        "Callback handling",
+        "Daraja results arrive at your callback URL. We store every result, match it to the order and handle cancelled, failed and timed out requests."
+      ],
+      [
+        "Transaction status checks",
+        "If a callback is late or missing, your server queries the transaction status so orders do not get stuck as pending."
+      ],
+      [
+        "B2C payouts",
+        "Pay customers, agents or staff from your shortcode with approval steps and a log. Useful for refunds, commissions and withdrawals."
+      ],
+      [
+        "Reconciliation",
+        "Each payment stores the M-Pesa receipt number, amount and phone number, so finance can match orders to your M-Pesa statement."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your shortcode type, payment flows, payout needs and who holds the Daraja credentials."
+      ],
+      [
+        "Sandbox build",
+        "We build STK Push, callbacks and status checks against the Daraja sandbox on a staging server."
+      ],
+      [
+        "Testing",
+        "We test success, wrong PIN, cancellations, timeouts and duplicate callbacks before going live."
+      ],
+      [
+        "Go live",
+        "We complete the Daraja go live steps with your shortcode, run real payments with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Trusting callbacks blindly",
+        "Callbacks can be delayed, duplicated or spoofed if your URL is guessed. Match each one to a known request and confirm with a status query when in doubt."
+      ],
+      [
+        "Wrong phone number format",
+        "Daraja expects numbers in the 2547XXXXXXXX style format. Normalise numbers that customers type with a leading zero or plus sign."
+      ],
+      [
+        "Callback URL not reachable",
+        "Callback URLs must be public HTTPS endpoints. Localhost, blocked firewalls or broken certificates mean results never arrive."
+      ],
+      [
+        "No plan for timeouts",
+        "Customers sometimes ignore the prompt. Show a clear waiting screen, let them retry and expire old requests so they do not pay twice."
+      ]
+    ],
+    "body": [
+      "A solid M-Pesa integration treats every STK Push as a request that may or may not complete. Your server gets an OAuth token using your consumer key and secret, builds the request password from your shortcode, passkey and a timestamp, and sends the prompt. Daraja replies with a CheckoutRequestID, which we save against the order. The final result arrives later at your callback URL, and only then is the order marked paid, using the M-Pesa receipt number as a unique key. If no callback arrives within a reasonable time, a background job queries the transaction status. This approach prevents stuck orders, duplicate payments and arguments with customers about whether they paid.",
+      "Moving from sandbox to production is a separate process that requires a registered Paybill or Till number and approval on the Daraja portal, so start it early. Safaricom charges transaction fees according to its published tariffs, which depend on the product and the amount, so check the current rates for your shortcode type. M-Pesa amounts are whole Kenyan shillings, so round prices consistently. We also recommend restricting your callback endpoint, logging every request and response, and keeping credentials in environment variables. If you also sell to customers outside Kenya, add a card gateway alongside M-Pesa rather than forcing everyone through one method."
+    ],
+    "faqs": [
+      [
+        "How much does M-Pesa integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for STK Push, callbacks, status checks and an admin view of payments. B2C payouts or Paybill reconciliation for many accounts add scope. We give a fixed price within 24 hours, and you own the code."
+      ],
+      [
+        "Do I need a Paybill or Till number?",
+        "Yes, to accept real payments you need an M-Pesa business shortcode from Safaricom. You can build and test on the Daraja sandbox before it is ready, which is what we do while your application is processed. The go live approval on the Daraja portal is linked to that shortcode."
+      ],
+      [
+        "Can you add M-Pesa to WooCommerce or Shopify?",
+        "For WooCommerce we can use a maintained plugin or write a custom integration if you need more control. Shopify limits which payment methods can be added directly, so M-Pesa usually comes through an approved payment app or provider. We will advise on the cleanest option for your store."
+      ],
+      [
+        "Can customers outside Kenya pay with M-Pesa?",
+        "M-Pesa Daraja is designed for Kenyan mobile money accounts. For international customers we recommend adding a card gateway such as Stripe, Paystack or Flutterwave next to M-Pesa, so each customer sees the method that works for them at checkout, and your orders stay in one place."
+      ]
+    ],
+    "keywords": [
+      "mpesa integration",
+      "mpesa daraja api",
+      "mpesa stk push integration",
+      "mpesa payment integration kenya",
+      "lipa na mpesa website",
+      "daraja api developer",
+      "mpesa paybill integration"
+    ]
+  },
+  {
+    "slug": "mtn-momo-integration-ghana",
+    "name": "MTN MoMo",
+    "country": "Ghana",
+    "sol": "ecommerce-development",
+    "title": "MTN MoMo API Integration for Ghana Businesses, from $650",
+    "description": "MTN Mobile Money integration for Ghanaian websites and apps: request to pay, status checks, callbacks, disbursements and reconciliation. From $650.",
+    "h1": "MTN MoMo Integration for Businesses in Ghana",
+    "lead": "We connect your website, store or app to MTN Mobile Money so customers in Ghana can approve payments on their phones. We can integrate the MTN MoMo API directly or through a payment provider, whichever suits your business best.",
+    "price": 650,
+    "what": "MTN Mobile Money is the largest mobile money service in Ghana, used by individuals and businesses to send, receive and pay with a phone wallet. Businesses accept MoMo payments either through MTN's own Open API or through payment providers that support MoMo alongside other wallets and cards.",
+    "features": [
+      [
+        "Request to pay",
+        "The customer enters their MoMo number and approves the payment on their phone. We create a unique reference for each request so it can be tracked."
+      ],
+      [
+        "Status checks",
+        "Your server checks the payment status until it is successful, failed or expired, so orders never get stuck as pending."
+      ],
+      [
+        "Callback handling",
+        "Where callbacks are available, results are stored and matched to the right order. Duplicate or unknown callbacks are ignored."
+      ],
+      [
+        "Disbursements",
+        "Send money to customers, agents or suppliers for refunds, commissions or withdrawals, with approval steps and a log."
+      ],
+      [
+        "Other wallets and cards",
+        "If you also need Telecel Cash, AirtelTigo Money or cards, we can use a provider that supports them in one checkout."
+      ],
+      [
+        "Reconciliation",
+        "Each payment stores the MoMo transaction ID and phone number so your team can match orders to statements."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm whether to use the MTN API directly or a provider, and which wallets and payouts you need."
+      ],
+      [
+        "Sandbox build",
+        "We build request to pay, status checks and callbacks in the sandbox environment."
+      ],
+      [
+        "Testing",
+        "We test approvals, rejections, timeouts and duplicate results before using real money."
+      ],
+      [
+        "Go live",
+        "We switch to production credentials, run real payments with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Fulfilling before confirmation",
+        "A request to pay is not a payment until the status is successful. Check the final status on your server before releasing goods."
+      ],
+      [
+        "Not handling timeouts",
+        "Customers sometimes miss the approval prompt. Expire old requests, show a clear message and let them try again."
+      ],
+      [
+        "Only supporting one network",
+        "Many Ghanaian customers use other wallets too. If your audience is broad, a provider that supports several networks can raise conversions."
+      ],
+      [
+        "Weak number validation",
+        "Wrong or badly formatted numbers cause failed requests. Validate and normalise phone numbers before sending them."
+      ]
+    ],
+    "body": [
+      "There are two common ways to accept MTN MoMo in Ghana. The first is MTN's MoMo Open API, where you register on the developer portal, subscribe to products such as Collections and Disbursements, and create API user credentials. Each request to pay carries a unique reference ID, and your server checks its status or receives a callback. The second is a payment provider that supports MoMo along with other wallets and cards, which is often faster to approve and easier to reconcile. We help you choose based on your volume, the wallets your customers use and how quickly you need to launch. In both cases, the order is only marked paid after your server confirms the final status.",
+      "Testing should cover more than the happy path. In the sandbox we simulate approvals, rejections, timeouts and repeated callbacks, and we confirm your order logic handles each one cleanly. Moving to production requires approval and business documents, and the steps depend on whether you go direct or through a provider, so plan for that in your timeline. Fees are charged per transaction and vary by provider and agreement, so confirm them before launch and decide who carries them. We also recommend a simple daily report that lists pending, failed and successful payments, which makes it easy for staff to answer customer questions about a payment."
+    ],
+    "faqs": [
+      [
+        "How much does MTN MoMo integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for collection, status checks, callbacks and an admin payments view. Disbursements or several wallet providers add scope. You get a fixed price quote within 24 hours and full ownership of the code."
+      ],
+      [
+        "Should I use the MTN API directly or a provider?",
+        "Going direct gives you a closer relationship with MTN but only covers MTN wallets. A provider usually covers several wallets and cards in one integration and may have simpler onboarding. If most of your customers use MTN and volume is high, direct can make sense. Otherwise a provider is often simpler."
+      ],
+      [
+        "Can I accept Telecel Cash and AirtelTigo Money too?",
+        "Yes, usually through a payment provider that supports several Ghanaian wallets, or through separate integrations with each network. We can design one checkout where customers pick their network and your server handles each result the same way, with one set of reports."
+      ],
+      [
+        "Can you add MoMo payments to a mobile app?",
+        "Yes. The app collects the phone number and starts the payment through your server, which talks to the MoMo API or provider. The app then shows the status. Keeping API calls on the server protects your credentials and makes payments easier to audit."
+      ]
+    ],
+    "keywords": [
+      "mtn momo integration",
+      "mtn mobile money api",
+      "momo api ghana",
+      "mobile money integration ghana",
+      "mtn momo developer",
+      "accept mobile money website ghana"
+    ]
+  },
+  {
+    "slug": "bkash-payment-integration-bangladesh",
+    "name": "bKash",
+    "country": "Bangladesh",
+    "sol": "ecommerce-development",
+    "title": "bKash Payment Integration for Bangladesh, from $650",
+    "description": "bKash payment gateway integration for Bangladeshi websites, stores and apps: tokenized checkout, payment verification, refunds and reports. From $650.",
+    "h1": "bKash Payment Gateway Integration for Bangladeshi Businesses",
+    "lead": "We integrate the bKash payment gateway into your website, online store or app so customers can pay from their bKash wallet in a few taps. We are based in Dhaka, so we know how local customers expect bKash checkout to work.",
+    "price": 650,
+    "what": "bKash is the most widely used mobile financial service in Bangladesh, with a wallet used by tens of millions of people for transfers and payments. Merchants accept online bKash payments through the bKash payment gateway, which requires a merchant account and API credentials from bKash.",
+    "features": [
+      [
+        "Tokenized checkout",
+        "Customers are sent to the bKash payment page, enter their wallet number, OTP and PIN, and return to your site. No manual send money and screenshot process."
+      ],
+      [
+        "Create, execute and query",
+        "Your server creates the payment, executes it after the customer approves and queries its status, so every order is confirmed by bKash itself."
+      ],
+      [
+        "Saved wallet agreements",
+        "For repeat customers, the agreement flow lets them pay faster next time where your merchant account supports it."
+      ],
+      [
+        "Refunds",
+        "Staff can refund full or partial amounts from your admin panel, and the refund reference is saved against the order."
+      ],
+      [
+        "Order and payment reports",
+        "Each order stores the bKash transaction ID, amount and status, with an export your accounts team can match to bKash statements."
+      ],
+      [
+        "Bangla and English",
+        "Checkout messages and receipts can be shown in Bangla, English or both, which helps customers who prefer their own language."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your merchant account status, checkout type, refund rules and whether you need other gateways too."
+      ],
+      [
+        "Sandbox build",
+        "We build the full payment flow against the bKash sandbox credentials on a staging site."
+      ],
+      [
+        "Testing",
+        "We test success, cancellation, failure, wrong OTP, timeouts and refunds before going live."
+      ],
+      [
+        "Go live",
+        "We switch to production credentials provided by bKash, run real payments with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Manual send money checkout",
+        "Asking customers to send money and type a transaction ID is slow and easy to fake. A proper gateway integration confirms each payment automatically."
+      ],
+      [
+        "Not executing the payment",
+        "In the bKash flow a created payment is not complete until your server executes it. Skipping or failing this step leaves orders unpaid."
+      ],
+      [
+        "Ignoring token expiry",
+        "Grant tokens expire. Refresh them on time and handle errors cleanly, or payments will fail at random moments."
+      ],
+      [
+        "No status query fallback",
+        "If the customer closes the browser mid-payment, query the payment status from your server before deciding the order failed."
+      ]
+    ],
+    "body": [
+      "A clean bKash integration keeps all API calls on your server. Your backend requests a grant token using the app key, app secret, username and password from bKash, then creates a payment for the order amount in taka and redirects the customer to the bKash page. When the customer returns, your server executes the payment and checks that the status is completed and the amount matches the order. The bKash transaction ID is stored with a unique constraint so the same payment can never be counted twice. If anything is unclear, for example a customer closed the tab, a status query decides the outcome. This gives you automatic confirmation instead of checking screenshots by hand.",
+      "You need a bKash merchant account with online payment gateway access before you can go live, and bKash reviews your website as part of onboarding. Have your trade license, a working site with clear prices, refund policy and contact details ready, since missing items slow approval. bKash charges a merchant fee per transaction based on your agreement, so confirm it and decide whether to absorb it or show it at checkout. We build and test on the sandbox while your account is approved. Many Bangladeshi stores also add Nagad or a gateway aggregator such as SSLCommerz for cards and other wallets, and we can design the checkout so these sit side by side."
+    ],
+    "faqs": [
+      [
+        "How much does bKash integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, verification, refunds and an admin payments view. Adding Nagad, SSLCommerz or a full new store adds scope. Because we are based in Dhaka, calls and support happen in your time zone. You get a fixed quote within 24 hours."
+      ],
+      [
+        "Do I need a bKash merchant account?",
+        "Yes. To accept payments through the bKash gateway you need a merchant account with online payment access and API credentials from bKash. A personal or agent number cannot be used for this. We can build and test on the sandbox while your merchant application is reviewed."
+      ],
+      [
+        "Can you add bKash to WooCommerce?",
+        "Yes. Depending on your needs we can use a maintained plugin or write a custom integration directly against the bKash API. A custom integration gives more control over refunds, reports and how orders are confirmed, which matters once you have many daily orders."
+      ],
+      [
+        "Can I accept bKash in a mobile app?",
+        "Yes. The app starts the payment through your server and opens the bKash payment page, and your server executes and verifies the payment. Keeping credentials on the server is important, because app code can be inspected and secrets inside it are not safe."
+      ]
+    ],
+    "keywords": [
+      "bkash payment integration",
+      "bkash payment gateway",
+      "bkash api integration",
+      "bkash tokenized checkout",
+      "bkash woocommerce",
+      "payment gateway bangladesh",
+      "bkash developer dhaka"
+    ]
+  },
+  {
+    "slug": "sslcommerz-integration-bangladesh",
+    "name": "SSLCommerz",
+    "country": "Bangladesh",
+    "sol": "ecommerce-development",
+    "title": "SSLCommerz Integration for Bangladeshi Stores, from $650",
+    "description": "SSLCommerz payment gateway integration for Bangladesh: cards, bKash, Nagad and internet banking, IPN, validation and refunds. Fixed price from $650.",
+    "h1": "SSLCommerz Payment Gateway Integration in Bangladesh",
+    "lead": "We connect SSLCommerz to your website, store or app so customers in Bangladesh can pay by card, mobile banking or internet banking in one checkout. Every payment is validated on your server before an order is confirmed.",
+    "price": 650,
+    "what": "SSLCommerz is a payment gateway aggregator in Bangladesh that lets merchants accept local and international cards, mobile financial services such as bKash, Nagad and Rocket, and internet banking through one integration. It is commonly used by online stores, schools, travel and service businesses.",
+    "features": [
+      [
+        "One checkout, many methods",
+        "Cards, mobile banking and internet banking appear on one hosted page. Customers pick what they use and you manage one integration."
+      ],
+      [
+        "Session and redirect flow",
+        "Your server opens a payment session and sends the customer to the gateway page, with success, fail and cancel pages that show clear messages."
+      ],
+      [
+        "IPN handling",
+        "Instant Payment Notifications reach your server even if the customer closes the browser, so orders are still updated correctly."
+      ],
+      [
+        "Order validation",
+        "Each payment is checked with the SSLCommerz validation API using its validation ID, and the amount and currency are compared with your order."
+      ],
+      [
+        "Refunds",
+        "Staff can start refunds from your admin panel and track their status against the order."
+      ],
+      [
+        "EMI and reporting",
+        "Where your account supports it, card EMI options can be shown, and every transaction is stored for easy reconciliation."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your store account, payment methods, EMI needs and refund rules."
+      ],
+      [
+        "Sandbox build",
+        "We build session, redirect, IPN and validation using your SSLCommerz sandbox store."
+      ],
+      [
+        "Testing",
+        "We test success, failure, cancellation, duplicate IPNs and refunds before going live."
+      ],
+      [
+        "Go live",
+        "We switch to your live store credentials, run real payments with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Trusting the success page",
+        "Reaching the success URL does not prove payment. Validate the transaction with the validation API before confirming the order."
+      ],
+      [
+        "No IPN listener",
+        "Without IPN, payments where the customer closes the browser are missed. Always set up and test the IPN URL."
+      ],
+      [
+        "Skipping amount checks",
+        "Compare the validated amount and currency with your order. A mismatch should stop fulfilment and alert staff."
+      ],
+      [
+        "Leaving sandbox settings live",
+        "Mixing sandbox and live URLs or credentials is a common launch bug. Keep them in separate environment settings."
+      ]
+    ],
+    "body": [
+      "SSLCommerz works on a session and redirect model. Your server sends the order details, including a unique transaction ID, the amount in taka and your success, fail, cancel and IPN URLs, and receives a gateway URL for the customer. After payment, the customer returns to one of your pages and SSLCommerz also posts an IPN to your server. In both cases we call the validation API with the validation ID, confirm the status is valid, and check the amount, currency and transaction ID against the order. Each transaction can only be applied once, so a repeated IPN or a refreshed success page never creates a double payment. This is the part many quick integrations skip.",
+      "You need an approved SSLCommerz merchant account to go live, and the review usually looks at your website, trade license and policies, so make sure your refund, privacy and contact pages are complete. SSLCommerz charges fees per transaction that can differ by method, such as local cards, international cards and mobile banking, so check the rates in your agreement. We build and test everything in the sandbox first, including failed and cancelled payments. For stores with high bKash use, some businesses add a direct bKash integration as well, and we can show both options cleanly at checkout without confusing customers."
+    ],
+    "faqs": [
+      [
+        "How much does SSLCommerz integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for session creation, IPN, validation, refunds and an admin payments view. A complete new online store starts from $1,599. You get a fixed price quote within 24 hours and full ownership of the code."
+      ],
+      [
+        "SSLCommerz or direct bKash, which is better?",
+        "SSLCommerz gives you cards, several wallets and internet banking in one integration, which suits most stores. A direct bKash integration can give a smoother flow for customers who mostly pay with bKash. Many businesses use SSLCommerz as the main gateway and add direct bKash later if volume justifies it."
+      ],
+      [
+        "Can you integrate SSLCommerz with WordPress or Laravel?",
+        "Yes. We work with WooCommerce, Laravel, plain PHP, Node.js and other stacks. For WooCommerce a plugin may be enough, and we will say so honestly. For custom systems we integrate directly against the API so validation and refunds work exactly how you need."
+      ],
+      [
+        "Can international customers pay through SSLCommerz?",
+        "International cards can be accepted if your merchant account is approved for them. Approval and fees for international cards may differ from local ones, so confirm with SSLCommerz. If most buyers are abroad, we may suggest adding a second gateway designed for international payments."
+      ]
+    ],
+    "keywords": [
+      "sslcommerz integration",
+      "sslcommerz payment gateway",
+      "sslcommerz ipn",
+      "payment gateway integration bangladesh",
+      "sslcommerz laravel",
+      "sslcommerz woocommerce"
+    ]
+  },
+  {
+    "slug": "razorpay-integration-india",
+    "name": "Razorpay",
+    "country": "India",
+    "sol": "ecommerce-development",
+    "title": "Razorpay Integration for Indian Businesses, from $650",
+    "description": "Razorpay integration for Indian websites, stores and apps: UPI, cards, netbanking, signature verification, webhooks, refunds and Route splits. From $650.",
+    "h1": "Razorpay Integration for Businesses in India",
+    "lead": "We add Razorpay to your website, store or app so customers in India can pay with UPI, cards, netbanking and wallets. Each payment is verified with its signature on your server before your system treats it as paid.",
+    "price": 650,
+    "what": "Razorpay is a payments company in India that lets businesses accept UPI, cards, netbanking, wallets and other methods through one integration. It is used by online stores, SaaS companies, education businesses and marketplaces, and also offers subscriptions, payment links and payouts.",
+    "features": [
+      [
+        "UPI, cards, netbanking and wallets",
+        "Razorpay Checkout shows the methods your account supports, including UPI apps and QR, so customers can pay the way they prefer."
+      ],
+      [
+        "Orders API",
+        "Each payment is tied to an order created on your server, so the amount cannot be changed in the browser."
+      ],
+      [
+        "Signature verification",
+        "After checkout we verify the payment signature with your key secret on the server before marking the order paid."
+      ],
+      [
+        "Signed webhooks",
+        "Webhooks are checked using the X-Razorpay-Signature header, and each event is processed once even if it is sent again."
+      ],
+      [
+        "Refunds and payment links",
+        "Staff can refund from your admin panel and send payment links for orders taken by phone or WhatsApp."
+      ],
+      [
+        "Route and subscriptions",
+        "Marketplaces can split payments to vendors with Route, and SaaS products can use subscriptions with clear handling of failed renewals."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your payment methods, refund rules, and whether you need subscriptions, splits or payment links."
+      ],
+      [
+        "Test mode build",
+        "We build orders, checkout, verification and webhooks using Razorpay test keys."
+      ],
+      [
+        "Testing",
+        "We test success, failure, UPI timeouts, duplicate webhooks and refunds before going live."
+      ],
+      [
+        "Go live",
+        "We switch to live keys after your account activation, run real payments and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Skipping signature checks",
+        "A payment ID from the browser is not proof of payment. Verify the signature on your server every time."
+      ],
+      [
+        "Wrong amount units",
+        "Razorpay amounts are sent in the smallest currency unit, which is paise for rupees. Getting this wrong charges the wrong amount."
+      ],
+      [
+        "Ignoring capture settings",
+        "Payments that are authorized but never captured can be refunded automatically. Check your capture settings or capture in code."
+      ],
+      [
+        "Treating recurring payments like one-off payments",
+        "Recurring card and UPI payments follow mandate rules in India. Use the subscriptions or mandate features instead of saving card numbers yourself."
+      ]
+    ],
+    "body": [
+      "The safest Razorpay flow starts with an order created on your server for the exact amount in paise. The customer pays through Razorpay Checkout, and the browser receives the order ID, payment ID and signature. Your server then computes an HMAC with your key secret and compares it to the signature before marking anything paid. Webhooks such as payment.captured and refund.processed cover cases where the customer closes the page or the network drops, and we verify each webhook signature and store event IDs so nothing is processed twice. We also check your capture settings, because authorized payments that are not captured in time may be refunded automatically.",
+      "Before going live, Razorpay needs your account activated with business and KYC details, which can take time, so we build in test mode meanwhile. Fees are charged per transaction and can differ by method, such as UPI, domestic cards, international cards and EMI, so check the current pricing on your dashboard. For recurring payments, India has specific rules on card tokenization and e-mandates, including additional authentication above certain limits. Using Razorpay's subscription and mandate features keeps you within those rules without storing card data. If you plan to accept international payments, confirm that your account is enabled for them, as this is often a separate approval."
+    ],
+    "faqs": [
+      [
+        "How much does Razorpay integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for orders, checkout, signature verification, webhooks and refunds. Subscriptions, Route splits or a full online store add scope. We send a fixed price quote within 24 hours, and you own all of the code."
+      ],
+      [
+        "Can you set up subscriptions with Razorpay?",
+        "Yes. We use Razorpay subscriptions or mandates so customers authorize recurring payments correctly under Indian rules. We also handle trial periods, upgrades, failed renewals and cancellations inside your app, which is where most subscription problems appear. Subscriptions and billing are a separate module from $1,200."
+      ],
+      [
+        "Can Razorpay pay vendors on a marketplace?",
+        "Yes, through Razorpay Route, which can split a payment between your platform and linked vendor accounts and hold transfers until conditions are met. We set up the rules, show vendors their earnings and handle refunds so balances stay correct for everyone."
+      ],
+      [
+        "Do you work with Shopify or WooCommerce?",
+        "Yes. For Shopify and WooCommerce, the official Razorpay apps and plugins are often enough, and we will tell you if they are. We write custom integrations when you have a custom site, a mobile app, special refund rules or need data in your own admin dashboard."
+      ]
+    ],
+    "keywords": [
+      "razorpay integration",
+      "razorpay payment gateway integration",
+      "razorpay developer",
+      "razorpay webhook",
+      "razorpay upi integration",
+      "razorpay subscriptions",
+      "payment gateway india website"
+    ]
+  },
+  {
+    "slug": "payfast-integration-south-africa",
+    "name": "PayFast",
+    "country": "South Africa",
+    "sol": "ecommerce-development",
+    "title": "PayFast Integration for South African Businesses, from $650",
+    "description": "PayFast integration for South African websites and stores: cards, instant EFT and wallets, signed ITN, validation, subscriptions and refunds. From $650.",
+    "h1": "PayFast Integration for South African Businesses",
+    "lead": "We integrate PayFast into your website, online store or app so customers in South Africa can pay by card, instant EFT and other local methods. Every payment notification is validated on your server before an order is confirmed.",
+    "price": 650,
+    "what": "PayFast is a South African payment gateway, now operating as Payfast by Network, that lets businesses accept card payments, instant EFT and other local payment methods in rand. It is used widely by online stores, subscription businesses, nonprofits and service providers in South Africa.",
+    "features": [
+      [
+        "Cards, instant EFT and more",
+        "Customers can pay by card, instant EFT and other methods your account supports, all on the PayFast payment page."
+      ],
+      [
+        "Signed payment requests",
+        "Payment data is signed with your passphrase, so the amount and order details cannot be changed on the way to PayFast."
+      ],
+      [
+        "ITN validation",
+        "Instant Transaction Notifications are validated by signature, source, amount and a server confirmation call before the order is marked paid."
+      ],
+      [
+        "Subscriptions and tokenization",
+        "Recurring billing and saved card payments can be set up for memberships, services and SaaS products."
+      ],
+      [
+        "Refunds",
+        "Staff can process refunds from your admin panel where your account allows it, with the status stored against the order."
+      ],
+      [
+        "Reconciliation",
+        "Each order stores the PayFast payment ID, so your bookkeeper can match orders to settlements quickly."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your payment methods, recurring billing needs and refund rules."
+      ],
+      [
+        "Sandbox build",
+        "We build the payment form, signature and ITN handling against the PayFast sandbox."
+      ],
+      [
+        "Testing",
+        "We test successful, cancelled and failed payments, repeat notifications and subscriptions."
+      ],
+      [
+        "Go live",
+        "We switch to your live merchant details, run a real payment with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Relying on the return URL",
+        "The return page only means the customer came back. Use the validated ITN to decide whether an order is paid."
+      ],
+      [
+        "Signature mismatches",
+        "The signature depends on field order, encoding and your passphrase. Small differences cause failures, so build and test this carefully."
+      ],
+      [
+        "Not checking the amount",
+        "Compare the amount in the ITN with your order total. If they differ, stop fulfilment and alert staff."
+      ],
+      [
+        "Unreachable notify URL",
+        "PayFast must be able to reach your notify URL over the internet. Staging sites behind passwords or firewalls will not receive ITNs."
+      ]
+    ],
+    "body": [
+      "PayFast uses a form post or onsite payment flow where your server prepares the payment fields, including the amount in rand, a unique payment reference and your return, cancel and notify URLs, and signs them using your passphrase. The most important part is the ITN handler. When PayFast posts a notification to your notify URL, we check the signature, confirm the request came from PayFast, compare the amount with the order and make a server-side confirmation request before marking it paid. Each payment ID is stored once, so repeated notifications do not cause duplicate orders. For subscriptions, we also handle notifications for renewals, failed payments and cancellations inside your system.",
+      "The PayFast sandbox lets us test the full flow, including signature generation and ITNs, before going live. Moving to production requires a verified merchant account, so complete your business verification early. Fees are charged per transaction and vary by payment method, so check the current pricing on PayFast and decide whether to absorb them. If you run a WooCommerce or Shopify store, the official plugin may be all you need, and we will say so. Custom integrations are worth it when you need subscriptions linked to user accounts, payments inside a web app, or reports that match your own admin dashboard."
+    ],
+    "faqs": [
+      [
+        "How much does PayFast integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, signatures, ITN validation and an admin payments view. Subscriptions linked to user accounts or a full new store add scope. You get a fixed price quote within 24 hours and full ownership of the code."
+      ],
+      [
+        "Can PayFast handle subscriptions?",
+        "Yes. PayFast supports recurring billing and tokenized payments. We connect these to user accounts in your app so access is granted, paused or removed based on payment status, and so customers can update or cancel their plan without contacting support."
+      ],
+      [
+        "Do I need a website plugin or a custom integration?",
+        "If you run WooCommerce or Shopify and only need standard checkout, the official plugin is often enough. A custom integration makes sense for custom websites, web apps, mobile apps or special rules around subscriptions, deposits or refunds. We will recommend the simpler option when it fits."
+      ],
+      [
+        "Can I accept payments from outside South Africa?",
+        "PayFast is designed mainly for payments in rand, and international card acceptance depends on your account. If many customers are abroad, we may suggest adding a gateway built for international payments next to PayFast, so each customer sees a method that works for them."
+      ]
+    ],
+    "keywords": [
+      "payfast integration",
+      "payfast payment gateway",
+      "payfast itn",
+      "payment gateway south africa",
+      "payfast developer",
+      "payfast subscriptions",
+      "payfast woocommerce"
+    ]
+  },
+  {
+    "slug": "stripe-integration-uae",
+    "name": "Stripe",
+    "country": "UAE",
+    "sol": "ecommerce-development",
+    "title": "Stripe Integration for UAE Businesses, from $650",
+    "description": "Stripe integration for UAE websites, stores and apps: AED cards, Apple Pay, 3D Secure, signed webhooks, subscriptions and Connect payouts. From $650.",
+    "h1": "Stripe Integration for Businesses in the UAE",
+    "lead": "We integrate Stripe into your website, store, SaaS or app so customers in the UAE and abroad can pay in dirhams and other currencies. Payments are confirmed through signed webhooks on your server, not by trusting the browser.",
+    "price": 650,
+    "what": "Stripe is a global payments platform available to businesses in the United Arab Emirates, offering card payments, wallets such as Apple Pay and Google Pay, subscriptions and marketplace payouts through one API. It is popular with UAE startups, SaaS companies and online stores that sell locally and internationally.",
+    "features": [
+      [
+        "Payment Element checkout",
+        "A modern checkout that shows cards and wallets your account supports, with built-in validation and support for strong customer authentication."
+      ],
+      [
+        "Apple Pay and Google Pay",
+        "One-tap wallet payments on supported devices, which often matters for mobile shoppers in the UAE."
+      ],
+      [
+        "3D Secure handled correctly",
+        "Payment Intents manage card authentication steps, so payments that need extra verification complete instead of failing silently."
+      ],
+      [
+        "Signed webhooks",
+        "We verify the Stripe-Signature header and process each event once, so orders and access update reliably."
+      ],
+      [
+        "Subscriptions and invoices",
+        "Stripe Billing handles plans, trials, upgrades and failed payment retries, linked to user accounts in your app."
+      ],
+      [
+        "Connect for marketplaces",
+        "Platforms can onboard vendors, split payments and pay out to connected accounts with Stripe Connect."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm currencies, payment methods, VAT display, and whether you need subscriptions or Connect."
+      ],
+      [
+        "Test mode build",
+        "We build checkout, Payment Intents and webhooks using your Stripe test keys."
+      ],
+      [
+        "Testing",
+        "We test success, declines, 3D Secure challenges, refunds and duplicate webhooks with Stripe test cards."
+      ],
+      [
+        "Go live",
+        "We switch to live keys, run a real payment with you and hand over the code and notes."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Fulfilling on the client",
+        "Do not unlock orders when the browser says payment worked. Use webhooks such as payment_intent.succeeded on your server."
+      ],
+      [
+        "Using old charge flows",
+        "Older integrations that skip Payment Intents can break when authentication is required. Use the current recommended APIs."
+      ],
+      [
+        "Forgetting VAT on receipts",
+        "UAE businesses registered for VAT must show it correctly. Make sure prices, invoices and receipts reflect your VAT setup."
+      ],
+      [
+        "Mixing test and live keys",
+        "Keep keys in environment variables per environment. Mixed keys are a common cause of launch day failures."
+      ]
+    ],
+    "body": [
+      "A dependable Stripe integration lets Stripe handle sensitive card data while your server owns the business logic. Your backend creates a Payment Intent for the exact amount in fils, using AED or another currency, and the Payment Element collects details and runs any 3D Secure step in the browser. The order is only fulfilled when your webhook endpoint receives a verified payment_intent.succeeded event. We store event IDs to ignore repeats and use idempotency keys when creating payments, so a network retry never charges a customer twice. For SaaS products, Stripe Billing and the customer portal cover most subscription needs, and we sync subscription status into your own database.",
+      "Stripe charges fees per transaction that can differ for local and international cards and for currency conversion, so check the current UAE pricing on Stripe's site and your dashboard. Some products and payment methods are not available in every country, so confirm what your UAE account supports before you design checkout around it. If you are VAT registered, set up tax display and invoices correctly from the start. We test everything with Stripe test cards, including declines and authentication challenges, and we use the Stripe CLI to replay webhooks during development. For marketplaces, Connect onboarding and payout rules need careful planning, so we scope that separately."
+    ],
+    "faqs": [
+      [
+        "How much does Stripe integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, Payment Intents, webhooks and refunds. Subscriptions and billing are a separate module from $1,200, and Connect marketplaces are scoped as a larger project. We send a fixed price within 24 hours, and you own the code."
+      ],
+      [
+        "Is Stripe available for UAE companies?",
+        "Yes, Stripe accepts businesses registered in the UAE, subject to its own verification and supported business rules. Available payment methods and features can differ by country, so we check your account settings before building. If Stripe is not a fit, local gateways are an option and we can advise."
+      ],
+      [
+        "Can you add Apple Pay to my checkout?",
+        "Yes. With the Payment Element or Express Checkout Element, Apple Pay and Google Pay appear on supported devices once your domain is verified with Stripe. We set this up and test it on real devices, since wallet buttons only show in supported browsers."
+      ],
+      [
+        "Can Stripe handle subscriptions for my SaaS?",
+        "Yes. Stripe Billing supports plans, trials, coupons, proration and automatic retries for failed payments. We connect it to your app so user access follows subscription status, and we add the customer portal so users can manage cards and plans themselves."
+      ]
+    ],
+    "keywords": [
+      "stripe integration uae",
+      "stripe developer dubai",
+      "stripe payment gateway uae",
+      "stripe webhooks",
+      "stripe subscriptions integration",
+      "payment gateway dubai website",
+      "stripe connect marketplace"
+    ]
+  },
+  {
+    "slug": "tabby-tamara-integration-saudi-uae",
+    "name": "Tabby and Tamara",
+    "country": "Saudi Arabia and UAE",
+    "sol": "ecommerce-development",
+    "title": "Tabby and Tamara Integration, KSA and UAE, from $650",
+    "description": "Tabby and Tamara buy now pay later integration for Saudi and UAE stores: checkout sessions, webhooks, capture, refunds and product page widgets. From $650.",
+    "h1": "Tabby and Tamara Integration for Saudi Arabia and the UAE",
+    "lead": "We add Tabby, Tamara or both to your online store or app so customers in Saudi Arabia and the UAE can split purchases into installments. Orders are captured and refunded correctly so your records always match the provider's.",
+    "price": 650,
+    "what": "Tabby and Tamara are buy now pay later providers popular in Saudi Arabia, the UAE and other Gulf markets. Shoppers split a purchase into installments, while the merchant is paid by the provider and usually pays a merchant fee, which is why many fashion, electronics and home stores offer them at checkout.",
+    "features": [
+      [
+        "Checkout sessions",
+        "Your server creates a session with the order and customer details, and the shopper completes approval on the provider's page or popup."
+      ],
+      [
+        "Pre-scoring and eligibility",
+        "Where supported, we check eligibility before showing the option, so shoppers are not surprised by a rejection late in checkout."
+      ],
+      [
+        "Authorize, capture and refund",
+        "Payments are authorized at checkout and captured when you ship, with full and partial refunds from your admin panel."
+      ],
+      [
+        "Webhooks",
+        "Status changes from the provider update orders on your server, with checks to ignore duplicate or unknown events."
+      ],
+      [
+        "Product page widgets",
+        "Installment messaging on product and cart pages shows shoppers what they would pay, in Arabic or English."
+      ],
+      [
+        "Both providers side by side",
+        "We can offer Tabby and Tamara together with your card gateway, so shoppers pick what suits them."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm which provider or providers, your markets, capture timing and refund rules."
+      ],
+      [
+        "Sandbox build",
+        "We build sessions, webhooks, capture and refunds with the providers' test credentials."
+      ],
+      [
+        "Testing",
+        "We test approvals, rejections, cancellations, partial refunds and order changes."
+      ],
+      [
+        "Go live",
+        "We switch to live credentials after your merchant approval, place test orders and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Never capturing",
+        "Authorized payments that are not captured can expire or delay your payout. Capture on shipment or as the provider requires."
+      ],
+      [
+        "Order and refund mismatches",
+        "Editing an order in your system without updating the provider causes accounting gaps. Sync partial refunds and cancellations."
+      ],
+      [
+        "Missing customer data",
+        "Providers use details such as phone number and order history for approval. Sending incomplete data can raise rejection rates."
+      ],
+      [
+        "Widgets that do not match prices",
+        "Installment messaging must reflect the real price, including discounts. Wrong numbers confuse shoppers and create support tickets."
+      ]
+    ],
+    "body": [
+      "Tabby and Tamara follow a similar pattern. Your server creates a checkout session with the order items, totals, currency and customer contact details, then redirects the shopper or opens the provider's popup. When the shopper is approved, the payment is authorized and your server receives a webhook or confirms the status by API. We only mark the order as paid after that server-side confirmation. Capture is usually done when the order ships, and partial captures or refunds are sent when items are returned or cancelled. Keeping this lifecycle in sync is the main technical work, and it is what keeps your settlement reports matching your store's sales.",
+      "Both providers require a merchant agreement and review before you go live, and they charge merchant fees based on that agreement rather than charging the shopper interest, so confirm the terms with each one. BNPL in Saudi Arabia is regulated by SAMA, and providers apply their own rules on order values and eligibility, so do not promise installments on every order. Add the product page widgets in both Arabic and English, and make sure your checkout supports right to left layouts. For Shopify, Salla, Zid or WooCommerce stores, official apps may cover your needs. Custom stores, mobile apps and unusual capture rules are where a direct integration pays off."
+    ],
+    "faqs": [
+      [
+        "How much does Tabby or Tamara integration cost?",
+        "Our online payments module starts at $650 per provider and usually takes about one week for sessions, webhooks, capture, refunds and widgets. Adding both providers, or building a new store from $1,599, adds scope. You get a fixed price quote within 24 hours and own all of the code."
+      ],
+      [
+        "Should I offer Tabby, Tamara or both?",
+        "It depends on your markets, average order value and the terms each provider offers you. Many stores in Saudi Arabia and the UAE offer both, since some shoppers already have an account with one of them. We can build both behind one clean checkout so adding the second later is simple."
+      ],
+      [
+        "Do I still need a card payment gateway?",
+        "Yes. BNPL is an extra option, not a replacement. Many shoppers still pay by card, mada or Apple Pay, and some orders will not qualify for installments. We usually integrate BNPL alongside a card gateway so every shopper has a way to pay."
+      ],
+      [
+        "Can you add BNPL to my mobile app?",
+        "Yes. The app starts the session through your server and opens the provider's checkout, and your server confirms the result by webhook or API. Keeping provider credentials on the server protects your account and makes refunds and captures easier to manage."
+      ]
+    ],
+    "keywords": [
+      "tabby integration",
+      "tamara integration",
+      "buy now pay later saudi arabia",
+      "bnpl integration uae",
+      "tabby payment gateway",
+      "tamara checkout api",
+      "installment payments ecommerce ksa"
+    ]
+  },
+  {
+    "slug": "zatca-e-invoicing-integration-saudi-arabia",
+    "name": "ZATCA e-invoicing",
+    "country": "Saudi Arabia",
+    "sol": "erp-development",
+    "title": "ZATCA E-Invoicing Integration for Saudi Firms, from $950",
+    "description": "ZATCA Fatoora phase 2 e-invoicing integration for Saudi businesses: UBL XML, QR codes, CSID onboarding, clearance and reporting APIs. From $950.",
+    "h1": "ZATCA E-Invoicing Integration for Saudi Businesses",
+    "lead": "We connect your ERP, POS, billing system or online store to ZATCA's Fatoora platform so your invoices meet Saudi e-invoicing rules. You get compliant XML, QR codes, clearance and reporting built into the system you already use.",
+    "price": 950,
+    "what": "ZATCA is the Zakat, Tax and Customs Authority of Saudi Arabia, and its e-invoicing program, known as Fatoora, requires VAT registered businesses to issue electronic invoices. In the integration phase, businesses notified by ZATCA must connect their invoicing systems to the Fatoora platform for clearance of tax invoices and reporting of simplified invoices.",
+    "features": [
+      [
+        "UBL 2.1 XML invoices",
+        "Invoices, credit notes and debit notes are generated in the XML format and fields ZATCA requires, alongside your readable invoice."
+      ],
+      [
+        "QR codes",
+        "Each invoice gets the required QR code with the encoded seller, VAT and invoice data, including cryptographic fields where required."
+      ],
+      [
+        "Hashing and signing",
+        "Every invoice is hashed, linked to the previous invoice hash and signed with your cryptographic stamp, with a counter that cannot skip."
+      ],
+      [
+        "Device onboarding",
+        "We generate the CSR, obtain compliance and production CSIDs using the OTP from the Fatoora portal and store keys securely."
+      ],
+      [
+        "Clearance and reporting",
+        "Standard tax invoices are sent for clearance before sharing with the buyer, and simplified invoices are reported within the required time."
+      ],
+      [
+        "Error handling and logs",
+        "Rejections and warnings are shown to staff with clear reasons, and every submission is logged for audits."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We review your invoicing system, invoice types, volumes and your ZATCA wave and deadline."
+      ],
+      [
+        "Sandbox build",
+        "We build XML generation, signing, QR codes and API calls against ZATCA's developer and simulation environments."
+      ],
+      [
+        "Compliance checks",
+        "We pass the required compliance checks for each invoice type before requesting production credentials."
+      ],
+      [
+        "Go live",
+        "We onboard your production units, monitor the first live invoices and hand over the code and documentation."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Treating phase 2 like phase 1",
+        "Generating a PDF with a QR code is not enough in the integration phase. Invoices must be signed, hashed and cleared or reported through the API."
+      ],
+      [
+        "Breaking the invoice chain",
+        "Each invoice includes the hash of the previous one. Deleting, reordering or editing issued invoices breaks the chain and causes rejections."
+      ],
+      [
+        "Poor key management",
+        "Private keys and CSIDs prove your invoices are yours. Store them securely and plan for certificate renewal."
+      ],
+      [
+        "Leaving it too late",
+        "Onboarding, compliance checks and staff training take time. Start well before the deadline ZATCA has given your business."
+      ]
+    ],
+    "body": [
+      "The integration phase changes invoicing from a document you print into a data flow your system must get right every time. For each invoice, your system builds the UBL XML, calculates the hash, links it to the previous invoice hash, signs it with your cryptographic stamp and generates the QR code. Standard tax invoices for business customers are sent to the clearance API, and only the cleared version is shared with the buyer. Simplified invoices for consumers are reported after issue within ZATCA's time limit. We build this as a separate service inside your ERP or billing system, with a queue and retries, so a slow API never blocks your sales staff.",
+      "ZATCA rolls out the integration phase in waves based on business revenue and notifies each business of its date, so check your own notice and the current technical documentation, which ZATCA updates from time to time. Onboarding needs an OTP from the Fatoora portal for each unit, and compliance checks must pass before production credentials are issued. Invoices also need Arabic content and correct VAT fields, so data quality in your customer and product records matters. We test against ZATCA's sandbox and simulation environments first. If your current software vendor already offers a certified solution, upgrading may be cheaper, and we will tell you honestly when that is the better route."
+    ],
+    "faqs": [
+      [
+        "How much does ZATCA integration cost?",
+        "Our third-party integration module starts at $950 and usually takes about one week for a single system with standard invoice types. Several branches, POS devices or complex credit note flows add scope. A new ERP with invoicing built in starts from $7,999. You get a fixed price quote within 24 hours."
+      ],
+      [
+        "Which businesses must integrate with Fatoora?",
+        "VAT registered businesses in Saudi Arabia move into the integration phase in waves that ZATCA announces based on revenue thresholds. Each business receives notice of its own date. Check your notification and the ZATCA website for current rules, since thresholds and deadlines are set by ZATCA."
+      ],
+      [
+        "Can you add ZATCA compliance to our custom ERP?",
+        "Yes. Custom ERPs and billing systems are where this work is most needed, since off the shelf vendors handle their own products. We add XML generation, signing, QR codes, onboarding and the clearance and reporting calls as a service inside your existing system."
+      ],
+      [
+        "Do we still need to send PDF invoices?",
+        "Buyers still need a readable invoice, and for standard tax invoices the cleared XML is the legal record. Many businesses share a PDF with the cleared XML embedded, in line with ZATCA guidance. We set up the format so customers and auditors get what they need."
+      ]
+    ],
+    "keywords": [
+      "zatca e-invoicing integration",
+      "zatca phase 2 integration",
+      "fatoora api integration",
+      "zatca einvoice developer",
+      "saudi e-invoicing erp",
+      "zatca clearance api",
+      "zatca qr code invoice"
+    ]
+  },
+  {
+    "slug": "swish-payment-integration-sweden",
+    "name": "Swish",
+    "country": "Sweden",
+    "sol": "ecommerce-development",
+    "title": "Swish Integration for Swedish Businesses, from $650",
+    "description": "Swish Handel integration for Swedish websites, stores and apps: payment requests, QR codes, callbacks, refunds and certificate setup. From $650.",
+    "h1": "Swish Payment Integration for Businesses in Sweden",
+    "lead": "We integrate Swish into your website, online store or app so customers in Sweden can pay instantly from their phones. We handle the certificates, callbacks and refunds so payments are confirmed on your server every time.",
+    "price": 650,
+    "what": "Swish is a mobile payment service owned by major Swedish banks and used by most people in Sweden to pay each other and businesses. Merchants accept Swish online through Swish Handel, which requires an agreement through your bank and certificate based access to the Swish API.",
+    "features": [
+      [
+        "E-commerce and mobile flows",
+        "On desktop, customers enter their number and approve in the Swish app. On mobile, the Swish app opens directly from your checkout."
+      ],
+      [
+        "QR code payments",
+        "Show a QR code on screen for desktop checkout, events or in-store payments that customers scan with the Swish app."
+      ],
+      [
+        "Callbacks",
+        "Swish sends the payment result to your callback URL, and your server updates the order only after a confirmed status."
+      ],
+      [
+        "Status checks",
+        "If a callback is delayed, your server retrieves the payment request status so orders do not get stuck."
+      ],
+      [
+        "Refunds",
+        "Staff can refund full or partial amounts from your admin panel through the Swish refund API."
+      ],
+      [
+        "Certificate management",
+        "We set up the client certificates Swish requires and document renewal, so payments do not stop when a certificate expires."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your Swish Handel agreement, checkout flows, refund needs and payouts if any."
+      ],
+      [
+        "Test environment build",
+        "We build payment requests, callbacks and refunds against the Swish merchant test environment."
+      ],
+      [
+        "Testing",
+        "We test approvals, declines, timeouts, cancellations and refunds on desktop and mobile."
+      ],
+      [
+        "Go live",
+        "We install your production certificates, run real payments with you and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Expired certificates",
+        "Swish certificates have an expiry date. Without a renewal reminder, payments can stop without warning."
+      ],
+      [
+        "Unreachable callback URL",
+        "The callback URL must be public HTTPS. Staging sites behind passwords will never receive results."
+      ],
+      [
+        "No mobile flow",
+        "Making phone users type their own number is slower. Detect mobile and open the Swish app directly."
+      ],
+      [
+        "Wrong payment reference",
+        "Use a clear, unique reference per order so customers recognise the payment and your team can match it later."
+      ]
+    ],
+    "body": [
+      "Swish Handel works through payment requests. Your server creates a request with the amount in Swedish kronor, a unique ID, a message and a callback URL, authenticating with the client certificate issued for your Swish number. In the e-commerce flow the customer gets a request in their Swish app after entering their phone number, while in the mobile flow your site opens the Swish app with a token. Either way, the final result arrives at your callback, and only then is the order marked paid. We also poll the request status if the callback is late, store each payment reference once and show the customer a clear waiting screen while they approve.",
+      "To use Swish Handel you need an agreement through a Swedish bank that offers it, and the bank sets the transaction fees, so compare terms before signing. Certificates are generated through the Swish certificate portal and expire after a set period, so we document renewal and add a reminder. We build and test against the merchant test environment before using real money. Swish handles Swedish kronor only, so if you also sell abroad, add a card gateway alongside it. Many Swedish stores offer Swish next to Klarna and cards, and we can design a checkout where each method is clear and every payment ends up in the same order records."
+    ],
+    "faqs": [
+      [
+        "How much does Swish integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for payment requests, QR codes, callbacks, refunds and an admin payments view. Payouts or several Swish numbers add scope. We send a fixed price quote within 24 hours, and you own all of the code."
+      ],
+      [
+        "What do I need before integrating Swish?",
+        "You need a Swish Handel agreement through your bank and access to the Swish certificate portal to create your API certificates. Your bank sets the fees and onboarding steps. We can build and test in the Swish test environment while your agreement is being arranged."
+      ],
+      [
+        "Can Swish work with WooCommerce or Shopify?",
+        "Swish is often available through payment providers and plugins for common platforms, which can be simpler than a direct integration. A direct Swish Handel integration makes sense for custom sites, apps and booking systems, or when you want full control over refunds and reports."
+      ],
+      [
+        "Can I accept Swish in a mobile app?",
+        "Yes. Your app asks your server to create a payment request and then opens the Swish app with the returned token. After approval, the customer returns to your app and your server confirms the result. Certificates stay on the server, never inside the app."
+      ]
+    ],
+    "keywords": [
+      "swish integration",
+      "swish handel api",
+      "swish payment integration sweden",
+      "swish ecommerce",
+      "swish developer",
+      "swish qr code payment"
+    ]
+  },
+  {
+    "slug": "vipps-mobilepay-integration-norway-denmark",
+    "name": "Vipps MobilePay",
+    "country": "Norway and Denmark",
+    "sol": "ecommerce-development",
+    "title": "Vipps MobilePay Integration, Norway and Denmark, from $650",
+    "description": "Vipps MobilePay integration for Norwegian and Danish stores and apps: ePayment API, reserve and capture, webhooks, refunds and subscriptions. From $650.",
+    "h1": "Vipps MobilePay Integration for Norway and Denmark",
+    "lead": "We integrate Vipps MobilePay into your website, online store or app so customers in Norway, Denmark and Finland can pay with the app they already use. Payments are reserved, captured and refunded correctly so your orders match your settlements.",
+    "price": 650,
+    "what": "Vipps MobilePay is the Nordic mobile wallet formed when Vipps in Norway and MobilePay in Denmark and Finland combined. Merchants use its APIs to accept online and in-app payments, recurring payments and login, and it is one of the most familiar ways to pay in these countries.",
+    "features": [
+      [
+        "ePayment API checkout",
+        "Customers approve payments in the Vipps or MobilePay app from your website or app, with a smooth handoff on mobile."
+      ],
+      [
+        "Reserve and capture",
+        "Payments are reserved at checkout and captured when goods ship, in line with how physical goods are normally charged."
+      ],
+      [
+        "Webhooks",
+        "Payment events reach your server through the Webhooks API, and we verify and process each event once."
+      ],
+      [
+        "Refunds and cancellations",
+        "Staff can cancel reservations or refund captured amounts, fully or partly, from your admin panel."
+      ],
+      [
+        "Recurring payments",
+        "Subscriptions and memberships can use the Recurring API with agreements the customer approves in the app."
+      ],
+      [
+        "NOK, DKK and EUR",
+        "Each order stores the currency and amount, so stores selling in more than one Nordic market keep clean records."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your markets, capture timing, recurring needs and which sales unit you will use."
+      ],
+      [
+        "Test environment build",
+        "We build checkout, capture, refunds and webhooks against the Vipps MobilePay test environment."
+      ],
+      [
+        "Testing",
+        "We test approvals, rejections, expired payments and partial captures with the test app."
+      ],
+      [
+        "Go live",
+        "We switch to production keys for your sales unit, run real payments and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Capturing too early",
+        "For physical goods, capture when the order ships, not at checkout. Charging before shipping can break consumer rules and annoy customers."
+      ],
+      [
+        "Forgetting expired reservations",
+        "Reservations do not last forever. Capture or cancel them in time and handle orders that expire."
+      ],
+      [
+        "Only trusting the redirect",
+        "Returning to your site does not confirm payment. Check the payment state on your server or through a verified webhook."
+      ],
+      [
+        "Using old APIs",
+        "Some older Vipps and MobilePay APIs are being replaced. Build new integrations on the current recommended APIs."
+      ]
+    ],
+    "body": [
+      "The ePayment API follows a clear lifecycle. Your server creates a payment with an amount in minor units, a unique reference and a return URL, authenticating with your client ID, client secret, subscription key and merchant serial number. The customer approves in the Vipps or MobilePay app, the payment becomes authorized and your server learns this through a webhook or by checking the payment state. Capture happens later for physical goods, or immediately for digital services where rules allow it. We store each reference once, use idempotency keys on capture and refund calls, and build an admin view that shows exactly what was reserved, captured and refunded for every order.",
+      "You need a merchant agreement and a sales unit with Vipps MobilePay before going live, and pricing depends on your agreement, so confirm the fees during onboarding. The test environment includes a test app, which we use to run through approvals, rejections and expiry before using real money. Vipps MobilePay has been moving merchants to its newer unified APIs, so we check the current documentation rather than copying old examples. If you sell across Norway, Denmark and Finland, handle currencies and languages per market. Most Nordic stores offer the wallet next to cards and Klarna, and we design one checkout where every method ends in the same order flow."
+    ],
+    "faqs": [
+      [
+        "How much does Vipps MobilePay integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, reserve and capture, refunds and webhooks. Recurring payments or several sales units add scope. We send a fixed price quote within 24 hours, and you own all of the code we write."
+      ],
+      [
+        "Is Vipps MobilePay one integration for both countries?",
+        "The combined company offers shared APIs for Norway, Denmark and Finland, so one well built integration can usually serve all three, with per-market settings for currency and language. Your merchant agreement and sales units decide what you can use, so we confirm that first."
+      ],
+      [
+        "Can I use it for subscriptions?",
+        "Yes, through the Recurring API, where the customer approves an agreement in the app and you charge on a schedule. We connect agreements to user accounts so access follows payment status, and we handle failed charges and cancellations clearly for customers and staff."
+      ],
+      [
+        "Do I need this if I already use a payment provider?",
+        "Many payment providers include Vipps MobilePay as a method, which can be simpler. A direct integration gives more control over capture timing, refunds and reports, and can make sense for custom stores, apps and subscription products. We will recommend the simpler route when it fits."
+      ]
+    ],
+    "keywords": [
+      "vipps integration",
+      "mobilepay integration",
+      "vipps mobilepay api",
+      "vipps epayment api",
+      "mobilepay denmark ecommerce",
+      "vipps norway payments",
+      "vipps recurring payments"
+    ]
+  },
+  {
+    "slug": "ideal-payment-integration-netherlands",
+    "name": "iDEAL",
+    "country": "Netherlands",
+    "sol": "ecommerce-development",
+    "title": "iDEAL Payment Integration for Dutch Businesses, from $650",
+    "description": "iDEAL payment integration for Dutch websites, stores and apps through a PSP: bank redirect checkout, webhooks, status checks and refunds. From $650.",
+    "h1": "iDEAL Payment Integration for Businesses in the Netherlands",
+    "lead": "We add iDEAL to your website, online store or app so Dutch customers can pay directly from their bank app. We integrate through the payment provider that suits you, and every payment is confirmed on your server.",
+    "price": 650,
+    "what": "iDEAL is the most used online payment method in the Netherlands, letting customers pay directly from their Dutch bank account by approving in their banking app. Most businesses accept iDEAL through a payment service provider such as Mollie, Adyen, Stripe or Buckaroo rather than connecting to banks themselves.",
+    "features": [
+      [
+        "Bank app checkout",
+        "Customers choose iDEAL, approve in their banking app or by QR code on desktop, and return to your site."
+      ],
+      [
+        "Provider of your choice",
+        "We integrate iDEAL through the payment provider you prefer, so it sits next to cards and other methods in one account."
+      ],
+      [
+        "Webhooks",
+        "Payment status updates reach your server by webhook, and orders are only marked paid after the provider confirms."
+      ],
+      [
+        "Status checks",
+        "If a webhook is delayed, your server fetches the payment status so orders never stay open by mistake."
+      ],
+      [
+        "Refunds",
+        "Staff can refund from your admin panel, and the provider returns the money to the customer's bank account."
+      ],
+      [
+        "Payment links",
+        "Send iDEAL payment links by email or WhatsApp for invoices and phone orders."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your payment provider, other methods, refund rules and whether you need payment links."
+      ],
+      [
+        "Test mode build",
+        "We build checkout, webhooks and refunds in your provider's test mode."
+      ],
+      [
+        "Testing",
+        "We test paid, cancelled, expired and failed payments, plus refunds and duplicate webhooks."
+      ],
+      [
+        "Go live",
+        "We switch to live keys after provider onboarding, run a real payment and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Trusting the return URL",
+        "Customers can return before the bank confirms. Always wait for the provider's webhook or status check."
+      ],
+      [
+        "Not handling expired payments",
+        "Some customers abandon the bank step. Expire those payments cleanly and let customers try again."
+      ],
+      [
+        "Assuming card style chargebacks",
+        "iDEAL is a bank transfer, so refunds work differently from card chargebacks. Make your refund policy and process clear."
+      ],
+      [
+        "Ignoring scheme changes",
+        "iDEAL is evolving under the European Payments Initiative. Use a provider that keeps up so your checkout keeps working."
+      ]
+    ],
+    "body": [
+      "Because iDEAL runs through a payment service provider, the integration is mostly about your provider's payments API. Your server creates a payment with the amount in euros, a description, a redirect URL and a webhook URL, and the customer is sent to approve it with their bank. When the status changes, the provider calls your webhook, and your server fetches the payment from the provider's API to confirm it is paid before updating the order. We never trust status data posted to the redirect page. Each payment ID is stored once, so retries do not create duplicates. The same pattern lets you add cards, Bancontact or other methods from the same provider later.",
+      "Choosing the provider matters more than the iDEAL code itself. Providers differ in pricing, which is often a fixed fee per iDEAL transaction, as well as in payout speed and support, so compare current terms. iDEAL payments are confirmed quickly and have no card style chargebacks, which makes them popular with Dutch stores, but refunds must be handled through the provider. The iDEAL scheme is being developed further by the European Payments Initiative, with plans connected to its Wero wallet, so check your provider's guidance on any changes. We test in the provider's test mode first, including failed and expired payments, before switching to live keys."
+    ],
+    "faqs": [
+      [
+        "How much does iDEAL integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, webhooks, refunds and an admin payments view through your chosen provider. Adding several methods or a new store from $1,599 adds scope. You get a fixed price quote within 24 hours and own the code."
+      ],
+      [
+        "Which provider should I use for iDEAL?",
+        "Mollie, Adyen, Stripe, Buckaroo and others all support iDEAL. The best fit depends on the other methods you need, your volume, payout timing and fees. If you already use one of them for cards, adding iDEAL there is usually simplest. We can integrate whichever you choose."
+      ],
+      [
+        "Can I use iDEAL for subscriptions?",
+        "iDEAL itself is a one-time payment, but many providers let the first iDEAL payment set up a SEPA Direct Debit mandate for later charges. We can build recurring billing on that model and connect it to user accounts, so access follows payment status."
+      ],
+      [
+        "Do customers outside the Netherlands use iDEAL?",
+        "iDEAL is designed for customers with Dutch bank accounts. If you sell across Europe, add cards and local methods such as Bancontact for Belgium through the same provider. We design the checkout so each customer sees methods that fit their country."
+      ]
+    ],
+    "keywords": [
+      "ideal payment integration",
+      "ideal integration netherlands",
+      "ideal payment gateway",
+      "mollie ideal integration",
+      "accept ideal payments website",
+      "ideal webshop betalen"
+    ]
+  },
+  {
+    "slug": "afterpay-integration-australia",
+    "name": "Afterpay",
+    "country": "Australia",
+    "sol": "ecommerce-development",
+    "title": "Afterpay Integration for Australian Retailers, from $650",
+    "description": "Afterpay integration for Australian online stores and apps: checkout, capture, refunds, installment messaging and order limits handled cleanly. From $650.",
+    "h1": "Afterpay Integration for Australian Businesses",
+    "lead": "We add Afterpay to your online store or app so Australian shoppers can split purchases into installments. Orders are captured and refunded correctly so your records match what Afterpay pays you.",
+    "price": 650,
+    "what": "Afterpay is a buy now pay later service, now owned by Block, that lets shoppers pay for a purchase in installments while the merchant is paid upfront and pays a merchant fee. It started in Australia and is widely used by fashion, beauty, home and lifestyle retailers there.",
+    "features": [
+      [
+        "Afterpay checkout",
+        "Your server creates a checkout with the order details and redirects the shopper or opens the Afterpay popup to approve."
+      ],
+      [
+        "Immediate or deferred capture",
+        "Capture the payment at checkout, or authorize first and capture when the order ships, depending on your setup."
+      ],
+      [
+        "Refunds",
+        "Full and partial refunds from your admin panel are sent to Afterpay and recorded against the order."
+      ],
+      [
+        "Installment messaging",
+        "Product, cart and checkout pages show the installment amounts, updated when prices or quantities change."
+      ],
+      [
+        "Order limits",
+        "We read your account's minimum and maximum order values and only show Afterpay where it is available."
+      ],
+      [
+        "Reconciliation",
+        "Each order stores the Afterpay order ID, so your bookkeeper can match settlements to sales."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We confirm your capture model, refund rules, platform and where messaging should appear."
+      ],
+      [
+        "Sandbox build",
+        "We build checkout, capture, refunds and messaging using Afterpay sandbox credentials."
+      ],
+      [
+        "Testing",
+        "We test approvals, declines, cancellations, partial refunds and order value limits."
+      ],
+      [
+        "Go live",
+        "We switch to live credentials after merchant approval, place test orders and hand over the code."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Showing Afterpay on ineligible orders",
+        "Orders outside your account limits will fail. Hide or explain the option when the cart total is out of range."
+      ],
+      [
+        "Never capturing authorized payments",
+        "With deferred capture, authorizations expire. Capture on shipment or the order will not be paid."
+      ],
+      [
+        "Refunds outside your system",
+        "Refunding in the Afterpay portal but not in your store causes mismatches. Use one place and sync both."
+      ],
+      [
+        "Wrong messaging",
+        "Installment amounts must match the real price after discounts. Wrong numbers confuse shoppers and raise support requests."
+      ]
+    ],
+    "body": [
+      "A clean Afterpay integration follows the order from cart to settlement. Your server creates a checkout with the items, totals in Australian dollars, shipping and customer details, and receives a token used to redirect the shopper or open the popup. When the shopper returns approved, your server either captures the payment immediately or authorizes it and captures on shipment. We only mark the order paid after that server call succeeds, and we store the Afterpay order ID once so retries never create duplicates. Partial refunds for returned items are sent through the API, so your store, your accounts and Afterpay always show the same numbers.",
+      "You need an approved Afterpay merchant account, and the merchant fee is set in your agreement, so confirm it and include it in your margin planning. Afterpay applies its own approval rules and order limits to shoppers, so treat it as an extra option next to cards, never the only way to pay. Buy now pay later in Australia is now covered by credit regulation, which mainly affects providers, but keep your messaging accurate and avoid implying approval is guaranteed. For Shopify, WooCommerce and BigCommerce, the official plugins are often enough. We have built storefronts for Australian retail clients such as Mega Carpets, and custom builds are where a direct integration pays off."
+    ],
+    "faqs": [
+      [
+        "How much does Afterpay integration cost?",
+        "Our online payments module starts at $650 and usually takes about one week for checkout, capture, refunds and installment messaging. A complete new online store starts from $1,599. You get a fixed price quote within 24 hours, and you own all of the code we write."
+      ],
+      [
+        "Do I need a custom integration or a plugin?",
+        "If you run Shopify, WooCommerce or BigCommerce with standard checkout, the official Afterpay plugin is usually the best choice, and we will say so. Custom integrations make sense for custom stores, mobile apps, deposits, booking flows or special capture and refund rules."
+      ],
+      [
+        "Can I offer Afterpay and Zip together?",
+        "Yes. Many Australian retailers offer more than one buy now pay later option next to cards and wallets. We can build the checkout so each option shows only for eligible orders and every payment ends in the same order records."
+      ],
+      [
+        "Does Afterpay work outside Australia?",
+        "Afterpay operates in several countries, sometimes under the Clearpay name in the UK, and availability depends on your merchant account and region. If you sell internationally, we check which markets your account supports and show the option only where shoppers can use it."
+      ]
+    ],
+    "keywords": [
+      "afterpay integration",
+      "afterpay api integration",
+      "afterpay australia ecommerce",
+      "buy now pay later integration australia",
+      "afterpay developer",
+      "afterpay checkout"
+    ]
+  },
+  {
+    "slug": "xero-integration-new-zealand-australia",
+    "name": "Xero",
+    "country": "New Zealand and Australia",
+    "sol": "erp-development",
+    "title": "Xero Integration for NZ and Australian Firms, from $950",
+    "description": "Xero API integration for New Zealand and Australian firms: sync invoices, contacts, payments and GST from your store, app or ERP. Fixed price from $950.",
+    "h1": "Xero Integration for New Zealand and Australian Businesses",
+    "lead": "We connect Xero to your online store, booking system, app or ERP so invoices, contacts and payments flow into your accounts without retyping. Your bookkeeper gets clean, matched records and your team gets hours back each week.",
+    "price": 950,
+    "what": "Xero is cloud accounting software founded in New Zealand and widely used by small and medium businesses in New Zealand and Australia. Its API lets other systems create invoices, sync contacts, record payments and read accounting data, which is how stores, CRMs and custom apps keep the books up to date.",
+    "features": [
+      [
+        "Invoices and bills",
+        "Orders, bookings or jobs in your system become Xero invoices or bills with the right accounts, items and tracking categories."
+      ],
+      [
+        "Contacts sync",
+        "Customers and suppliers are created or matched in Xero, so you avoid duplicate contacts."
+      ],
+      [
+        "Payments and reconciliation",
+        "Payments taken through Stripe or other gateways are recorded against invoices, which makes bank reconciliation much faster."
+      ],
+      [
+        "GST handled correctly",
+        "Tax rates are mapped to your Xero settings for New Zealand or Australian GST, including tax exclusive and inclusive pricing."
+      ],
+      [
+        "Webhooks and two-way sync",
+        "Xero webhooks tell your system when invoices or contacts change, so both sides stay in step."
+      ],
+      [
+        "Reliable connection",
+        "OAuth 2.0 tokens are refreshed automatically, and API limits and errors are handled with retries and alerts."
+      ]
+    ],
+    "steps": [
+      [
+        "Scope call",
+        "We map which records flow each way, your chart of accounts, tax rates and tracking categories."
+      ],
+      [
+        "Demo company build",
+        "We build the sync against the Xero demo company so your real books stay untouched."
+      ],
+      [
+        "Testing",
+        "We test new, edited, voided and refunded records, plus GST and rounding, with your bookkeeper."
+      ],
+      [
+        "Go live",
+        "We connect your real Xero organisation, monitor the first syncs and hand over the code and notes."
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Duplicate contacts and invoices",
+        "Without a stored Xero ID per record, retries create duplicates. Save and reuse IDs every time."
+      ],
+      [
+        "Wrong account and tax mapping",
+        "Posting everything to one account or with the wrong GST rate creates work for your accountant. Agree the mapping before building."
+      ],
+      [
+        "Ignoring API limits",
+        "Xero limits how many calls you can make per minute and per day. Batch requests and queue bulk syncs."
+      ],
+      [
+        "Tokens that quietly expire",
+        "If refresh tokens are not renewed and stored correctly, the connection drops and syncing stops without anyone noticing."
+      ]
+    ],
+    "body": [
+      "A good Xero integration starts with an agreed mapping, not code. We sit down with you or your bookkeeper and decide which events create which records, which accounts, items and tax rates they use, and what happens on refunds, edits and cancellations. The connection uses OAuth 2.0 with the offline access scope, so your system can refresh tokens and keep syncing, and every call includes the tenant ID of the right Xero organisation. Each record in your system stores its Xero ID, which prevents duplicates. Work runs through a queue with retries, so a temporary error or rate limit never loses an invoice, and failures alert a named person.",
+      "Xero applies API rate limits per organisation and per app, and its developer platform has pricing and connection tiers for apps, so check current terms on the Xero developer site before planning high volumes. Xero webhooks are signed, and your endpoint must validate the signature and pass Xero's intent to receive check before events are delivered. We test with the Xero demo company first, then with your bookkeeper on a small set of real records. For multi-entity groups or high transaction volumes, summary invoices per day can be cleaner than one invoice per order. Where Xero's marketplace already has a reliable app for your exact need, we will point you to it."
+    ],
+    "faqs": [
+      [
+        "How much does a Xero integration cost?",
+        "Our third-party integration module starts at $950 and usually takes about one week for a one-way sync of invoices, contacts and payments. Two-way sync, several organisations or complex mapping add scope. A full ERP with Xero built in starts from $7,999. You get a fixed price quote within 24 hours."
+      ],
+      [
+        "Can you sync my online store with Xero?",
+        "Yes. We connect custom stores, WooCommerce and other platforms so orders become invoices, payments are recorded and fees are posted correctly. For common platforms, an existing connector app may be enough, and we will say so. Custom work makes sense when you need specific mapping or your own system."
+      ],
+      [
+        "Will it handle GST in New Zealand and Australia?",
+        "Yes. We map your system's tax settings to the GST rates in your Xero organisation, including tax inclusive or exclusive pricing and zero rated or exempt items. We test rounding with your bookkeeper, since small differences can cause reconciliation problems over time."
+      ],
+      [
+        "Can our custom app read data from Xero?",
+        "Yes. With the right permissions your app can read invoices, payments, contacts and reports to show dashboards, check overdue accounts or trigger follow ups. We request only the scopes you need, which keeps the connection safer and easier for your accountant to approve."
+      ]
+    ],
+    "keywords": [
+      "xero integration",
+      "xero api integration",
+      "xero developer new zealand",
+      "xero integration australia",
+      "sync ecommerce with xero",
+      "xero invoice api",
+      "custom xero integration"
+    ]
+  }
+]

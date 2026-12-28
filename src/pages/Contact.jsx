@@ -6,10 +6,10 @@ import Ribbons from '@/components/Ribbons';
 import CountrySelect from '@/components/CountrySelect';
 import BookCall from '@/components/BookCall';
 import { SERVICES, SITE } from '@/data/site';
-import { Honeypot, LeadDone, Submit, FormError, useLead } from '@/components/LeadForm';
+import { Honeypot, LeadDone, Submit, FormError, useLead, HeardSelect } from '@/components/LeadForm';
 
 const BUDGETS = ['Under $2.5k', '$2.5k – $10k', '$10k – $25k', '$25k+'];
-const CLOCKS = [['New York', 'America/New_York'], ['Toronto', 'America/Toronto'], ['London', 'Europe/London'], ['Lagos', 'Africa/Lagos']];
+const CLOCKS = [['New York', 'America/New_York', 'GMT−5'], ['Toronto', 'America/Toronto', 'GMT−5'], ['London', 'Europe/London', 'GMT+0'], ['Sydney', 'Australia/Sydney', 'GMT+11']];
 const STEPS = [['Reply within 24h', 'A senior engineer reads your brief and replies with questions or a first take.'], ['Free discovery call', '30 minutes to align on goals, scope and timeline.'], ['Clear proposal', 'Fixed scope, milestones and price. No surprises.']];
 
 function Clocks() {
@@ -17,10 +17,10 @@ function Clocks() {
   useEffect(() => { setNow(new Date()); const t = setInterval(() => setNow(new Date()), 30000); return () => clearInterval(t); }, []);
   return (
     <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[5px] border border-white/10 bg-white/10">
-      {CLOCKS.map(([city, tz]) => (
+      {CLOCKS.map(([city, tz, off]) => (
         <div key={city} className="bg-[#140a2e]/60 px-4 py-3 backdrop-blur">
           <p className="text-xs text-white/45">{city}</p>
-          <p className="mono mt-0.5 text-lg text-white">{now ? now.toLocaleTimeString('en-US', { timeZone: tz, hour: '2-digit', minute: '2-digit' }) : '--:--'}</p>
+          <p className="mono mt-0.5 text-lg text-white">{now ? now.toLocaleTimeString('en-US', { timeZone: tz, hour: '2-digit', minute: '2-digit' }) : off}</p>
         </div>
       ))}
     </div>
@@ -43,7 +43,7 @@ const F = ({ label, children, className = '' }) => <label className={`grid gap-2
 
 export default function Contact() {
   const [params] = useSearchParams();
-  const [state, submit] = useLead('contact', (f) => (f.call_utc ? { extra: { 'Call booked': f.call_local, 'Call time (Dhaka)': f.call_dhaka, 'Call time (UTC)': f.call_utc } } : {}));
+  const [state, submit] = useLead('contact', (f) => ({ extra: { ...(f.call_utc ? { 'Call booked': f.call_local, 'Call time (Dhaka)': f.call_dhaka, 'Call time (UTC)': f.call_utc } : {}), ...(f.nda ? { NDA: 'Wants an NDA before sharing details' } : {}) } }));
   const pre = params.get('service');
   const base = SERVICES.map((s) => s.title);
   const svc = pre && !base.includes(pre) ? [pre, ...base] : base;
@@ -112,6 +112,8 @@ export default function Contact() {
             </details>
             <div className="flex flex-wrap items-center justify-between gap-4 border-t pt-6 md:col-span-2">
               <p className="flex items-center gap-2 text-sm text-slate"><Icon className="fa-solid fa-bolt text-brand-500" /> We reply within 24 hours. Your details stay private.</p>
+              <HeardSelect className="md:col-span-2" />
+              <label className="nda-row md:col-span-2"><input type="checkbox" name="nda" value="yes" /> <span><span className="text-ink">Private idea? Send me an NDA first.</span> <span className="text-slate">We sign yours or ours before you share any details.</span></span></label>
               <Submit state={state}>Get a fixed price in 24 hours</Submit>
             </div>
             <div className="md:col-span-2"><FormError state={state} /></div>

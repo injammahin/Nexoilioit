@@ -146,3 +146,26 @@ function nx_notify(array $lead): void {
     }
   } catch (\Throwable $e) { nx_mail_status(false, 'error: ' . $e->getMessage()); }
 }
+
+/** "Email me this quote": the visitor's own copy of the estimate they built (sent only for quote forms). */
+function nx_send_quote(array $lead): void {
+  $est = $lead['estimate'] ?? null;
+  if (!is_array($est) || empty($est['low']) || !filter_var($lead['email'], FILTER_VALIDATE_EMAIL)) return;
+  $c = nx_smtp_config(); if (!$c) return;
+  $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
+  $money = fn($n) => '$' . number_format((float)$n);
+  $rows = '';
+  foreach ((array)($est['lines'] ?? []) as $l) if (is_array($l) && count($l) >= 2) $rows .= '<tr><td style="padding:10px 0;border-bottom:1px solid #eee;color:#333">' . $h($l[0]) . '</td><td style="padding:10px 0;border-bottom:1px solid #eee;text-align:right;color:#111">' . $money($l[1]) . '</td></tr>';
+  $weeks = is_array($est['weeks'] ?? null) ? $est['weeks'][0] . ' to ' . $est['weeks'][1] . ' weeks' : '';
+  $name = $lead['name'] ? ' ' . $h(explode(' ', $lead['name'])[0]) : '';
+  $html = '<div style="background:#f5f6fa;padding:24px;font-family:Arial,Helvetica,sans-serif"><div style="max-width:600px;margin:0 auto;background:#fff;border-radius:10px;overflow:hidden;border:1px solid #e8e6f0">'
+    . '<div style="padding:24px;background:linear-gradient(120deg,#2e0e6e,#6a3df0);color:#fff"><p style="margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.75">Your estimate from Nexolio IT</p><p style="margin:8px 0 0;font-size:22px">' . $h($est['service'] ?? $lead['service']) . '</p></div>'
+    . '<div style="padding:24px"><p style="margin:0 0 6px;color:#333">Hi' . $name . ', here is the estimate you built on nexolioit.com.</p>'
+    . '<p style="margin:16px 0 4px;font-size:30px;color:#111">' . $money($est['low']) . ' to ' . $money($est['high']) . '</p><p style="margin:0;color:#666">' . $h($weeks) . ' · fixed price after a free 30-minute call</p>'
+    . ($rows ? '<table style="width:100%;margin-top:20px;border-collapse:collapse;font-size:14px">' . $rows . '</table>' : '')
+    . '<p style="margin:22px 0 0;color:#333">Reply to this email or message us on WhatsApp and a senior engineer will send your exact fixed-price proposal within 24 hours.</p>'
+    . '<p style="margin:18px 0 0"><a href="https://wa.me/8801978675507" style="display:inline-block;padding:12px 20px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none">WhatsApp us</a> &nbsp; <a href="https://nexolioit.com/contact" style="display:inline-block;padding:12px 20px;border-radius:999px;background:#6a3df0;color:#fff;text-decoration:none">Get a fixed price in 24 hours</a></p>'
+    . '<p style="margin:22px 0 0;font-size:12px;color:#999">Estimate only; your final price is confirmed in writing. Nexolio IT · Mirpur 12, Pallabi, Dhaka, Bangladesh</p></div></div></div>';
+  $text = "Your estimate from Nexolio IT\n\n" . ($est['service'] ?? '') . ': ' . $money($est['low']) . ' to ' . $money($est['high']) . " ($weeks)\n\nReply to this email for your fixed-price proposal within 24 hours.\nhttps://nexolioit.com/contact";
+  nx_smtp_send($c, $lead['email'], 'Your estimate: ' . ($est['service'] ?? 'project') . ' ' . $money($est['low']) . ' to ' . $money($est['high']), $html, $text, $c['to'] ?? NX_NOTIFY_EMAIL);
+}

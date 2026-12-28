@@ -5,6 +5,11 @@ import WorldMap from '@/components/WorldMap';
 import Reviews from '@/components/Reviews';
 import Ribbons from '@/components/Ribbons';
 import bd3 from '@/assets/products/bd3schools.webp';
+import { Link } from 'react-router-dom';
+import Icon from '@/components/Icon';
+import { AuthorAvatar } from '@/components/Author';
+import { AUTHOR } from '@/data/growth';
+import { SITE } from '@/data/site';
 
 export default function Company() {
   return (
@@ -48,6 +53,20 @@ export default function Company() {
             <p className="eyebrow">Our mission</p>
             <h2 className="h2">Simplifying tech for the companies building what's next.</h2>
             <p className="lead mt-5">Great software shouldn't need a huge budget or a year-long roadmap. We combine product thinking, modern engineering and AI to deliver in weeks what used to take months.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section border-t" id="founder">
+        <div className="shell grid items-center gap-10 lg:grid-cols-[auto_1fr]">
+          <AuthorAvatar size="size-32" />
+          <div>
+            <p className="eyebrow">Founder</p>
+            <h2 className="h2">{AUTHOR.name}</h2>
+            <p className="mt-1 text-slate">{AUTHOR.role}</p>
+            <p className="lead mt-5 max-w-3xl">{AUTHOR.bio}</p>
+            <p className="mt-3 text-[15px] text-slate">Studio: {SITE.address}</p>
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm"><a href={AUTHOR.linkedin} target="_blank" rel="noopener" className="link-x"><Icon className="fa-brands fa-linkedin" /> LinkedIn</a><Link to={`/authors/${AUTHOR.slug}`} className="link-x">Articles by {AUTHOR.name} <Icon className="fa-solid fa-arrow-right arrow" /></Link></div>
           </div>
         </div>
       </section>

@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "website-emergency-help",
+    "sol": "website-development",
+    "project": null,
+    "related": ["website-takeover", "website-health-report"],
+    "title": "Website Down or Hacked? Emergency Help | Nexolio IT",
+    "description": "Website down, hacked or showing errors? Our senior team triages it within hours during working hours and fixes it from $199. Malware cleanup and restores.",
+    "eyebrow": "Emergency website help",
+    "h1": "Website down or hacked? Get help today.",
+    "lead": "Send us your website address and what you see, and a senior developer starts triage within hours during our working hours. We find the cause, fix it, and tell you in plain words what happened and how to stop it happening again.",
+    "price": "From $199",
+    "priceNote": "The $199 covers triage and a straightforward fix; if the damage is bigger, we give you a fixed price before doing more work.",
+    "cta": "Get emergency help",
+    "signs": [
+      ["Your site shows an error or a blank page", "A white screen, a 500 error or a database connection error usually means a failed update, a full server or broken code. These are often quick to fix once someone looks."],
+      ["Visitors are sent to strange websites", "Redirects to spam, gambling or fake shops are a common sign of malware. Every hour it stays up can hurt your search ranking and your reputation."],
+      ["Google or your browser shows a warning", "A red warning screen or a \"this site may be hacked\" note in search results means your site has been flagged. It needs cleaning before you can ask for a review."],
+      ["You are locked out of your own site", "If your password no longer works, admin users appeared that you did not create, or your host suspended the account, someone needs to recover access fast."]
+    ],
+    "includes": [
+      "Triage of the problem by a senior developer",
+      "A plain written note on the cause",
+      "Malware cleanup and removal of injected files",
+      "Restore from a clean backup where one exists",
+      "Password resets and locking of admin, hosting and database accounts",
+      "Removal of unknown admin users",
+      "Updates to the core, plugins and themes involved",
+      "Help requesting a Google review after cleanup"
+    ],
+    "steps": [
+      ["Tell us what is wrong", "Send your website address, what you see, and any access you have to hosting or the admin panel. A screenshot helps."],
+      ["Triage and price", "We check the site, find the likely cause and confirm the price. Simple fixes stay at $199; bigger jobs get a fixed quote first."],
+      ["Fix and lock down", "We clean or restore the site, change passwords, remove unknown users and close the gap that let the problem in."],
+      ["Report and next steps", "You get a short written note of what we found and did, plus an optional Care plan so it is watched from now on."]
+    ],
+    "body": [
+      "Our working hours are 10:00 to 22:00 Dhaka time, which is 04:00 to 16:00 UTC. During those hours a senior developer reads your message and starts triage within hours. If you write to us outside those hours, we reply the next morning Dhaka time. We would rather tell you this honestly than promise a round-the-clock service we do not run. For many owners in Europe, the Middle East, Asia and Australia, our hours cover most of the working day. For US owners, a message sent in the evening is usually picked up before your next morning.",
+      "When a site is hacked, cleaning the visible damage is only half the job. Attackers often leave hidden files, extra admin accounts or a changed setting that lets them back in a week later. So after we remove the malware or restore a clean backup, we change every password we can reach, remove users nobody recognizes, update the software that was exploited and check the server for leftover files. If there is no clean backup, we clean the existing files by hand, which takes longer, and we tell you the fixed price before we start.",
+      "Most emergencies happen to sites that nobody is looking after: plugins left out of date, no backups, and a developer who is no longer around. After the fix, you can choose our Care plan at $79 a month. It covers updates, daily backups and uptime monitoring, and if your site goes down, we start work within 4 hours during our working hours. There is no pressure to sign up. Many owners simply want the site working again today, and that is what this service is for. If you later want changes made each month as well, the Growth and Scale plans add hours of development work."
+    ],
+    "faqs": [
+      ["How fast will you respond?", "During our working hours, 10:00 to 22:00 Dhaka time (04:00 to 16:00 UTC), a senior developer starts triage within hours of your message. Outside those hours we reply the next morning Dhaka time. If you are already on one of our care plans, we start work on a site that is down within 4 hours during our working hours."],
+      ["What does the $199 cover?", "It covers triage and a straightforward fix, such as a failed update, a broken plugin, a full disk or a simple malware cleanup. If we find the problem is bigger, for example a heavily infected site with no backup, we stop and give you a fixed price before doing more work. You decide whether to go ahead."],
+      ["What access do you need from me?", "Ideally your hosting login, your website admin login, and access to your domain settings. If you do not have them, tell us who hosts your site and we will guide you through recovering access. We change every password once the fix is done and send you the new details securely, so you stay in control."],
+      ["Can you fix sites not built by you?", "Yes. Most of the sites we help in an emergency were built by someone else. We work with WordPress and other common CMS platforms, custom PHP and JavaScript sites, and standard hosting setups. If your site uses a platform we cannot safely work on, we tell you during triage and you pay nothing for the fix."],
+      ["Will this happen again?", "We close the gap that let the problem in, but no site is safe forever if nobody updates it. The best protection is regular updates, daily backups and monitoring. That is what our Care plan at $79 a month covers. It is optional, and you can also keep the site yourself with the notes we give you."]
+    ],
+    "keywords": ["website down help", "hacked website repair", "malware removal website", "emergency website fix", "website restore from backup", "WordPress hacked help", "site down emergency developer"]
+  },
+  {
+    "slug": "website-takeover",
+    "sol": "website-development",
+    "project": null,
+    "related": ["website-emergency-help", "website-health-report"],
+    "title": "Developer Disappeared? We Take Over Your Website",
+    "description": "Your developer stopped replying? We take over your website, recover access, secure it and maintain it from $79 a month, with daily backups and monitoring.",
+    "eyebrow": "Website takeover",
+    "h1": "We take over your website, secure it and maintain it, from $79 a month.",
+    "lead": "If your developer has stopped replying, your website does not have to be at risk. We recover access, check what you have, lock it down and then look after it every month on a simple care plan.",
+    "price": "From $79/month",
+    "priceNote": "The Care plan is $79 a month; if recovering access or fixing urgent problems takes extra work, we quote it as a fixed price first.",
+    "cta": "Start a takeover",
+    "signs": [
+      ["Your developer has gone quiet", "Emails and messages go unanswered for weeks, and you have no one to call if something breaks."],
+      ["You do not know where your site lives", "You are not sure who hosts the site, who owns the domain, or which accounts hold the passwords."],
+      ["Updates have not been done in months", "Your admin panel shows many pending updates, or the site still runs on old software versions."],
+      ["Small changes have become impossible", "You need to change a price, a phone number or a page, and there is nobody to do it."]
+    ],
+    "includes": [
+      "Recovery of hosting, domain and admin access",
+      "An inventory of accounts, plugins and services your site uses",
+      "Transfer of accounts into your name where possible",
+      "A security check and cleanup of unknown users",
+      "Core, plugin and theme updates",
+      "Daily backups and uptime monitoring",
+      "A short written handover note you keep",
+      "Ongoing maintenance on your chosen care plan"
+    ],
+    "steps": [
+      ["Tell us what you have", "Share your website address and any logins, emails or invoices you have from the old developer. Even partial information helps."],
+      ["Recover and inventory", "We work with your host and domain registrar to get access back in your name, then list everything the site depends on."],
+      ["Secure and update", "We remove unknown users, change passwords, update software and set up daily backups and monitoring."],
+      ["Look after it monthly", "Your site moves onto a care plan. You get updates, backups and a team that answers when you need a change."]
+    ],
+    "body": [
+      "Developers disappear for ordinary reasons: they change jobs, get too busy, or close their business. The problem is that they often hold the only logins to your hosting, domain or admin panel. The first thing we do is find out what exists and who owns it. Your hosting company and domain registrar can usually return access to the legal owner of the account or the business, and we guide you through those requests. Once access is back, we move accounts into your name where possible, so you are never in this position again. You own the site, and you should hold the keys.",
+      "Next we check the site itself. Abandoned sites are often months or years behind on updates, which is the most common way sites get hacked. Before changing anything, we confirm that a working backup exists. We list every plugin, theme and outside service, remove users nobody recognizes, update what is safe to update, and test the main pages and forms afterward. If an update would break something, we tell you and suggest a fix with a fixed price. You get a short written note of what we found, which is useful even if you later move to another team.",
+      "After the takeover, your site moves onto a care plan. Care is $79 a month and covers updates, daily backups and uptime monitoring, with a reply within 2 business days. Growth is $249 a month and adds 8 hours of changes with next business day replies. Scale is $549 a month and adds 20 hours of changes with same-day priority. On any plan, if your site goes down, we start work within 4 hours during our working hours, 10:00 to 22:00 Dhaka time. You can move between plans whenever your needs change."
+    ],
+    "faqs": [
+      ["What if I have no logins at all?", "That is common. Your hosting company and domain registrar can usually restore access to the account owner after checking your identity, for example with a business registration, an invoice or the card used to pay. We tell you exactly what to ask for and help with the requests. If recovery takes extra work, we quote it as a fixed price."],
+      ["Will you rebuild my website?", "Not unless you want us to. A takeover keeps your existing site running and makes it safe. If the site is very old or built in a way that is hard to maintain, we will say so in our handover note and give you a fixed quote for a rebuild. Many sites only need updates and care, and that is what we recommend when it is true."],
+      ["Which care plan should I choose?", "Choose Care at $79 a month if you mainly need updates, backups and monitoring. Choose Growth at $249 a month if you make regular changes, since it includes 8 hours of work each month. Choose Scale at $549 a month if the site is central to your sales and you want 20 hours and same-day priority. You can change plans later."],
+      ["Do I need to sign a long contract?", "Our care plans are monthly. You can move between plans as your needs change. If you decide to leave, we hand over your access details and the notes we have made, because you own the site and its code. We would rather keep clients because the work is good than because a contract says they must stay."],
+      ["What kinds of sites can you take over?", "We work with WordPress and other common CMS platforms, custom websites built in PHP or JavaScript, and online stores on standard platforms. During the first check, if we find your site depends on something we cannot support well, we tell you before you pay for a care plan, and we suggest what to do next."]
+    ],
+    "keywords": ["website takeover", "developer disappeared website", "website maintenance plan", "take over my website", "recover website access", "website care plan", "abandoned website help"]
+  },
+  {
+    "slug": "website-health-report",
+    "sol": "website-development",
+    "project": null,
+    "related": ["website-takeover", "website-emergency-help"],
+    "title": "Yearly Website Health Report: Speed, Security, SEO",
+    "description": "A $149 yearly check of your website's speed, security and SEO by a senior developer, with a written report, priorities and a fixed-price repair quote.",
+    "eyebrow": "Website health check",
+    "h1": "A yearly website health report for speed, security and SEO",
+    "lead": "Once a year, a senior developer checks your website the way a buyer, a search engine and an attacker would see it. You get a written report with what matters most, what can wait, and a fixed price for any repairs you want us to do.",
+    "price": "$149",
+    "priceNote": "One fixed price for the check and written report; repairs are optional and quoted separately as a fixed price.",
+    "cta": "Order a health report",
+    "signs": [
+      ["Your site feels slow on phones", "Pages take several seconds to show, or images load late. Slow pages lose visitors and can hold back your search ranking."],
+      ["Fewer enquiries than before", "Traffic or leads have dropped and you are not sure if the cause is the site, search changes or something broken."],
+      ["Nobody has checked it in a year", "The site works, but no one has looked at updates, backups, forms or search settings for a long time."],
+      ["You are planning a redesign", "Before spending on a new site, you want to know whether the current one only needs repairs."]
+    ],
+    "includes": [
+      "Page speed test on mobile and desktop for key pages",
+      "Security check of software versions, users and common weak points",
+      "Technical SEO review of titles, descriptions, indexing and sitemaps",
+      "Check of contact forms, links and key user journeys",
+      "Backup and SSL certificate review",
+      "A written report in plain language",
+      "Issues ranked by priority: fix now, fix soon, can wait",
+      "A fixed-price quote for the repairs"
+    ],
+    "steps": [
+      ["Order the report", "Send us your website address and tell us which pages matter most to your business. Admin access is helpful but not required."],
+      ["We run the checks", "A senior developer tests speed, security, SEO and key journeys such as your contact or checkout forms."],
+      ["You get the report", "A written report explains each issue, why it matters and how urgent it is, without jargon."],
+      ["Repairs if you want them", "We include a fixed-price quote for the repairs. You can hire us, use your own developer, or do nothing."]
+    ],
+    "body": [
+      "Most websites do not fail all at once. They slowly get slower as images and plugins pile up, fall behind on security updates, and lose search visibility because of small technical problems nobody notices. A yearly check catches these early, when they are cheap to fix. We test your most important pages on mobile and desktop, look at the software versions and user accounts behind the site, review how search engines see your pages, and walk through the journeys that bring you money, such as a contact form, a booking form or a checkout.",
+      "The report is written for the owner, not for developers. Each issue says what we found, why it matters to your business, and how urgent it is. We sort everything into three groups: fix now, fix soon, and can wait. That way you can spend money where it makes a difference and ignore the rest. If something is fine, we say so. We do not pad the report with minor warnings from automated tools just to make it look longer, and we do not invent problems to sell repair work.",
+      "With the report you get a fixed-price quote for the repairs we recommend. You are free to use it however you like. You can hire us to do the work, pass the report to your own developer, or handle the simple items yourself. If you hire us, we follow our usual payment terms for larger jobs. If you would rather not think about it again for a year, you can also move your site onto a care plan from $79 a month, which covers updates, daily backups and uptime monitoring."
+    ],
+    "faqs": [
+      ["What is included for $149?", "A senior developer checks your site's speed on mobile and desktop, its security basics, its technical SEO, its forms and key journeys, and its backups and SSL certificate. You get a written report with issues ranked by priority and a fixed-price repair quote. The $149 is the full price of the report; repairs are separate and optional."],
+      ["Do you need access to my website?", "Not for most of the checks, since speed, SEO and many security issues can be tested from outside. Admin or hosting access lets us also check software versions, user accounts and backups, which makes the report more complete. If you give us access, we only look and do not change anything without your approval."],
+      ["Is this just an automated tool report?", "No. We use standard testing tools, but a senior developer reads the results, checks them by hand and removes warnings that do not matter for your site. The report explains each real issue in plain language and ranks it by importance, which automated tools cannot do well for your specific business."],
+      ["Do I have to use you for the repairs?", "No. The quote is there if you want it. Many owners pass the report to their own developer or fix the simple items themselves. If you do hire us, the repairs have a fixed price agreed before we start, so the cost will not change unless you ask for extra work."],
+      ["Why once a year?", "A year is a sensible interval for most business websites. It is long enough that real changes happen, such as new software versions or search updates, and short enough to catch problems before they become expensive. If your site changes often or brings in most of your sales, a care plan with ongoing monitoring may suit you better."]
+    ],
+    "keywords": ["website health check", "website audit", "website speed test report", "website security check", "SEO audit small business", "yearly website review", "website repair quote"]
+  },
+  {
+    "slug": "school-website-before-admissions",
+    "sol": "website-development",
+    "project": "flexible-learning",
+    "related": ["student-fee-collection-system", "website-health-report"],
+    "title": "Get Your School Website Ready Before Admissions",
+    "description": "Get your school website ready before admissions open: admissions form, programs, fees and tour booking, with an agreed go-live date. From $1,199.",
+    "eyebrow": "School websites",
+    "h1": "Get your school website ready before admissions open",
+    "lead": "Parents decide where to apply in the weeks before admissions open, and your website is often the first thing they check. We agree a go-live date with you up front and build a clear school website with programs, fees, an admissions form and tour booking in time.",
+    "price": "From $1,199",
+    "priceNote": "The base price covers a 5-page website in about 2 weeks; extra pages are $100 each, and tour booking or online payments are priced as add-ons.",
+    "cta": "Plan my launch date",
+    "signs": [
+      ["Admissions open in a few weeks", "You have a fixed date coming and the current site is outdated, unclear or missing key information for parents."],
+      ["Parents keep asking the same questions", "Your office answers calls about fees, age groups and how to apply that a good website could answer."],
+      ["Applications come in on paper or by phone", "There is no online admissions form, so details get lost and follow-up takes longer than it should."],
+      ["Tours are hard to schedule", "Booking a school visit takes several messages back and forth instead of picking a time online."]
+    ],
+    "includes": [
+      "An agreed go-live date in writing before we start",
+      "Home, programs, fees, admissions and contact pages",
+      "An online admissions or enquiry form sent to your email",
+      "Tour or visit booking (add-on)",
+      "Mobile-friendly design that loads fast",
+      "Technical SEO basics for local searches",
+      "Content management so your staff can update pages",
+      "Launch support and a short training session"
+    ],
+    "steps": [
+      ["Agree the date", "Tell us when admissions open. We plan backward from that date and confirm in writing when the site goes live."],
+      ["Gather content", "We give you a simple checklist for programs, fees, photos and policies, and help write the pages parents read most."],
+      ["Design and build", "We build the pages, the admissions form and tour booking, then share a preview for your feedback."],
+      ["Launch before admissions", "We go live on the agreed date, test the forms with you and show your staff how to update content."]
+    ],
+    "body": [
+      "A school website has one main job in admissions season: help a parent decide to apply or visit. That means the information they look for must be easy to find on a phone. What age groups or grades do you teach? What does it cost? What are the hours? How do I apply, and can I visit first? We structure the site around those questions, with a clear programs page, a fees page, an admissions page with a simple form, and a way to book a tour. We have built this kind of site before, including Flexible Learning, a childcare website with programs, tuition and tour scheduling, and Ascent Training Center, an enrollment-driven site for a training school.",
+      "The deadline is the part that matters most, so we agree it before we start. You tell us when admissions open, and we plan the work backward from that date, allowing time for your feedback and for testing the forms. The base website usually takes about 2 weeks once we have your content. The most common cause of delay is waiting for text and photos, so we send a short checklist on day one and help write the pages if you prefer. If your date is very tight, we tell you honestly what can be ready in time.",
+      "Pricing starts at $1,199 for a 5-page website, with extra pages at $100 each. Tour booking is an add-on at $900, and online payments for application fees are $650. You pay 30% to start, 40% midway and 30% at launch, and you own all of the code. After launch, your staff can update fees, dates and news themselves. If you also need to collect tuition online with invoices and reminders, see our student fee collection system. We can also send each application to the right staff member and keep a copy in an admin list, so no family is missed during a busy admissions week."
+    ],
+    "faqs": [
+      ["How soon can the website be ready?", "A 5-page school website usually takes about 2 weeks once we have your content. Add-ons such as tour booking add time. Tell us when admissions open and we will confirm a go-live date in writing before we start. If the date is too tight for everything you want, we suggest what to launch first and what to add after."],
+      ["What do you need from us?", "Your program details, age groups or grades, fees, school hours, admissions steps, photos and contact details. We send a checklist on day one. If you do not have the text ready, we can help write the pages based on a short call with you. Good photos of your rooms and outdoor areas help parents more than stock images."],
+      ["Can parents book a school tour online?", "Yes. Tour and visit booking is an add-on at $900. Parents pick an available time, enter their details and get a confirmation, and your staff see bookings in one place. You control which days and times are available, so tours fit around your school schedule instead of filling your phone line."],
+      ["Can our staff update the website?", "Yes. We set up content management so your staff can change fees, dates, news and photos without a developer. We give a short training session at launch. If you prefer us to handle changes, our Growth care plan at $249 a month includes 8 hours of changes each month."],
+      ["How do payments work?", "You pay 30% when we start, 40% midway when you approve the design and main pages, and 30% at launch. The price is fixed and agreed before we begin, based on the pages and add-ons you choose. You own all of the code and content once the project is paid."]
+    ],
+    "keywords": ["school website design", "school admissions website", "preschool website", "childcare website with tour booking", "school website before admissions", "school enrollment form online", "education website developer"]
+  },
+  {
+    "slug": "student-fee-collection-system",
+    "sol": "web-application-development",
+    "project": "vuy",
+    "related": ["school-website-before-admissions", "hire-developers-monthly"],
+    "title": "Student Fee Collection System for Schools | Nexolio IT",
+    "description": "A student fee collection system with online invoices, reminders, part payments, receipts and a parent portal. Stripe, bKash and more. From $3,999.",
+    "eyebrow": "School fee software",
+    "h1": "A student fee collection system that chases fees for you",
+    "lead": "Send fee invoices online, remind parents automatically, accept part payments and issue receipts without paperwork. Parents see what they owe and pay in a simple portal, and your office sees who has paid at a glance.",
+    "price": "From $3,999",
+    "priceNote": "The base price covers a web application with 8 screens in about 5 weeks; extra screens and integrations are quoted before we start.",
+    "cta": "Get a fixed quote",
+    "signs": [
+      ["Fee follow-up takes hours every month", "Staff call or message parents one by one and track payments in a spreadsheet or a paper register."],
+      ["Parents ask for receipts again and again", "Lost receipts and questions about past payments take up office time."],
+      ["Part payments are hard to track", "Families pay in installments and it is easy to lose track of what is still due."],
+      ["Parents want to pay online", "Families ask to pay by card or mobile wallet instead of cash or bank transfer."]
+    ],
+    "includes": [
+      "Student and class records with fee plans",
+      "Online fee invoices by term, month or custom schedule",
+      "Automatic email, SMS or WhatsApp reminders",
+      "Part payments and installment tracking",
+      "Instant digital receipts",
+      "Payments through Stripe, bKash or other local gateways",
+      "A parent portal to view and pay fees",
+      "Admin reports on paid, due and overdue fees"
+    ],
+    "steps": [
+      ["Map your fee rules", "We go through your fee types, schedules, discounts, late fees and how families pay today."],
+      ["Fixed quote and plan", "You get a fixed price in 24 hours with the screens, gateways and timeline written down."],
+      ["Build and test", "We build the admin side and parent portal, connect your payment gateway and test with real fee cases."],
+      ["Import and launch", "We import your students and balances, train your office staff and go live at the start of a fee period."]
+    ],
+    "body": [
+      "Most schools do not need a large school management system to fix fee collection. They need one tool that does a daily job well: send the right invoice to the right family, remind them before and after the due date, take payment online, record part payments correctly and issue a receipt straight away. That is what this system does. Your office creates fee plans by class or student, the system generates invoices on schedule, and reminders go out by email, SMS or WhatsApp. Staff stop chasing and start checking a single list of who still owes what.",
+      "Parents get a simple portal where they see each child's invoices, what is paid, what is due and their past receipts. They can pay in full or in parts if your school allows it, using card payments through Stripe or local options such as bKash and other gateways, depending on your country. Each payment updates the balance immediately, so office staff never need to match bank transfers by hand. We have built education platforms before, including Virtual University of Yahweh, a complete online school where admins, teachers, staff, students and parents each have their own view.",
+      "The system starts from $3,999 for a web application with 8 screens, which usually takes about 5 weeks. Common additions include extra roles and permissions, accounting exports, multi-language screens and a mobile app for parents. Each one has a clear price, and we give you a fixed quote within 24 hours of understanding your fee rules. You pay 30% to start, 40% midway and 30% at launch. You own all of the code, and you can keep it running with one of our care plans or with your own team."
+    ],
+    "faqs": [
+      ["Which payment methods can parents use?", "We connect card payments through Stripe where it is available, and local gateways such as bKash and other mobile wallets or bank gateways used in your country. The choice depends on what your school can open a merchant account for. We help you pick and set up the gateway, and you receive payments directly into your own account."],
+      ["Can parents pay in installments?", "Yes. You decide whether a fee can be paid in parts, the minimum amount, and the due dates. The system records each part payment, updates the balance and issues a receipt for every amount paid. Reminders only go to families with an amount still due, so parents who are up to date are not bothered."],
+      ["Can you import our current records?", "Yes. We import students, classes, fee plans and opening balances from your spreadsheets or current software. We check the totals with your office before launch, so balances match what parents expect. Data migration from complex systems may be priced separately, and we include it in the fixed quote if needed."],
+      ["Do we need a full school management system?", "Not necessarily. This system focuses on fees, which is often the most time-consuming daily task. If you later want attendance, exams or a learning platform, we can add modules or build a wider system. Starting with one clear problem keeps the cost lower and gets your office results sooner."],
+      ["How long does it take and what does it cost?", "A base system starts from $3,999 with 8 screens and usually takes about 5 weeks. Extra screens are $200 each, and features like roles, notifications or integrations are priced as add-ons. We give you a fixed price within 24 hours. Payment is 30% at the start, 40% midway and 30% at launch."]
+    ],
+    "keywords": ["student fee collection system", "school fee management software", "online school fee payment", "school fee reminders", "bKash school fee payment", "parent portal fee payment", "tuition invoice software"]
+  },
+  {
+    "slug": "carpet-quote-calculator",
+    "sol": "ecommerce-development",
+    "project": "mega-carpets",
+    "related": ["hire-developers-monthly", "website-health-report"],
+    "title": "Carpet and Flooring Quote Calculator for Stores",
+    "description": "A carpet and flooring quote calculator for your website: room sizes to an instant price, measure booking and lead capture to your team. From $1,599.",
+    "eyebrow": "Flooring quote tool",
+    "h1": "A carpet quote calculator that turns room sizes into leads",
+    "lead": "Shoppers enter their room sizes, pick a product and see a price range straight away. They can then book an in-home measure, and your team gets a lead with every detail needed to call back.",
+    "price": "From $1,599",
+    "priceNote": "The base price covers an online store setup in about 3 weeks; the calculator logic and integrations are confirmed in a fixed quote.",
+    "cta": "Get a fixed quote",
+    "signs": [
+      ["Staff spend hours on rough quotes", "Customers call or message just to ask what a room will cost, and most never buy."],
+      ["Your website only shows a phone number", "Visitors who want a price at 9 pm leave and check a competitor who shows one."],
+      ["Measure bookings happen by phone tag", "Booking a measure takes several calls instead of the customer choosing a time online."],
+      ["Leads arrive missing details", "Enquiries come without room sizes, products or addresses, so every one needs a follow-up call."]
+    ],
+    "includes": [
+      "A room-by-room size calculator with area and waste allowance",
+      "Product, underlay and installation pricing rules you control",
+      "An instant price range shown to the customer",
+      "In-home measure booking with available time slots",
+      "Lead capture with rooms, products and contact details",
+      "Email or WhatsApp alerts to your sales team",
+      "An admin screen to update prices and products",
+      "A product catalog with ranges and categories"
+    ],
+    "steps": [
+      ["Share your pricing rules", "Tell us how you price today: per square meter or foot, underlay, fitting, minimum charges and waste."],
+      ["Fixed quote", "We send a fixed price within 24 hours with the calculator screens, booking and integrations listed."],
+      ["Build and test", "We build the calculator into your site and test it against real quotes your team has given."],
+      ["Launch and adjust", "We go live, check the first leads with you and adjust the rules if prices need tuning."]
+    ],
+    "body": [
+      "Flooring is hard to sell online because the price depends on the room. Most customers do not want a precise quote at first. They want to know if a carpet will cost roughly $800 or $3,000 before they spend time on a visit. A quote calculator answers that question on your website. The customer adds each room, enters the length and width, chooses a product and sees a price range that includes underlay and fitting if you want. Your rules handle the details, such as waste allowance, roll widths, minimum charges and installation rates.",
+      "The calculator works best as the first step to a sale, not as a replacement for your measure. After seeing a price, the customer can book an in-home measure at a time that suits them, and your team receives the lead with their rooms, chosen products, address and contact details already filled in. That means fewer calls that go nowhere and better calls with people who are ready to buy. We have built a flooring store before: Mega Carpets in Melbourne, a storefront with product ranges, in-home measure booking and a shoppable catalog.",
+      "Pricing starts from $1,599 for an online store setup, which usually takes about 3 weeks. Booking and scheduling is an add-on at $900, and email, SMS or WhatsApp alerts are $500. If you already have a website, we can add the calculator to it, and we quote that separately. Every project has a fixed price agreed in advance, with 30% to start, 40% midway and 30% at launch. You control the prices from an admin screen, so you can change them without calling us. We can also connect leads to the CRM or email tool you already use, and we include that in the quote."
+    ],
+    "faqs": [
+      ["Will customers see an exact price?", "That is your choice. Most stores show a price range, because the final cost depends on the measure, the subfloor and stairs. The calculator uses your own rules for product prices, underlay, fitting, waste and minimum charges, so the range is realistic. The final price is confirmed after your measure, as it is today."],
+      ["Can it handle different units and products?", "Yes. The calculator can work in square meters or square feet, and in roll widths for carpet or box sizes for hard flooring such as laminate, vinyl or timber. Each product can have its own price, underlay options and fitting rate. You update prices from an admin screen without needing a developer."],
+      ["Can you add it to our existing website?", "Usually, yes. If your site runs on a common platform, we can build the calculator as a page or widget on it. If the current site is hard to extend, we may suggest a new store instead. We check your site first and include the right approach in a fixed quote within 24 hours."],
+      ["How do leads reach our team?", "Each completed quote or measure booking creates a lead with the customer's rooms, sizes, products, address and contact details. Your team receives it by email, and optionally by SMS or WhatsApp. Leads are also stored in an admin screen, so nothing is lost if an email is missed."],
+      ["What does it cost?", "Pricing starts from $1,599 for an online store setup in about 3 weeks. Measure booking is an add-on at $900, and email, SMS or WhatsApp alerts are $500. Adding a calculator to an existing site is quoted separately. Payments are 30% at the start, 40% midway and 30% at launch."]
+    ],
+    "keywords": ["carpet quote calculator", "flooring price calculator", "carpet cost calculator for website", "flooring store website", "in-home measure booking", "flooring lead generation", "carpet store ecommerce"]
+  },
+  {
+    "slug": "hire-developers-monthly",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": ["agency-white-label-partners", "referral-program"],
+    "title": "Hire Developers Monthly from $1,600 | Nexolio IT",
+    "description": "Hire senior developers, designers, QA and project managers by the month from Dhaka. Clear monthly prices, US, UK and Australia overlap, weekly reports.",
+    "eyebrow": "Monthly developers",
+    "h1": "Hire senior developers by the month, at a clear monthly price",
+    "lead": "Add a full-stack developer, tech lead, AI engineer, designer, QA tester or project manager to your team for a fixed monthly price. You work with them directly, get a weekly report, and can stop or change after any month.",
+    "price": "From $1,600/month",
+    "priceNote": "Prices are per person per month for full-time work; small tasks without a monthly commitment are $29 an hour.",
+    "cta": "Hire a developer",
+    "signs": [
+      ["Your backlog keeps growing", "You have more work than your team can ship, but hiring locally takes months and costs far more."],
+      ["You need a skill for a few months", "A project needs an AI engineer, a designer or QA for a period, not a permanent hire."],
+      ["Freelancers have been unreliable", "Past freelancers missed deadlines, disappeared or worked without anyone checking quality."],
+      ["You want predictable costs", "Hourly billing makes budgeting hard, and you would rather pay one known amount each month."]
+    ],
+    "includes": [
+      "A dedicated developer working full time on your work",
+      "Senior review of code and decisions within our team",
+      "Daily overlap with your working hours",
+      "A weekly written report of work done and next steps",
+      "Work in your tools: GitHub, Jira, Slack or similar",
+      "Full ownership of all code and work produced",
+      "A developer swap at no cost if the fit is wrong",
+      "Minimum one month, then month to month"
+    ],
+    "steps": [
+      ["Tell us what you need", "Describe the role, your tech stack, your time zone and when you want to start."],
+      ["Meet the developer", "We suggest a developer from our team and you speak with them before deciding."],
+      ["Start the first month", "They join your tools and standups and start on real tasks from the first week."],
+      ["Review monthly", "Each month you continue, change the role, add people or stop, with no long contract."]
+    ],
+    "table": [
+      ["Full-stack developer", "$2,200", "React, Next.js, Node.js, PHP or Laravel, REST APIs, SQL databases"],
+      ["Senior developer / tech lead", "$3,400", "Architecture, code review, cloud setup, performance, mentoring your team"],
+      ["AI engineer", "$3,900", "LLM features, RAG search, AI agents, automation workflows, API integrations"],
+      ["UI/UX designer", "$1,900", "Figma, user flows, wireframes, design systems, web and mobile interfaces"],
+      ["QA engineer", "$1,600", "Manual and automated testing, test plans, regression testing, bug reports"],
+      ["Project manager", "$1,800", "Planning, sprints, estimates, client communication, weekly reporting"]
+    ],
+    "body": [
+      "Our team works from Dhaka, from 10:00 to 22:00 Dhaka time, which is 04:00 to 16:00 UTC. That gives useful overlap with most clients. For the UK, it covers the whole morning and early afternoon. For Australia, our day overlaps with your afternoon and evening on the east coast. For the US, the overlap is the early morning on the East Coast, so most teams agree a daily call at the start of their day and leave clear tasks for the developer to finish before the next morning. We set the meeting times together in the first week.",
+      "Each developer works full time on your work, in your own tools, and joins your standups or calls. They are part of our senior team, so their code is reviewed internally and they can ask colleagues for help when a problem is outside their main skill. Every week you get a short written report: what was done, what is in progress, any blockers and the plan for the next week. You own all code and work produced. The minimum is one month, after which you continue month to month, add people or stop.",
+      "Sometimes a developer is simply not the right fit for a team, even when the skills match. If that happens, tell us and we swap the developer at no cost, with a handover to the new person so you do not lose work. If you only have small tasks, such as a bug fix or a minor change, you do not need a monthly developer: we bill small tasks at $29 an hour. For a defined project with a fixed scope, a fixed-price quote is often better value, and we send one within 24 hours."
+    ],
+    "faqs": [
+      ["What is the minimum commitment?", "One month. After the first month you continue month to month, and you can add people, change roles or stop. We ask for notice before the next month starts so we can plan the developer's time. There is no long contract and no setup fee. Prices are per person for full-time work."],
+      ["Which hours will the developer work?", "Our hours are 10:00 to 22:00 Dhaka time, which is 04:00 to 16:00 UTC. That covers most of the UK working morning and the Australian afternoon. For US clients, we usually agree a daily call early in your morning. We agree meeting times and response expectations with you in the first week."],
+      ["What if the developer is not a good fit?", "Tell us. We swap the developer at no cost and arrange a handover so the new person picks up where the last one stopped. We would rather fix a poor fit early than have you pay for a month that does not work. You also meet the suggested developer before starting, which helps avoid mismatches."],
+      ["Who owns the code?", "You do. All code, designs and documents produced during the engagement belong to you. The developer works in your repositories and tools wherever possible, so you have access to everything at all times. If you stop, there is nothing to transfer because the work already lives in your accounts."],
+      ["Can I hire for just a few hours?", "Yes. For small tasks such as a bug fix, a content change or a small feature, we bill $29 an hour with no monthly commitment. For larger work with a clear scope, we often recommend a fixed-price project instead, and we send a quote within 24 hours. Monthly hiring suits ongoing work with changing priorities."]
+    ],
+    "keywords": ["hire developers monthly", "dedicated developer Bangladesh", "hire full stack developer", "hire AI engineer", "offshore development team", "remote developer monthly price", "staff augmentation Dhaka"]
+  },
+  {
+    "slug": "agency-white-label-partners",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": ["hire-developers-monthly", "referral-program"],
+    "title": "White-Label Web Development for Agencies | Nexolio IT",
+    "description": "White-label web and software development for agencies: NDA as standard, your branding, no client contact unless you want it and partner pricing on request.",
+    "eyebrow": "Agency partners",
+    "h1": "White-label development for agencies that want a reliable build team",
+    "lead": "We build websites, web apps and software under your brand, so you can say yes to more projects without hiring. Your clients stay yours, and we stay in the background unless you ask us to join a call.",
+    "price": "Partner pricing",
+    "priceNote": "Partner pricing on request, typically below our public prices, with fixed quotes for each project.",
+    "cta": "Become a partner",
+    "signs": [
+      ["You turn down work you could sell", "Clients ask for builds your team does not have the time or skills to deliver."],
+      ["Your developers are fully booked", "Projects wait for capacity, and deadlines slip during busy months."],
+      ["Freelancers have let you down", "Past contractors missed deadlines or delivered work you had to fix before showing a client."],
+      ["You need skills you do not have in-house", "Clients want web apps, AI features or integrations beyond what your team usually builds."]
+    ],
+    "includes": [
+      "An NDA signed as standard before any project details are shared",
+      "Work delivered under your brand, with no Nexolio IT credits",
+      "No contact with your clients unless you want it",
+      "A dedicated Slack channel for each partner",
+      "Replies within one business day",
+      "Fixed quotes per project within 24 hours",
+      "Staging links and handover notes you can share as your own",
+      "Code and assets owned by you or your client"
+    ],
+    "steps": [
+      ["Talk to us", "Tell us about your agency, the work you sell and where you need help. We sign an NDA before you share client details."],
+      ["Send a brief", "Share a project brief or designs. We send a fixed quote within 24 hours with scope and timeline."],
+      ["We build, you manage", "We work in a dedicated Slack channel and share progress you can pass to your client under your brand."],
+      ["Deliver and support", "We hand over the work and stay available for fixes, changes and ongoing care if you want it."]
+    ],
+    "body": [
+      "White-label work only works if the agency stays in control. That is why we sign an NDA as standard before you share anything about your clients, and why we never contact your clients unless you ask us to. Work is delivered under your brand, with no credits, footers or links to us. Staging sites, documents and handover notes are written so you can share them as your own. If a client call needs a technical person, we can join as part of your team, using whatever introduction you prefer. Your client sees only your agency.",
+      "Each partner gets a dedicated Slack channel, so you talk to the people doing the work rather than a sales inbox. We reply within one business day, and our working hours are 10:00 to 22:00 Dhaka time, which is 04:00 to 16:00 UTC. For UK and European agencies that means most of your day, and for US agencies work often moves forward overnight. Each project has a fixed quote agreed in advance, so you can price your client with a clear margin and no surprise invoices at the end. We also flag risks early, so you never hear bad news on the day of a deadline.",
+      "We take on the kinds of projects agencies are often asked for but cannot always staff: business websites, WordPress and CMS builds, online stores, landing pages, web applications, SaaS products and AI features such as chatbots and automation. If you prefer a steady arrangement over project quotes, we can also place a dedicated developer with your agency by the month. Partner pricing is available on request and is typically below our public prices. All code and assets belong to you or your client once the project is paid. If a request is outside what we do well, we say so before quoting."
+    ],
+    "faqs": [
+      ["Will our clients know you exist?", "Only if you want them to. We sign an NDA as standard, deliver everything under your brand and do not contact your clients unless you ask. There are no credits or links to us in the work. If you want us on a client call, we can join as part of your team, introduced however you prefer."],
+      ["What does partner pricing look like?", "Partner pricing is available on request and is typically below our public prices, so you have room for your own margin. Each project still gets a fixed quote within 24 hours based on the brief, and the price does not change unless the scope changes. Larger or ongoing volumes can be discussed as part of the partnership."],
+      ["How do we communicate during a project?", "Each partner gets a dedicated Slack channel with the people working on your projects. We reply within one business day, and usually much faster during our working hours of 10:00 to 22:00 Dhaka time. You also get progress updates and staging links you can forward to your client."],
+      ["What kinds of projects can you take?", "Business websites, WordPress and CMS builds, online stores, landing pages, web applications, SaaS products and AI features such as chatbots and workflow automation. If you send work from your own designs, we build to them closely. If a project is outside what we do well, we tell you before quoting."],
+      ["How do payments work for partners?", "For fixed-price projects, the standard terms are 30% to start, 40% midway and 30% at launch. That lets you align our payments with your own client billing. For ongoing work, you can also hire a dedicated developer by the month. We discuss terms for larger partnerships directly."]
+    ],
+    "keywords": ["white label web development", "white label development agency", "agency development partner", "outsource web development for agencies", "white label WordPress development", "white label software development", "agency subcontractor developers"]
+  },
+  {
+    "slug": "referral-program",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": ["agency-white-label-partners", "hire-developers-monthly"],
+    "title": "Referral Program: Earn 10% of the First Project",
+    "description": "Refer a client to Nexolio IT and earn 10% of their first project's value, paid after the client's final payment. Simple rules for clients and freelancers.",
+    "eyebrow": "Referral program",
+    "h1": "Refer a client and earn 10% of their first project",
+    "lead": "If you know a business that needs a website, app or software, introduce them to us. When their first project is fully paid, we pay you 10% of its value.",
+    "price": "10% reward",
+    "priceNote": "You receive 10% of the first project's value, paid after the referred client makes their final payment.",
+    "cta": "Refer a client",
+    "signs": [
+      ["You are a past client", "You know how we work and someone has asked you who built your website or software."],
+      ["You are a freelancer with too much work", "A client needs something outside your skills or schedule and you want to send them somewhere reliable."],
+      ["You hear about projects often", "Through your work or network, people ask you for developer recommendations."],
+      ["You want a simple arrangement", "You would rather make an introduction and get paid than manage a project yourself."]
+    ],
+    "includes": [
+      "10% of the referred client's first project value",
+      "Payment after the client's final project payment",
+      "A simple form to submit a referral",
+      "Confirmation by email when we receive it",
+      "Updates when the client signs and when the project is paid",
+      "Respectful handling of the people you introduce",
+      "No limit on the number of referrals"
+    ],
+    "steps": [
+      ["Submit a referral", "Fill in the form with your details and the business you are introducing, or ask them to mention your name."],
+      ["We talk to the client", "We contact them, understand the project and send a fixed quote within 24 hours."],
+      ["The project is delivered", "If they go ahead, we build the project and keep you updated on its status."],
+      ["You get paid", "After the client's final payment, we pay you 10% of the first project's value."]
+    ],
+    "body": [
+      "The program is deliberately simple. You introduce a business that is not already talking to us, using the form or by asking them to mention your name when they contact us. If they hire us, you earn 10% of the value of their first project. We pay you after the client has made their final payment, which with our standard terms is the last 30% at launch. For example, if the first project is a $3,999 web application, your reward is $399.90. There is no limit on how many clients you can refer.",
+      "A few rules keep things fair. The referral must be a new client, not someone already in contact with us or a past client of ours. The reward applies to the first project only, not later work or monthly care plans. If two people refer the same business, the first referral we receive counts. If the client does not go ahead, or the project is cancelled before the final payment, no reward is due. We confirm when we receive your referral and update you when the client signs and when the final payment arrives.",
+      "Freelancers often refer work they cannot take on, and they worry about losing the client relationship. We will not try to take over your other clients, and if you want to stay involved, for example as the designer while we do development, tell us and we will discuss it with the client openly. We treat the people you introduce the way we treat our own clients: a fixed-price quote, clear payment terms of 30%, 40% and 30%, and full ownership of their code. If you have a question about a referral at any point, message us and we reply during our working hours."
+    ],
+    "faqs": [
+      ["How much will I earn?", "You earn 10% of the value of the referred client's first project. For example, a $1,199 business website pays you $119.90, and a $3,999 web application pays you $399.90. The amount is based on the final agreed project price, including any add-ons the client chose for that first project."],
+      ["When do I get paid?", "We pay after the referred client makes their final project payment. With our standard terms, that is the last 30% at launch. We pay by bank transfer or another method we agree with you. If the project is cancelled before the final payment, no reward is due, because the project was not completed."],
+      ["Who can refer clients?", "Anyone can, but the program is mainly for past clients and freelancers who hear about projects in their work. You do not need to sign up in advance. Submit the form with the business details, or ask them to mention your name when they first contact us, so we can link the referral to you."],
+      ["What counts as a valid referral?", "A business that is new to us, not already in contact with us and not a past client. The reward applies to their first project only, not later projects or monthly care plans. If more than one person refers the same business, the first referral we receive is the one that counts."],
+      ["Will you contact the client for me?", "Only if they have agreed to be contacted. Please ask the business before sharing their details in the form. If you prefer, give them our contact details and ask them to mention your name. We will not send them marketing messages, only a reply about their project."]
+    ],
+    "keywords": ["software referral program", "web development referral", "refer a client earn commission", "freelancer referral program", "developer referral reward", "agency referral 10 percent"]
+  }
+]

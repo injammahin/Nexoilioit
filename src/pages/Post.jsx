@@ -12,9 +12,17 @@ import { faqSchema } from '@/components/Faq';
 import { SOLUTIONS } from '@/data/solutions';
 import { fmt } from '@/pages/Insights';
 import NotFound from '@/pages/NotFound';
+import QuickQuote, { FeaturePrices } from '@/components/QuickQuote';
+import { FeaturedCase } from '@/components/Sales';
+import { AuthorAvatar, AuthorBox } from '@/components/Author';
+import { AUTHOR, HUBS, TOOLS } from '@/data/growth';
+import { listFor } from '@/data/lists';
+import REVIEWED from '@/data/reviewed.json';
+import { priceCta, lower } from '@/lib/wa';
 
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const parse = (body) => body.split(/\n\n+/).map((b) => b.trim()).filter(Boolean).map((b) => {
+  if (b.startsWith('TLDR: ')) return { t: 'tldr', text: b.slice(6) };
   if (b.startsWith('## ')) return { t: 'h2', text: b.slice(3), id: slugify(b.slice(3)) };
   if (b.startsWith('### ')) return { t: 'h3', text: b.slice(4) };
   const lines = b.split('\n');
@@ -51,6 +59,7 @@ function faqsOf(blocks) {
 }
 
 function Block({ b }) {
+  if (b.t === 'tldr') return <div className="short-answer not-prose"><p className="eyebrow">Short answer</p><p className="text-[17px] leading-8 text-ink"><Inline text={b.text} /></p></div>;
   if (b.t === 'h2') return <h2 id={b.id} className="scroll-mt-28">{b.text}</h2>;
   if (b.t === 'h3') return <h3>{b.text}</h3>;
   if (b.t === 'ul') return <ul>{b.items.map((it, i) => <li key={i}><Inline text={it} /></li>)}</ul>;
@@ -58,29 +67,15 @@ function Block({ b }) {
   return <p><Inline text={b.text} /></p>;
 }
 
-function InlineCta({ sol }) {
+function InlineCta({ sol, money }) {
   return (
     <aside className="post-cta not-prose">
-      <p className="text-xs uppercase tracking-[.12em] text-brand-600">Free estimate</p>
-      <p className="mt-2 text-xl tracking-tight text-ink">Need {sol.name.toLowerCase()} for your business?</p>
-      <p className="mt-1.5 text-[15px] leading-6 text-slate">Tell us what you need and get a fixed-price proposal within 24 hours.</p>
+      <p className="text-xs uppercase tracking-[.12em] text-brand-600">{money ? 'Know your budget in 60 seconds' : 'Free estimate'}</p>
+      <p className="mt-2 text-xl tracking-tight text-ink">{money ? 'What would this cost for your project?' : `Need ${lower(sol.name)} for your business?`}</p>
+      <p className="mt-1.5 text-[15px] leading-6 text-slate">{money ? 'Pick your features below and see a price range, then get an exact fixed price within 24 hours.' : 'Tell us what you need and get a fixed-price proposal within 24 hours.'}</p>
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow>Get a fixed price in 24 hours</Btn>
-        <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need a price for ${sol.name.toLowerCase()}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
-      </div>
-    </aside>
-  );
-}
-
-function PriceCta({ sol }) {
-  return (
-    <aside className="post-cta post-cta-2 not-prose">
-      <p className="text-xs uppercase tracking-[.12em] text-brand-600">Know your budget in 60 seconds</p>
-      <p className="mt-2 text-xl tracking-tight text-ink">What would this cost for your business?</p>
-      <p className="mt-1.5 text-[15px] leading-6 text-slate">Pick your features in our calculator and see a real price range, or send a WhatsApp message and talk to a senior engineer today.</p>
-      <div className="mt-5 flex flex-wrap gap-2.5">
-        <Btn to={`/contact?service=${encodeURIComponent(sol.name)}`} arrow>Get a fixed price in 24 hours</Btn>
-        <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need help with ${sol.name.toLowerCase()}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
+        {money ? <Btn href="#estimate" arrow>{priceCta(sol.slug)}</Btn> : <Btn to={`/solutions/${sol.slug}#start`} arrow>{priceCta(sol.slug)}</Btn>}
+        <Btn href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi Nexolio IT, I need a price for ${lower(sol.name)}.`)}`} variant="ghost"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
       </div>
     </aside>
   );
@@ -146,6 +141,28 @@ function Share({ url, title }) {
   );
 }
 
+/** Cost articles: an instant estimate with the price table by feature and a timeline. */
+function MoneyKit({ sol, tool }) {
+  return (
+    <div className="mt-12 grid gap-8">
+      <div><h2 className="text-2xl tracking-tight text-ink">Price table by feature</h2><p className="mt-2 text-[15px] text-slate">Current {lower(sol.name)} prices from our price list. Every proposal uses these numbers.</p><FeaturePrices sol={sol.slug} service={tool?.service} className="mt-5" /></div>
+      <QuickQuote sol={sol.slug} service={tool?.service} source="quote-article" title="Get your estimate first" />
+      {tool && <p className="text-sm text-slate">Prefer a full page? Open the free <Link to={`/tools/${tool.slug}`} className="text-brand-600 underline underline-offset-2">{tool.name}</Link>, or see a <Link to="/sample-proposal" className="text-brand-600 underline underline-offset-2">sample proposal with a week-by-week timeline</Link>.</p>}
+    </div>
+  );
+}
+
+function ChecklistCta({ list }) {
+  return (
+    <Link to={`/free/${list.slug}`} className="check-cta mt-10">
+      <span className="eyebrow !mb-1">Not ready to buy? Free download</span>
+      <span className="block text-xl tracking-tight text-ink">{list.title}</span>
+      <span className="mt-1 block text-[15px] text-slate">{list.pitch}</span>
+      <span className="link-x mt-4 text-sm">Get the {list.count}-point checklist <Icon className="fa-solid fa-arrow-right arrow" /></span>
+    </Link>
+  );
+}
+
 export default function Post() {
   const { slug } = useParams();
   const p = POSTS.find((x) => x.slug === slug);
@@ -173,15 +190,21 @@ export default function Post() {
   const at = same.findIndex((x) => x.slug === p.slug);
   const more = [...same.slice(at + 1), ...same.slice(0, at)].slice(3, 11);
   const related = [...POSTS.filter((x) => x.slug !== p.slug && x.category === p.category), ...POSTS.filter((x) => x.slug !== p.slug && x.category !== p.category && x.sol === p.sol)].slice(0, 3);
-  const ctaAt = toc.length > 2 ? blocks.indexOf(toc[2]) : -1;
-  const cta2At = toc.length > 5 ? blocks.indexOf(toc[Math.floor(toc.length * 0.7)]) : -1;
+  const money = p.category === 'Cost & Pricing' || /cost|price|pricing|budget/.test(p.slug);
+  // "Last reviewed" moves only when someone actually reviews the article (src/data/reviewed.json).
+  const updated = REVIEWED[p.slug] && REVIEWED[p.slug] > p.date ? REVIEWED[p.slug] : p.date;
+  const tool = TOOLS.find((t) => t.sol === sol.slug && t.match.test(p.slug)) || TOOLS.find((t) => t.sol === sol.slug);
+  const hub = HUBS.find((h) => h.sol === sol.slug);
+  const list = listFor(sol.slug);
+  const caseSlug = sol.work?.[0];
+  const ctaAt = toc.length > 2 ? blocks.indexOf(toc[Math.floor(toc.length / 2)]) : -1;
 
   const schema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: p.title, description: p.description, image: { '@type': 'ImageObject', url: SITE.url + p.cover, width: 1200, height: 630 },
-    datePublished: p.date, dateModified: p.date, articleSection: p.category, keywords: p.keywords.join(', '), wordCount: p.words, inLanguage: 'en',
+    datePublished: p.date, dateModified: updated, articleSection: p.category, keywords: p.keywords.join(', '), wordCount: p.words, inLanguage: 'en',
     mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url,
-    author: { '@type': 'Organization', name: 'Nexolio IT', url: SITE.url }, publisher: { '@id': `${SITE.url}/#org` },
+    author: { '@type': 'Person', '@id': `${SITE.url}/authors/${AUTHOR.slug}#person`, name: AUTHOR.name, jobTitle: AUTHOR.role, url: `${SITE.url}/authors/${AUTHOR.slug}`, sameAs: [AUTHOR.linkedin] }, publisher: { '@id': `${SITE.url}/#org` },
     about: { '@type': 'Service', name: sol.name, url: `${SITE.url}/solutions/${sol.slug}` },
   };
   const schemas = faqs.length ? [schema, faqSchema(faqs)] : schema;
@@ -189,7 +212,7 @@ export default function Post() {
   return (
     <>
       <Seo fullTitle={`${p.meta} | Nexolio IT`} title={p.title} crumb={p.title} trail={[['Insights', '/insights']]} description={p.description} image={p.cover} type="article" keywords={p.keywords}
-        article={{ published: p.date, section: p.category, tags: p.keywords }} schema={schemas} />
+        article={{ published: p.date, modified: updated, section: p.category, tags: p.keywords }} schema={schemas} />
 
       <article>
         <header className="hero hero-sm grid-lines relative overflow-hidden">
@@ -201,8 +224,8 @@ export default function Post() {
             <h1 className="h1 mt-6 max-w-4xl !text-[clamp(2.1rem,4.6vw,3.6rem)]" data-reveal>{p.title}</h1>
             <p className="lead mt-5 max-w-3xl" data-reveal>{p.description}</p>
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate" data-reveal>
-              <span className="flex items-center gap-2.5"><img src="/apple-touch-icon.png" alt="" width="28" height="28" className="size-7 rounded-full border" /><span className="text-ink">Nexolio IT team</span></span>
-              <time dateTime={p.date}>{fmt(p.date)}</time><span>{p.read}</span>
+              <Link to={`/authors/${AUTHOR.slug}`} className="flex items-center gap-2.5"><AuthorAvatar size="size-8" /><span><span className="block text-ink">{AUTHOR.name}</span><span className="block text-xs">{AUTHOR.role}</span></span></Link>
+              <time dateTime={p.date}>Published {fmt(p.date)}</time><span>Last reviewed <time dateTime={updated}>{fmt(updated)}</time></span><span>{p.read}</span>
             </div>
           </div>
         </header>
@@ -224,19 +247,22 @@ export default function Post() {
             {/* article body */}
             <div className="min-w-0">
               <div className="prose-n post-body">
+                {toc.length > 3 && <details className="post-toc not-prose" open><summary>Contents · {toc.length} sections</summary><ol>{toc.map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></details>}
                 {blocks.map((b, i) => (
                   <div key={i} className="contents">
-                    {i === ctaAt && <InlineCta sol={sol} />}
-                    {i === cta2At && <PriceCta sol={sol} />}
+                    {i === ctaAt && <InlineCta sol={sol} money={money} />}
                     <Block b={b} />
                   </div>
                 ))}
                 {!blocks.length && <div className="grid gap-4" aria-busy="true">{[90, 100, 80, 95, 70].map((w, i) => <div key={i} className="skel" style={{ width: `${w}%` }} />)}</div>}
               </div>
+              {money && <MoneyKit sol={sol} tool={tool} />}
+              {!money && list && <ChecklistCta list={list} />}
               <NextStep p={p} sol={sol} />
+              {hub && <p className="mt-6 text-sm text-slate">More on this topic: <Link to={`/guides/${hub.slug}`} className="text-brand-600 underline underline-offset-2">{hub.name}</Link>, every article in one place.</p>}
               <div className="post-end" id="get-estimate">
                 <p className="relative text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Free estimate · 24h reply</p>
-                <p className="relative mt-2 text-2xl tracking-tight text-white">Ready to build your {sol.name.toLowerCase()} project?</p>
+                <p className="relative mt-2 text-2xl tracking-tight text-white">Ready to build your {lower(sol.name)} project?</p>
                 <p className="relative mt-1.5 max-w-lg text-sm leading-6 text-white/60">Tell us what you need. A senior engineer replies within 24 hours with a fixed-price proposal.</p>
                 <LeadForm source="blog" dark service={sol.name} extra={{ extra: { article: p.slug } }} className="mt-6" />
               </div>
@@ -244,17 +270,14 @@ export default function Post() {
                 <div className="flex flex-wrap gap-1.5">{p.keywords.slice(0, 3).map((k) => <span key={k} className="rounded-full bg-mist px-3 py-1 text-xs text-slate">{k}</span>)}</div>
                 <Share url={url} title={p.title} />
               </div>
-              <div className="mt-8 flex items-start gap-4 rounded-[5px] border bg-mist p-6">
-                <img src="/apple-touch-icon.png" alt="" width="48" height="48" className="size-12 rounded-full border bg-white" />
-                <div><p className="text-ink">Written by the Nexolio IT team</p><p className="mt-1 text-sm leading-6 text-slate">We design and build websites, SaaS products and custom software for businesses in the USA, UK, Canada, Nigeria and beyond. <Link to="/company" className="text-brand-600 underline underline-offset-2">About us</Link></p></div>
-              </div>
+              <AuthorBox />
             </div>
 
             {/* sticky lead card */}
             <aside className="lg:col-span-2 xl:col-span-1">
               <div className="post-lead sticky top-28">
                 <p className="text-xs uppercase tracking-[.12em] text-[#b9a4ff]">Work with us</p>
-                <p className="mt-3 text-xl leading-snug tracking-tight">Get a free estimate for your {sol.name.toLowerCase()} project.</p>
+                <p className="mt-3 text-xl leading-snug tracking-tight">Get a free estimate for your {lower(sol.name)} project.</p>
                 <ul className="mt-5 grid gap-2.5 text-sm text-white/70">
                   {['Reply within 24 hours', 'Fixed-price proposal', 'You own 100% of the code', '5.0 rating from clients'].map((x) => <li key={x} className="flex items-center gap-2.5"><span className="h-px w-3 bg-[#b9a4ff]" />{x}</li>)}
                 </ul>
@@ -292,6 +315,7 @@ export default function Post() {
           </div>
         </section>
       )}
+      {money && caseSlug && <FeaturedCase slug={caseSlug} title={`A real ${lower(sol.name)} project`} />}
       <Cta />
       <StickyBar sol={sol} title={p.title} />
     </>

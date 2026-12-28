@@ -1,4 +1,6 @@
 how-to-choose-a-web-design-company|Hiring & Outsourcing|website-development|How to Choose a Web Design Company Without Regrets|How to Choose a Web Design Company: 2027 Checklist|How to choose a web design company: what to check in portfolios, the questions to ask, contract terms that protect you and red flags to avoid in 2027.|how to choose a web design company;hire a web design agency;web design company checklist;questions to ask a web designer;best web design company for small business;web agency red flags
+TLDR: To choose a web design company, define your goal first, then compare about three vendors on live work, communication, contract terms and total cost, using the same one-page brief. The right partner asks about your customers before talking about colors. For reference, business websites start at $1,199 and typically cost up to $6,500.
+
 To choose a web design company, define your goal first, then compare three or so vendors on live work, communication, contract terms and total cost. The right partner asks about your customers before talking about colors. The wrong one sends a price without understanding what the site is for.
 
 ## Start with your own brief

@@ -1,3 +1,5 @@
+import { CurrencyProvider, localPrice, FX } from '@/components/Sales';
+import { FROM } from '@/data/pricing';
 import { Link, useParams } from 'react-router-dom';
 import Icon from '@/components/Icon';
 import Seo from '@/components/Seo';
@@ -5,13 +7,13 @@ import NotFound from '@/pages/NotFound';
 import LeadForm from '@/components/LeadForm';
 import { Faq, faqSchema } from '@/components/Faq';
 import { Btn, Head, Cta, PageHero } from '@/components/Ui';
-import LOCATIONS from '@/data/locations.json';
-import INDUSTRIES from '@/data/industries.json';
+import { usePageData } from '@/data/pageData';
 import LONG from '@/data/blog-long.json';
 import { SOLUTIONS } from '@/data/solutions';
 import { PLACES, REGIONS, SECTORS } from '@/data/places';
 import { WORK, SITE } from '@/data/site';
 import { PACKAGE } from '@/data/pricing';
+import { lower } from '@/lib/wa';
 
 const ORG = { '@id': 'https://nexolioit.com/#org' };
 const NEED_ICONS = ['fa-solid fa-globe', 'fa-solid fa-shield-halved', 'fa-solid fa-credit-card', 'fa-solid fa-bolt'];
@@ -127,10 +129,33 @@ function Prose({ paras }) {
 }
 
 /* ---------------- Country page ---------------- */
+/** Starting prices in USD with the approximate local amount, rendered into the HTML for each country page. */
+function LocalPrices({ l }) {
+  const code = FX[l.currency] ? l.currency : null;
+  const rows = FROM.filter((f) => f.id !== 'chatbot');
+  return (
+    <section className="section border-t">
+      <div className="shell">
+        <p className="eyebrow">Prices{code ? ` in ${code}` : ''}</p>
+        <h2 className="h3">What projects cost for {l.demonym} businesses</h2>
+        <p className="mt-3 max-w-2xl text-[15px] text-slate">Fixed prices in US dollars{code ? `, with approximate ${code} amounts at recent exchange rates` : ''}. You pay by milestone and own all the code. Exact price in a written proposal within 24 hours.</p>
+        <div className="mt-8 overflow-x-auto"><table className="tool-table">
+          <thead><tr><th>Project</th><th>From (USD)</th>{code && <th>Approx. {code}</th>}<th>Typical time</th></tr></thead>
+          <tbody>{rows.map((f) => <tr key={f.id}><td><Link to={`/solutions/${f.sol}`} className="text-ink hover:text-brand-600">{f.name}</Link></td><td>${f.from.toLocaleString('en-US')}</td>{code && <td>{localPrice(f.from, code)}</td>}<td>{Math.ceil(f.weeks)}+ weeks</td></tr>)}</tbody>
+        </table></div>
+        <p className="mt-3 text-xs text-slate">Local amounts are a guide only; invoices are issued in USD and your bank sets the final conversion rate.</p>
+      </div>
+    </section>
+  );
+}
+
 export function LocationPage() {
   const { slug } = useParams();
-  const l = LOCATIONS.find((x) => x.slug === slug);
-  if (!l) return <NotFound />;
+  const { data, ready } = usePageData('location', slug);
+  if (!ready) return <div className="min-h-screen" />;
+  return data ? <Location l={data} /> : <NotFound />;
+}
+function Location({ l }) {
   const url = `${SITE.url}/locations/${l.slug}`;
   const schema = {
     '@context': 'https://schema.org', '@graph': [
@@ -144,7 +169,7 @@ export function LocationPage() {
   const work = WORK.filter((w) => new RegExp(`\\b(${esc(l.name)}|${esc(l.short)})\\b`, 'i').test(w.country || '')).map((w) => w.slug).slice(0, 3);
   const near = PLACES.filter((p) => p.region === l.region && p.slug !== l.slug);
   return (
-    <>
+    <CurrencyProvider code={l.currency}>
       <LeadHero seo={{ title: l.title, description: l.description, schema, keywords: l.keywords, trail: [['Locations', '/locations']], crumb: l.name }}
         eyebrow={`Software development · ${l.name}`} title={l.h1} lead={l.lead} chips={l.points} source={`location-${l.slug}`}
         formTitle={`Tell us what you want to build in ${l.short}.`} />
@@ -171,6 +196,7 @@ export function LocationPage() {
           </aside>
         </div>
       </section>
+      <LocalPrices l={l} />
 
       <section className="section border-t bg-mist">
         <div className="shell">
@@ -236,7 +262,7 @@ export function LocationPage() {
         </div>
       </section>
       <Cta />
-    </>
+    </CurrencyProvider>
   );
 }
 
@@ -274,8 +300,11 @@ export function LocationsIndex() {
 /* ---------------- Industry page ---------------- */
 export function IndustryPage() {
   const { slug } = useParams();
-  const x = INDUSTRIES.find((i) => i.slug === slug);
-  if (!x) return <NotFound />;
+  const { data, ready } = usePageData('industry', slug);
+  if (!ready) return <div className="min-h-screen" />;
+  return data ? <Industry x={data} /> : <NotFound />;
+}
+function Industry({ x }) {
   const url = `${SITE.url}/industries/${x.slug}`;
   const schema = {
     '@context': 'https://schema.org', '@graph': [
@@ -289,11 +318,11 @@ export function IndustryPage() {
     <>
       <LeadHero seo={{ title: x.title, description: x.description, schema, keywords: x.keywords, trail: [['Industries', '/industries']], crumb: x.name }}
         eyebrow={`Industries · ${x.name}`} title={x.h1} lead={x.lead} chips={x.compliance.slice(0, 2).concat(['Fixed-price proposals', 'You own the code'])}
-        source={`industry-${x.slug}`} service={`${x.name} software`} formTitle={`Planning ${x.name.toLowerCase()} software? Get a costed plan.`} />
+        source={`industry-${x.slug}`} service={`${x.name} software`} formTitle={`Planning ${lower(x.name)} software? Get a costed plan.`} />
 
       <section className="section pt-4">
         <div className="shell grid gap-14 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-          <div className="min-w-0" data-reveal><h2 className="h3 mb-6">Software built for how {x.name.toLowerCase()} really works</h2><Prose paras={x.body.slice(0, 2)} /></div>
+          <div className="min-w-0" data-reveal><h2 className="h3 mb-6">Software built for how {lower(x.name)} really works</h2><Prose paras={x.body.slice(0, 2)} /></div>
           <aside className="card-x self-start" data-reveal>
             <p className="eyebrow">Common modules</p>
             <ul className="grid gap-3">{x.modules.map((m) => <li key={m} className="flex items-center gap-3 text-[15px] text-ink"><span className="bullet" /> {m}</li>)}</ul>
@@ -303,7 +332,7 @@ export function IndustryPage() {
 
       <section className="section border-t bg-mist">
         <div className="shell">
-          <Head eyebrow="The problems" title={`What holds ${x.name.toLowerCase()} teams back.`} />
+          <Head eyebrow="The problems" title={`What holds ${lower(x.name)} teams back.`} />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {x.challenges.map((c, i) => (
               <div key={c.title} className="card-x" data-reveal><span className="mono text-xs text-brand-500">0{i + 1}</span><h3 className="mt-3 text-lg tracking-tight">{c.title}</h3><p className="mt-2 text-[15px] leading-6 text-slate">{c.text}</p></div>
@@ -338,7 +367,7 @@ export function IndustryPage() {
         </div>
       </section>
 
-      {x.body.length > 2 && <section className="section"><div className="shell max-w-3xl" data-reveal><h2 className="h3 mb-6">How we deliver {x.name.toLowerCase()} projects</h2><Prose paras={x.body.slice(2)} /></div></section>}
+      {x.body.length > 2 && <section className="section"><div className="shell max-w-3xl" data-reveal><h2 className="h3 mb-6">How we deliver {lower(x.name)} projects</h2><Prose paras={x.body.slice(2)} /></div></section>}
       <WorkStrip slugs={x.work} title={`${x.name} work we have shipped.`} />
       <Guides match={[x.name.split(/ [&,] /)[0], ...x.keywords.slice(0, 2)]} title={`${x.name} guides.`} />
       <FaqBlock faqs={x.faqs} title={`${x.name} software: your questions.`} />

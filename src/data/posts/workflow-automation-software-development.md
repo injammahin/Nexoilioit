@@ -1,4 +1,6 @@
 workflow-automation-software-development|AI Development|ai-automation|Workflow Automation Software Development for Businesses|Workflow Automation Software Development: 2027 Guide|Workflow automation software development: what to automate first, custom versus no-code tools, costs, AI steps and how to measure the time you actually save.|workflow automation software development;business process automation services;custom workflow automation cost;how to automate business processes;approval workflow software;no code vs custom automation
+TLDR: Workflow automation software moves work between people and systems automatically, so requests are captured, checked, approved and recorded without manual chasing. Custom automation from Nexolio IT starts from $2,399, and larger multi-department systems are priced as custom software from $3,999. The biggest wins come from fixing one well-understood process first.
+
 Workflow automation software moves work between people and systems automatically, so requests are captured, checked, approved and recorded without manual chasing. Custom automation from Nexolio IT starts from $2,399, with larger multi-department systems priced as custom software from $3,999. The biggest wins come from fixing one well-understood process first.
 
 ## What workflow automation looks like

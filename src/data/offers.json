@@ -1,0 +1,296 @@
+[
+  {
+    "slug": "fix-unfinished-software",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": ["agency-vs-freelancer-vs-in-house-developers"],
+    "title": "Fix My Unfinished Software: $249 Code Review and Repair Plan",
+    "description": "Half-built or broken project and the developer is gone? Get a $249 code review in 3 working days with a written repair plan and a fixed price to finish it.",
+    "eyebrow": "Software rescue",
+    "h1": "Fix my unfinished software",
+    "lead": "Your project is half built, broken, or your developer has stopped answering. We review the code, tell you plainly what state it is in, and give you a written repair plan with a fixed price.",
+    "price": "$249 code review",
+    "priceNote": "The $249 is credited against the repair if you go ahead with us, so the review costs nothing extra when we fix it.",
+    "cta": "Book my code review",
+    "signs": [
+      ["Your developer has gone quiet", "Messages go unanswered, deadlines keep moving, and you are not sure who has access to the code, the server or the domain."],
+      ["It works on a demo but not for real users", "Features look finished in a video call but break with real data, real payments or more than a few people at once."],
+      ["Every fix breaks something else", "Small changes take weeks and cause new bugs, which usually means the structure underneath needs attention before more features are added."],
+      ["Your site or app is down right now", "Customers cannot log in, pay or reach you. This needs a same-day start, not a long sales process."]
+    ],
+    "includes": [
+      "Full read of your codebase, database and hosting setup",
+      "List of what works, what is broken and what is missing",
+      "Security check of logins, passwords, API keys and payments",
+      "Clear verdict: repair the existing code or rebuild parts of it",
+      "Written repair plan in plain English, ordered by priority",
+      "Fixed price and timeline for the repair work",
+      "Handover checklist so you own every account and password",
+      "Same-day start option for a site that is down"
+    ],
+    "steps": [
+      ["Share access", "You send us the code repository, hosting details and any notes or designs you have. If you do not have access, we help you recover it."],
+      ["We review the code", "A senior developer reads the code, runs the project and checks security, data and hosting. This takes 3 working days."],
+      ["You get the repair plan", "We send a written report with what is wrong, what to fix first, and a fixed price and timeline to finish the work."],
+      ["We repair and launch", "If you go ahead, the $249 is credited. You pay 30% to start, 40% midway and 30% at launch, and get 30 days of free bug fixes."]
+    ],
+    "body": [
+      "Before anyone touches the code, secure your access. Make sure the code repository, hosting account, domain, database and any payment accounts are registered in your name or your company email. Many stalled projects are hard to rescue not because the code is bad but because the owner cannot log in to the server or the domain registrar. Change shared passwords, remove people who no longer work on the project, and write down every service the project uses. This takes an afternoon and protects you whatever you decide next. If you cannot get access back, tell us early, because recovery steps differ for each provider and some take days.",
+      "Do not assume you need a full rebuild. Unfinished code often has a usable core: the database design, some screens or the business logic can be kept and improved. A rebuild throws away money you already spent and adds months. The honest question is whether the foundations are sound. If the database is well structured and the framework is current, repairing is usually faster and cheaper. If there is no structure, passwords are stored in plain text, or the framework is years out of date, rebuilding the weakest parts costs less over time. Our review gives you that verdict with reasons, not a sales pitch.",
+      "When you hire the next team, avoid the mistakes that stalled the first project. Ask for a fixed scope and price written down, payments tied to visible milestones, and code pushed to a repository you own from the first week. Ask to see working software every week or two, not only status updates. Make sure you get written notes on how to run and deploy the project, so you are never dependent on one person again. These habits cost nothing and make it much easier to switch developers if you ever need to. We work this way by default, and you own all of the code."
+    ],
+    "faqs": [
+      ["What do I get for $249?", "A senior developer reviews your code, database and hosting over 3 working days. You receive a written report explaining what works, what is broken, what is missing and any security risks, plus a prioritized repair plan with a fixed price and timeline. If you hire us for the repair, the $249 is credited against it."],
+      ["Can you help if my site is down today?", "Yes. For a live site or app that is down, we offer an urgent same-day start. We first get it running again or put a safe holding page in place, then look at the cause. Tell us it is urgent when you contact us so we can prioritize it."],
+      ["What if I do not have access to the code?", "We help you recover it. Often the code sits in a repository or hosting account the previous developer controls. We explain how to request a transfer, and what to do with the hosting provider or domain registrar if they do not respond. Without code, we can still review the live site and plan a rebuild."],
+      ["Do you work with any technology?", "We work with most modern web stacks, including React, Next.js, Node.js, Laravel, PHP, WordPress and common databases. If your project uses something we cannot support well, we will tell you in the review rather than take the work on, so you can find the right specialist."],
+      ["Am I obliged to hire you after the review?", "No. The report is yours to keep and use with any developer. It is written in plain English so another team can follow it. If you do choose us, the review fee is credited, the price is fixed, and you get 30 days of free bug fixes after launch."]
+    ],
+    "keywords": ["fix unfinished software", "software project rescue", "code review service", "take over software project", "developer disappeared", "fix broken website", "finish half built app"]
+  },
+  {
+    "slug": "ai-app-to-production",
+    "sol": "saas-development",
+    "project": null,
+    "related": ["ai-app-security-checklist-before-launch", "mvp-feature-prioritisation-framework", "mvp-development-cost-breakdown", "ai-saas-mvp-development-cost-timeline"],
+    "title": "AI-Built App to Real Product: Fixed-Price Hardening",
+    "description": "Built your app with Lovable, Bolt, v0, Cursor or Replit and stuck on security, payments or hosting? Fixed-price production hardening from $1,999.",
+    "eyebrow": "AI app hardening",
+    "h1": "Turn your AI-built app into a real product",
+    "lead": "Tools like Lovable, Bolt, v0, Cursor and Replit get you a working prototype fast, but real users need secure logins, safe payments and reliable hosting. We audit your app and fix those gaps for a fixed price.",
+    "price": "From $1,999",
+    "priceNote": "The fixed price covers an audit plus fixes for auth, Stripe payments, database rules, hosting, backups and monitoring; larger apps are quoted after the audit.",
+    "cta": "Get my app production ready",
+    "signs": [
+      ["You are not sure your data is safe", "API keys sit in the front end, database rules are open, or any logged-in user could read other users' data."],
+      ["Payments are half working", "Stripe checkout works in test mode, but webhooks, failed payments, refunds or subscriptions are not handled properly."],
+      ["The AI tool keeps breaking things", "Each new prompt fixes one bug and creates two more, and the code has grown too large for the tool to keep track of."],
+      ["You have no idea what happens if it goes down", "There are no backups, no error alerts and no clear hosting plan for when real users arrive."]
+    ],
+    "includes": [
+      "Security audit of your code, database and environment settings",
+      "Authentication fixes: secure login, password reset, sessions and roles",
+      "Stripe payments done properly, including webhooks and failed payments",
+      "Database access rules so users only see their own data",
+      "Production hosting setup with a custom domain and HTTPS",
+      "Automated daily backups with a tested restore",
+      "Error monitoring and uptime alerts sent to you",
+      "Written handover notes so you or the AI tool can keep building safely"
+    ],
+    "steps": [
+      ["Share your project", "Send us the repository or export from your AI tool, plus access to your database and hosting. We sign an NDA if you need one."],
+      ["Audit", "We review security, auth, payments, data rules and hosting, then send you a short report and a fixed price for the fixes."],
+      ["Harden", "We fix the issues in order of risk and move the app to production hosting. You pay 30% to start, 40% midway and 30% at launch."],
+      ["Launch and support", "We launch with monitoring and backups switched on. You own all the code and get 30 days of free bug fixes."]
+    ],
+    "body": [
+      "Start by checking where your secrets live. AI builders often place API keys, database credentials or Stripe secret keys in front-end code, where anyone can open the browser tools and copy them. Search your project for keys and move every secret to server-side environment variables. Then rotate the old keys, because if they were ever published they should be treated as leaked. While you are there, check your database rules. In tools built on Supabase or Firebase, it is common for tables to be readable by any logged-in user. Turn on row level security or equivalent rules so each user can only read and change their own records.",
+      "Payments need more than a working checkout button. A real payment flow listens for Stripe webhooks so your app knows when a payment succeeds, fails, is refunded or a subscription is cancelled. Without webhooks, users can end up with paid access they did not pay for, or paying customers locked out. Test every path in Stripe test mode: card declined, payment needing extra verification, subscription renewal and cancellation. Make sure prices are set on the server, not sent from the browser, otherwise a user can change the amount. These are the fixes we see needed most often in AI-built apps.",
+      "Keep the speed of AI tools, but add guardrails. Once the app is hardened, you can still use Cursor or Lovable for new features, as long as changes go through a simple process. Keep the code in a Git repository, work on a separate branch, and test on a staging copy before anything reaches real users. Turn on error monitoring so you see crashes before customers report them, and schedule daily backups you have actually restored at least once. Write down which parts of the app are sensitive, such as auth and payments, and review AI-generated changes to those parts carefully."
+    ],
+    "faqs": [
+      ["Which AI tools do you work with?", "We work with apps built in Lovable, Bolt, v0, Cursor, Replit and similar tools. Most of them produce standard React or Next.js code with a database such as Supabase or Firebase, which we support. If your app uses an unusual stack, we will tell you during the audit before you pay for fixes."],
+      ["What does the $1,999 cover?", "It covers an audit plus fixes for authentication, Stripe payments, database access rules, production hosting, backups and monitoring for a typical small app. Larger apps, or apps needing new features rather than fixes, are quoted with a fixed price after the audit so you know the full cost before work starts."],
+      ["Will you rewrite my whole app?", "Usually not. Our aim is to keep what works and fix what is risky. Many AI-built apps have a solid interface and need work mainly behind the scenes. If parts of the code are too fragile to keep, we explain why in the audit and price the rebuild of only those parts."],
+      ["Can I keep building with AI tools afterward?", "Yes. We hand over the code in a Git repository you own, with notes on which areas are sensitive and how to test changes safely. Many founders keep using Cursor or Lovable for new screens and come back to us for bigger features or reviews."],
+      ["How long does production hardening take?", "For a typical small app, the audit takes a few working days and the fixes take one to three weeks, depending on what we find. You get a fixed timeline with the fixed price. After launch you get 30 days of free bug fixes."]
+    ],
+    "keywords": ["ai built app to production", "lovable app production ready", "bolt app security", "v0 app hosting", "cursor app security audit", "replit app deployment", "production hardening service", "fix ai generated code"]
+  },
+  {
+    "slug": "moodle-to-custom-lms",
+    "sol": "lms-development",
+    "project": "vuy",
+    "related": ["how-to-build-online-course-platform", "lms-development-cost"],
+    "title": "Move From Moodle to a Custom LMS Without Losing Data",
+    "description": "Outgrown Moodle? We migrate your courses, users, grades and certificates to a custom LMS. From $6,399 plus $700 data migration, with a fixed price.",
+    "eyebrow": "Moodle migration",
+    "h1": "Move from Moodle to a custom LMS",
+    "lead": "Moodle is powerful, but many schools and training companies end up fighting its plugins, updates and interface. We move your courses, users, grades and certificates to an LMS built around how you actually teach.",
+    "price": "From $6,399 + $700 migration",
+    "priceNote": "The custom LMS starts at $6,399 and data migration is a fixed $700 add-on, quoted together as one fixed price.",
+    "cta": "Plan my Moodle migration",
+    "signs": [
+      ["Updates are scary", "Every Moodle upgrade risks breaking a plugin or theme, so you stay on an old version and worry about security."],
+      ["Students find it confusing", "Learners and parents struggle with navigation, and your team spends time answering how-do-I questions instead of teaching."],
+      ["You rely on too many plugins", "Key features depend on third-party plugins that are poorly maintained or do not work well together."],
+      ["Your business model does not fit", "You need custom pricing, enrolment rules, reports or roles that Moodle can only do with heavy workarounds."]
+    ],
+    "includes": [
+      "Audit of your Moodle site, plugins, data and workflows",
+      "Custom LMS with courses, lessons, quizzes and certificates",
+      "Roles for students, teachers and admins, plus parents or staff if needed",
+      "Migration of users, courses, enrolments, grades and certificates",
+      "Redirects from old Moodle URLs so links and bookmarks keep working",
+      "Test migration you can check before the final switch",
+      "Your branding, domain and email notifications",
+      "Training for your admins and teachers"
+    ],
+    "steps": [
+      ["Audit", "We review your Moodle data, plugins and how your team uses it, then tell you honestly whether moving is worth it."],
+      ["Design and build", "We build the new LMS around your courses and roles, with a fixed price. You pay 30% to start, 40% midway and 30% at launch."],
+      ["Test migration", "We move a full copy of your data into the new system so you can check courses, grades and certificates before go-live."],
+      ["Switch over", "We run the final migration at a quiet time, set up redirects and support you with 30 days of free bug fixes."]
+    ],
+    "body": [
+      "First, decide whether you should leave Moodle at all. Moodle is a good choice if you need standard courses, quizzes and grade books, have staff who know it well, and are happy with how it looks after some theming. A custom LMS makes sense when your teaching model, pricing or user roles do not fit Moodle, when you depend on several fragile plugins, or when your students keep struggling with the interface. If your main complaint is an outdated theme or a slow server, fix those first; a better host and a modern theme cost far less than a migration. We will tell you this in the audit.",
+      "If you do migrate, map your data before anyone writes code. List what you must keep: user accounts, course structure, lesson content, quiz banks, enrolments, grades, completion records and issued certificates. Decide what can be archived instead of moved, such as old courses nobody has taken in years. Export a full Moodle backup and keep it safely, even after launch, for records and audits. Pay special attention to certificates and grades, because students and employers may need to verify them later. A test migration into the new system, checked by your own staff, is the best way to catch gaps before the real switch.",
+      "Plan the switch to cause as little disruption as possible. Choose a quiet period, such as between terms or cohorts, and announce the date to students and teachers well ahead. Freeze changes in Moodle shortly before the final migration so nothing is lost in between. Set up redirects from old Moodle links to the new pages, so bookmarks and links in emails still work. Prepare short guides or videos showing students how to log in and find their courses. Keep Moodle available in read-only mode for a few weeks in case you need to check anything. Our Virtual University of Yahweh project shows the kind of complete LMS we build."
+    ],
+    "faqs": [
+      ["Will students lose their progress?", "No, if the migration is planned properly. We move user accounts, enrolments, grades, completion records and certificates, then run a test migration your team can check before the final switch. We also recommend keeping a full Moodle backup and a read-only copy for a few weeks after launch."],
+      ["When should I stay on Moodle?", "Stay if Moodle does what you need, your team knows it, and your main issues are a dated theme or slow hosting. Those are cheaper to fix than a migration. Moving makes sense when your teaching model, roles or pricing do not fit Moodle or you depend on fragile plugins."],
+      ["Can you migrate quiz banks and SCORM content?", "Usually yes. Quiz questions can be exported and moved into the new LMS, and SCORM packages can be supported if you need them. Some complex question types or plugin-specific content need manual work. We list exactly what can move automatically during the audit, before you commit to a price."],
+      ["How much does the migration cost?", "A custom LMS starts from $6,399 and data migration is a $700 add-on. Extra features such as live classes, subscriptions or a mobile app are priced separately. You get one fixed price after the audit and pay 30% to start, 40% midway and 30% at launch."],
+      ["Who owns the new LMS?", "You do. You own all of the code and data, and it runs on hosting in your name. There are no per-student license fees from us. After launch you get 30 days of free bug fixes, and you can keep working with us or any other developer."]
+    ],
+    "keywords": ["moodle migration", "move from moodle to custom lms", "moodle alternative", "migrate moodle data", "custom lms development", "replace moodle", "moodle to new lms"]
+  },
+  {
+    "slug": "wordpress-migration",
+    "sol": "cms-development",
+    "project": null,
+    "related": ["website-migration-without-losing-seo", "nextjs-vs-wordpress-business-website", "wordpress-development-services-custom-themes"],
+    "title": "Move Off WordPress Without Losing SEO, or Rebuild It",
+    "description": "Slow, plugin-heavy WordPress site? Move to a faster custom site or headless CMS, or rebuild WordPress properly, with 301 maps and SEO kept. From $1,199.",
+    "eyebrow": "WordPress migration",
+    "h1": "Move off WordPress, or rebuild WordPress properly",
+    "lead": "If your WordPress site is slow, hard to edit or held together by plugins, you have two good options: a faster custom site with a headless CMS, or a clean WordPress rebuild. Either way, we protect the search rankings you already have.",
+    "price": "From $1,199",
+    "priceNote": "The starting price covers a site of up to 5 page templates, with extra templates and content migration quoted as a fixed price.",
+    "cta": "Plan my WordPress migration",
+    "signs": [
+      ["Your site is slow", "Pages take several seconds to load on mobile, and speed tests point to heavy themes, page builders and too many plugins."],
+      ["Updates break things", "You avoid updating WordPress or plugins because something always stops working afterward."],
+      ["Editing is painful", "Your team is afraid to change a page in case the layout breaks, so small updates wait for a developer."],
+      ["Security worries you", "You have been hacked before, see spam pages or login attacks, or simply do not know who maintains the site."]
+    ],
+    "includes": [
+      "Audit of your current pages, plugins, speed and search traffic",
+      "Recommendation: move to a custom site or rebuild WordPress",
+      "New fast site with a CMS your team can edit safely",
+      "Content migration of pages, blog posts and images",
+      "Full 301 redirect map from every old URL to its new home",
+      "Titles, meta descriptions and structured data carried over",
+      "Sitemap submission and Search Console checks after launch",
+      "Training for your team on editing content"
+    ],
+    "steps": [
+      ["Audit", "We crawl your site, list every URL and check which pages bring traffic, then recommend moving off or rebuilding WordPress."],
+      ["Build", "We build the new site and CMS for a fixed price. You pay 30% to start, 40% midway and 30% at launch."],
+      ["Migrate and map", "We move content, keep metadata and set up a 301 redirect for every old URL, then test it all on a staging site."],
+      ["Launch and monitor", "We launch, submit the sitemap and watch Search Console for errors, with 30 days of free bug fixes."]
+    ],
+    "body": [
+      "WordPress itself is rarely the real problem. Most slow, fragile WordPress sites suffer from a heavy page builder, a bloated theme and dozens of plugins added over the years. If your team likes the WordPress editor and you mainly publish blog posts and simple pages, a clean rebuild with a lightweight custom theme and a handful of trusted plugins often solves the problem at lower cost. Moving off WordPress makes more sense when you need app-like features, top speed on every page, or tighter security, or when your team would rather edit structured content in a modern headless CMS. Choose based on how you work, not on trends.",
+      "The biggest risk in any migration is losing search traffic. Before you change anything, export a full list of your URLs from a crawler, your sitemap and Google Search Console, and note which pages bring visitors and links. Every old URL needs a 301 redirect to the most relevant new page, not to the homepage. Keep page titles, meta descriptions, headings and image alt text unless you are deliberately improving them. Carry over structured data and canonical tags. Test the redirect map on a staging site before launch, then check it again on the live site. Small gaps here are the usual cause of ranking drops after a migration.",
+      "After launch, watch closely for the first few weeks. Submit the new sitemap in Search Console, check the coverage and page indexing reports for errors, and look for 404 pages in your server logs or analytics. Fix any missing redirects quickly. Compare traffic to key pages week by week, keeping in mind that some movement is normal while search engines process the change. Keep the old site backed up but not publicly reachable, so it does not compete with the new one. Finally, set a simple routine for updates and backups, so the new site does not slowly drift back into the state that caused the move."
+    ],
+    "faqs": [
+      ["Will I lose my Google rankings?", "A careful migration keeps rankings close to where they were. We map every old URL to a new one with a 301 redirect, keep titles and metadata, carry over structured data and check Search Console after launch. Short-term movement can happen while search engines process the change, which is why we monitor and fix issues quickly."],
+      ["Should I leave WordPress or rebuild it?", "Rebuild WordPress if your team likes its editor and you mostly publish pages and posts. Move to a custom site with a headless CMS if you need app-like features, maximum speed or tighter security. We recommend one option in the audit, with reasons, before you pay for the build."],
+      ["What does the $1,199 include?", "It covers a site with up to 5 page templates, a CMS your team can edit, technical setup and a redirect plan. Extra templates cost $120 each, and moving large amounts of content can be added as a fixed-price data migration. You get the full fixed price before work starts."],
+      ["Can you move my blog posts and images?", "Yes. We migrate pages, blog posts, categories, authors and images, and keep each post's URL or redirect it to the new address. We also bring across titles, meta descriptions and alt text so the content keeps its search value. Internal links inside posts are updated to point at the new addresses."],
+      ["Who will host and maintain the new site?", "The site runs on hosting in your name, and you own all of the code. We can set up hosting for you, and you get 30 days of free bug fixes after launch. After that you can book ongoing support with us or manage it yourself."]
+    ],
+    "keywords": ["wordpress migration", "move off wordpress", "wordpress to headless cms", "website migration without losing seo", "wordpress rebuild", "301 redirect map", "slow wordpress site fix"]
+  },
+  {
+    "slug": "online-school-in-30-days",
+    "sol": "lms-development",
+    "project": "vuy",
+    "related": ["how-to-build-online-course-platform", "lms-development-cost"],
+    "title": "Your Own Online School, Live in 30 Days | From $7,999",
+    "description": "Launch your own branded online school in 30 days: courses, quizzes, certificates, student and teacher roles and Stripe payments. Fixed price from $7,999.",
+    "eyebrow": "Online school package",
+    "h1": "Your own online school, live in 30 days",
+    "lead": "We set up a ready LMS base with courses, quizzes, certificates, user roles and payments, then customize it with your branding and domain. You launch in 30 days and own all of the code.",
+    "price": "From $7,999",
+    "priceNote": "The package price covers the full base listed below; extra features such as live classes or a mobile app are quoted as fixed-price add-ons.",
+    "cta": "Start my online school",
+    "signs": [
+      ["You are paying monthly fees that keep rising", "Course platforms charge per student or take a cut of each sale, and the cost grows as you succeed."],
+      ["Your brand gets lost", "Students see the platform's name and design instead of yours, and you cannot change how key pages work."],
+      ["You need more than one type of user", "You have teachers, admins or assistants who need their own access, not just one owner login."],
+      ["You want to launch soon", "A long custom build does not fit your plans, but off-the-shelf tools do not fit your school either."]
+    ],
+    "includes": [
+      "Included: courses and lessons with video, text and files",
+      "Included: quizzes and automatic certificates on completion",
+      "Included: student, teacher and admin roles with separate dashboards",
+      "Included: Stripe payments for one-off course purchases",
+      "Included: your branding, logo, colors and your own domain",
+      "Included: email notifications for sign-up, purchase and completion",
+      "Custom extra: live classes ($1,100), subscriptions ($1,200), multi-language ($700)",
+      "Custom extra: iOS and Android app ($4,800), data migration ($700)"
+    ],
+    "steps": [
+      ["Kickoff", "We agree on your courses, roles, prices and branding in one planning session, then confirm the fixed price and launch date."],
+      ["Set up and brand", "We set up the LMS base on your domain and apply your design. You pay 30% to start and 40% at the midway review."],
+      ["Add content and test", "You or our team upload the first courses, and we test sign-up, payment, lessons, quizzes and certificates end to end."],
+      ["Launch", "Your school goes live within 30 days. You pay the final 30% at launch and get 30 days of free bug fixes."]
+    ],
+    "body": [
+      "The 30-day timeline works because we start from a proven base instead of a blank page, so most of the time goes into your branding, settings and content. The part most likely to delay launch is not the software but the courses themselves. Before kickoff, have at least one full course ready: lesson titles, videos or written material, quiz questions and the wording for your certificate. Record videos in short pieces of five to fifteen minutes, which are easier for students and easier to update. If your content will take longer, launch with one or two courses and add more after you start taking students.",
+      "Be clear about what you need on day one and what can wait. The base covers what most new online schools need: courses, lessons, quizzes, certificates, three user roles, Stripe payments and your own branding. Features like live classes, monthly subscriptions, multiple languages or a mobile app are useful, but each adds time and cost. Adding them after launch, once real students tell you what they want, is often smarter than guessing in advance. Write a short list of must-have features and a separate list of nice-to-haves, and share both at kickoff so we can give you an accurate fixed price.",
+      "Plan your pricing and policies before the payment screens are built. Decide whether courses are sold one by one or as bundles, whether you offer discounts or coupons, and what your refund policy is. Check which taxes apply where your students live, and write simple terms of use and a privacy policy. Prepare the emails students will receive after sign-up and purchase, because a warm welcome reduces support questions. Finally, think about who will answer student questions once you launch. Owning your school means no platform fees per student, but it also means you are the one students contact when they need help."
+    ],
+    "faqs": [
+      ["What is included in the $7,999 package?", "The package includes courses and lessons, quizzes, automatic certificates, student, teacher and admin roles, Stripe payments for course sales, email notifications, and your branding on your own domain. It is set up, customized and launched within 30 days. Extra features are listed separately with fixed prices so you know the cost in advance."],
+      ["Is 30 days realistic?", "Yes, when your first course content is ready and the feature list stays within the base package. We start from a ready LMS base, so the work is mostly setup, design and testing. Custom extras or late content can extend the timeline, and we tell you the effect on the date before agreeing to any change."],
+      ["Are there monthly platform fees?", "Not from us. You own all of the code, and the school runs on hosting in your name. You pay your own hosting and Stripe's normal payment fees, but there is no per-student charge or share of your sales going to us."],
+      ["Can I add live classes or a mobile app later?", "Yes. Live classes, subscriptions, multi-language support, data migration and an iOS and Android app are available as fixed-price add-ons, either at the start or after launch. Many schools launch with the base first and add features once they see what students actually use."],
+      ["How do payments for the project work?", "You pay 30% to start, 40% at the midway review and 30% at launch. The price is fixed once we agree the scope, and after launch you get 30 days of free bug fixes. Our Virtual University of Yahweh project shows the kind of complete LMS we build."]
+    ],
+    "keywords": ["launch online school", "online school in 30 days", "custom lms package", "build your own online academy", "white label lms", "online course platform with certificates", "lms with stripe payments"]
+  },
+  {
+    "slug": "online-school-workshop",
+    "sol": "lms-development",
+    "project": null,
+    "related": ["how-to-build-online-course-platform", "lms-development-cost"],
+    "title": "Free Workshop: Plan an Online School Without Wasting Money",
+    "description": "Join our free monthly 45-minute online workshop on planning an online school without wasting money: costs, features, platforms and live Q&A. Register now.",
+    "eyebrow": "Free monthly workshop",
+    "h1": "How to plan an online school without wasting money",
+    "lead": "A free 45-minute online workshop for anyone planning to teach online. We walk through the decisions that save or waste the most money, then answer your questions live.",
+    "price": "Free",
+    "priceNote": "The workshop is free and there is no sales pitch you have to sit through; you can leave at any time.",
+    "cta": "Register for the free workshop",
+    "signs": [
+      ["You have quotes that are miles apart", "One developer says a few hundred dollars and another says tens of thousands, and you cannot tell why."],
+      ["You are not sure which platform to choose", "You are comparing course platforms, Moodle, WordPress plugins and custom builds without a clear way to decide."],
+      ["You worry about paying for features nobody uses", "You have a long wish list and want to know what you really need for launch."],
+      ["You want to hear from people who build these systems", "You prefer plain answers to your specific questions over another generic blog post."]
+    ],
+    "includes": [
+      "45-minute live session online, no software to install",
+      "Point 1: choosing between a course platform, Moodle and a custom LMS",
+      "Point 2: the features you need at launch and the ones that can wait",
+      "Point 3: what an online school really costs to build and run",
+      "Point 4: payments, pricing models and owning your student data",
+      "Point 5: a simple launch plan and the common mistakes to avoid",
+      "Live Q&A where you can ask about your own project",
+      "Recording published afterward on our LMS page"
+    ],
+    "steps": [
+      ["Register", "Enter your name and email. The next date is announced to registered people first, and we send it to you by email."],
+      ["Get the link", "Before the session you receive the joining link and a reminder, plus a short question form if you want your project discussed."],
+      ["Join live", "Spend 45 minutes on the five-point plan, then ask your questions in the live Q&A."],
+      ["Watch the recording", "Recordings are published afterward on our LMS page, so you can rewatch or share them with your team."]
+    ],
+    "body": [
+      "This workshop is for school owners, trainers, coaches, tutoring businesses and training managers who are planning an online school or course platform, or who already have one that is not working well. You do not need any technical knowledge. We cover the decisions that have the biggest effect on cost: which type of platform to use, which features to build first, and how to avoid paying for things you do not need yet. If you already have quotes from developers, bring them; seeing how prices are built makes it much easier to compare offers fairly and spot what is missing from a cheap one.",
+      "The most expensive mistake in online school projects is building everything at once. A long feature list feels safe, but every extra feature adds cost, time and things to maintain, and many are rarely used. A better approach is to launch with the core: courses, lessons, quizzes, certificates, user roles and payments. Then add live classes, subscriptions, apps or extra languages once real students show you what they need. In the workshop we show how to sort a wish list into must-haves and later additions, using the same method we use when we price our own LMS projects.",
+      "Registration is simple. Enter your name and email and we will send you the date of the next session, which is announced to registered people first, along with the joining link. The session is held online every month, lasts 45 minutes and ends with live Q&A. If you cannot attend live, register anyway: recordings are published afterward on our LMS page, and registered people are told when each one is ready. If you want your own project discussed, send a short description when you register. We may use it as an example, without your name unless you agree."
+    ],
+    "faqs": [
+      ["Is the workshop really free?", "Yes. There is no fee and no card is needed. We run it because many people planning online schools make the same costly mistakes, and a short session helps them avoid those. If you later want help building your school, you can ask, but there is no obligation."],
+      ["When is the next workshop?", "The workshop runs monthly. The next date is announced to registered people first and sent by email along with the joining link. Register with your name and email and you will receive the date, a reminder before the session and a link to the recording afterward."],
+      ["What if I cannot attend live?", "Register anyway. Recordings are published afterward on our LMS page, and registered people receive an email when each recording is ready. You will miss the live Q&A, but you can send your question when you register and we will try to answer it during the session."],
+      ["Who is the workshop for?", "It is for school owners, tutors, coaches, training companies and managers planning internal training. It suits people starting from scratch and those whose current platform is too costly or limited. You do not need any technical knowledge; we explain everything in plain language and keep jargon to a minimum."],
+      ["Will you try to sell me something?", "The workshop is educational. We explain options honestly, including when an off-the-shelf course platform or Moodle is the better choice. At the end we mention how to contact us if you want a fixed-price quote, and that is all."]
+    ],
+    "keywords": ["free online school workshop", "how to plan an online school", "online school cost", "start an online academy", "lms planning webinar", "online course platform workshop"]
+  }
+]

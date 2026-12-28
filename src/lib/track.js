@@ -1,4 +1,5 @@
 import { SITE } from '@/data/site';
+import { waText } from '@/lib/wa';
 
 // Lead tracking. Every WhatsApp, email and phone click is saved for the admin dashboard (with its page),
 // and, when SITE.ga4 holds a Measurement ID, sent to Google Analytics 4 with the same page.
@@ -31,6 +32,8 @@ export function watchContactClicks() {
   document.addEventListener('click', (e) => {
     const a = e.target.closest?.('a[href]'); if (!a) return;
     const h = a.getAttribute('href');
+    // A bare WhatsApp link gets a message that matches the page, e.g. "Hi, I'm interested in an LMS for my school."
+    if (/^https:\/\/wa\.me\/\d+\/?$/.test(h)) a.setAttribute('href', `${h.replace(/\/$/, '')}?text=${encodeURIComponent(waText(location.pathname))}`);
     const type = /wa\.me|whatsapp\.com/.test(h) ? 'whatsapp' : h.startsWith('mailto:') ? 'email' : h.startsWith('tel:') ? 'phone' : null;
     if (type) trackClick(type, (a.getAttribute('aria-label') || a.textContent || '').trim().slice(0, 80));
   }, { capture: true });

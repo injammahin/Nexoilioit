@@ -1,4 +1,6 @@
 ai-agent-assist-for-call-centres|AI Development|ai-automation|AI Agent Assist for Call Centres: Real-Time Help, Summaries and QA|AI Agent Assist for Call Centres: Real-Time Help and QA|How call centres use AI agent assist for live answer suggestions, call summaries and quality scoring, with a priced example, rollout steps and pitfalls.|ai agent assist call centre;ai for call centers;real time agent assist ai;ai call summary software;contact center ai cost;ai call quality monitoring;ai for customer service agents
+TLDR: AI agent assist gives call center agents live help during calls: it transcribes the conversation, suggests answers from your knowledge base, fills in the CRM and writes the after-call summary. It does not replace agents. It shortens training, cuts after-call work and makes quality more consistent, which often makes it the safest first AI project.
+
 AI agent assist gives call centre agents live help during calls: it transcribes the conversation, suggests answers from your knowledge base, fills in the CRM and writes the after-call summary. Instead of replacing agents, it shortens training time, cuts after-call work and makes quality more consistent. For contact centres with many new agents or complex products, it is often the safest first AI project.
 
 ## Why agent assist comes before full automation

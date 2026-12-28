@@ -1,0 +1,914 @@
+[
+  {
+    "slug": "paid-trial-week",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": [
+      "agency-vs-freelancer-vs-in-house-developers",
+      "red-flags-when-hiring-software-developers",
+      "questions-to-ask-software-development-company",
+      "fixed-price-vs-time-and-materials-vs-dedicated"
+    ],
+    "title": "Paid Trial Week: Test Our Software Team From $299",
+    "description": "Test our team on a small fixed-price task before you commit to a big project. About one week, $299 to $999, and the fee is credited if you continue.",
+    "eyebrow": "Paid trial week",
+    "h1": "Test our team with a paid trial week",
+    "lead": "Before you trust anyone with a large software project, give them a small real task and watch how they work. Our paid trial week is a fixed-price piece of work, about one week long, so you can judge our code, communication and speed with little at risk.",
+    "price": "$299 to $999",
+    "priceNote": "The trial fee is credited against your main project if you continue with us.",
+    "cta": "Plan my trial task",
+    "signs": [
+      [
+        "You have been burned before",
+        "A previous developer promised a lot and delivered little. You want proof of how we work before you sign a large contract."
+      ],
+      [
+        "Your project is big and the budget is real",
+        "You are about to spend several thousand dollars and want to see real work from the team first, not just a sales call."
+      ],
+      [
+        "You need to convince a partner or boss",
+        "A finished trial task gives you something concrete to show the people who approve the budget."
+      ],
+      [
+        "You have one small job waiting anyway",
+        "A bug fix, a new screen, an integration or a prototype is a natural trial and is useful whether or not you continue."
+      ]
+    ],
+    "includes": [
+      "Short call to pick a task that fits one week",
+      "Written scope and fixed price before any work starts",
+      "Work done by the same senior developers who would build your main project",
+      "Daily progress updates in WhatsApp, Slack or email",
+      "Working result deployed or delivered with the source code",
+      "Short handover note explaining what was built and how",
+      "Honest feedback on the larger project and a fixed quote if you want one",
+      "Trial fee credited against the main project if you continue"
+    ],
+    "steps": [
+      [
+        "Choose the task",
+        "We agree on a small, real piece of work: a feature, a fix, a prototype screen or an integration that can be finished in about a week."
+      ],
+      [
+        "Fix the price",
+        "You get a written scope and one fixed price between $299 and $999. Small trial tasks are paid in full at the start."
+      ],
+      [
+        "We build it",
+        "Our senior team does the work, shares updates every day and asks questions when something is unclear, just as we would on a full project."
+      ],
+      [
+        "You decide",
+        "You review the result and keep the code. If you want to continue, we quote the main project and credit the trial fee."
+      ]
+    ],
+    "body": [
+      "A sales call tells you how a company talks. A trial week tells you how it works. In one week you can see whether the developers ask good questions, whether updates arrive without chasing, whether the code is clean and whether the deadline holds. These are the things that decide how a six month project goes, and they are hard to judge from a portfolio. The trial is paid because paid work gets the same attention as a real project. Free test tasks are usually rushed or handed to junior staff, which tells you nothing useful about the team you would actually get.",
+      "The best trial task is something you need anyway. Good examples are a single new screen in an existing app, connecting a payment gateway or another tool, fixing a stubborn bug, building a clickable prototype of your main idea, or turning one manual process into a small working tool. Avoid tasks that only make sense as part of a larger system, because then you pay for a piece you cannot use. We help you pick a task where the result has value on its own, so the money is well spent even if you decide not to go further with us.",
+      "If the trial goes well and you want the main project, we write a fixed-price quote within 24 hours and credit the full trial fee against it. Larger projects are paid 30% at the start, 40% midway and 30% at launch, and you own the code. If you only need occasional small changes after that, we also work at $29 per hour. If the trial shows that we are not the right fit, you still keep the finished work and the source code, and you leave with a clearer picture of what your project needs from any team."
+    ],
+    "faqs": [
+      [
+        "Why is the trial paid and not free?",
+        "Paid work gets proper attention from senior developers, the same people who would build your main project. Free test tasks tend to be rushed or given to juniors, so they show you little about the real team. A small fee keeps it fair for both sides and the fee is credited if you continue."
+      ],
+      [
+        "What does the trial fee depend on?",
+        "It depends on the size of the task. A single bug fix or small integration sits near $299, while a prototype screen with a backend or a small working tool sits closer to $999. You always get the scope and the fixed price in writing before we start."
+      ],
+      [
+        "Do I own the code from the trial?",
+        "Yes. You receive the source code and any deployment notes at the end of the trial week, whether or not you continue with us. If the task is inside your existing codebase, we commit to your repository so the work stays with you."
+      ],
+      [
+        "How is the fee credited?",
+        "If you start a main project with us after the trial, we subtract the full trial fee from the first payment. For example, a $799 trial against a $5,000 project means the 30% start payment is reduced by $799."
+      ],
+      [
+        "Can the trial be part of my bigger project?",
+        "Yes, and that is often the best choice. We pick a piece of the main project that works on its own, such as the login and first screen, a key integration or a prototype. If you continue, we build on it rather than starting again."
+      ]
+    ],
+    "keywords": [
+      "paid trial software developers",
+      "test software development team",
+      "trial project before hiring developers",
+      "small fixed price software task",
+      "hire developers trial week",
+      "software agency trial"
+    ]
+  },
+  {
+    "slug": "second-opinion",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": [
+      "software-estimation-how-agencies-quote",
+      "hidden-costs-of-cheap-software-development",
+      "questions-to-ask-software-development-company",
+      "technical-due-diligence-checklist"
+    ],
+    "title": "Software Quote Review: Get a $149 Second Opinion",
+    "description": "Got a software quote or plan from another company? For $149 we review it in 2 working days: scope gaps, a fair price range, risks and questions to ask.",
+    "eyebrow": "Second opinion",
+    "h1": "A second opinion on your software quote",
+    "lead": "You have a quote, proposal or technical plan from another company and you are about to sign. For $149 we read it closely and tell you, in plain language, what is missing, whether the price is fair and what to ask before you pay.",
+    "price": "$149 per review",
+    "priceNote": "One fixed fee for one quote or plan, with the written review delivered within 2 working days.",
+    "cta": "Get my quote reviewed",
+    "signs": [
+      [
+        "The quote is a single number",
+        "It gives a total but no breakdown of features, screens or weeks, so you cannot tell what you are actually paying for."
+      ],
+      [
+        "Two quotes are far apart",
+        "One company says $3,000 and another says $15,000 for what sounds like the same thing, and you do not know which to trust."
+      ],
+      [
+        "The plan is full of terms you do not know",
+        "Microservices, Kubernetes, headless, native: you cannot tell if the choices fit your project or just raise the bill."
+      ],
+      [
+        "You are about to pay a large deposit",
+        "Once the money is gone it is hard to change course. A short review now is cheaper than a failed project later."
+      ]
+    ],
+    "includes": [
+      "Careful read of the quote, proposal or technical plan you send",
+      "List of scope gaps: features, screens or services that are missing or vague",
+      "Fair price range for the work as described, with reasoning",
+      "Risk check on timeline, technology choices and payment terms",
+      "Notes on code ownership, hosting, handover and support terms",
+      "List of specific questions to ask the company before you sign",
+      "Written review in plain English within 2 working days",
+      "Short follow-up call to go through the findings if you want one"
+    ],
+    "steps": [
+      [
+        "Send the documents",
+        "Share the quote, proposal, contract draft or technical plan, plus a few lines on what you want the software to do."
+      ],
+      [
+        "Pay the fixed fee",
+        "The review costs $149. We confirm receipt and tell you when the review will arrive."
+      ],
+      [
+        "We review it",
+        "A senior developer reads every line, compares it to what the project needs and checks the price, risks and terms."
+      ],
+      [
+        "You get the report",
+        "Within 2 working days you receive a written review with gaps, a fair price range, risks and the questions to ask next."
+      ]
+    ],
+    "body": [
+      "Most software quotes are not wrong on purpose. They are written fast, they assume things nobody said out loud, and they leave out the parts that cause trouble later: admin screens, user roles, data migration, testing, hosting, and what happens after launch. A quote can look cheap because half the work is missing, or expensive because it plans for scale you will not need for years. A review from someone who builds software every day helps you see which one you are looking at. We are not trying to replace the company you are talking to. Our job is to make sure you understand what you are buying.",
+      "In the review we go through the document line by line. We list what is clearly included, what is vague and what is missing. We give a fair price range for the work as described, based on what similar projects cost us, such as a web application from $3,999 or an ERP system from $7,999. We look at the timeline, the technology choices and the payment terms, and flag anything unusual, like a large deposit with no milestones or no clear statement that you own the code. Then we write the exact questions to ask, so you can go back to the company with confidence.",
+      "Bring us anything from a one page quote to a long technical plan. It works for websites, mobile apps, custom software, ERP and CRM systems, online stores and AI projects. You can send it from anywhere in the world, and quotes in Bangladesh taka are fine too. If the review shows the quote is solid, that is a good result and we will say so plainly. If you would like us to quote the same project afterwards, we can, but there is no pressure and the review stands on its own. Everything you send stays private and is never shared with the other company."
+    ],
+    "faqs": [
+      [
+        "Will you just tell me to hire you instead?",
+        "No. The review is a paid, independent opinion and we write it as if we had no interest in the project. If the quote is fair and complete, we say so. You can ask us for our own quote afterwards, but the review never depends on it and we do not push."
+      ],
+      [
+        "What can I send for review?",
+        "A quote, a proposal, a statement of work, a contract draft, a technical architecture plan or a feature list with a price. Screenshots, PDFs and Word files all work. One review covers one company's quote or plan. Comparing two quotes side by side counts as two reviews."
+      ],
+      [
+        "How do you know what a fair price is?",
+        "We build these projects ourselves and publish our own starting prices, so we know what the work takes in weeks and screens. We give a range rather than one number, because price depends on location, team seniority and quality. We explain the reasoning so you can judge it yourself."
+      ],
+      [
+        "Is my information kept private?",
+        "Yes. We use your documents only for the review and never contact the other company or share anything with them. If the quote is under a confidentiality agreement, tell us and we can sign a short NDA before you send it."
+      ],
+      [
+        "What if I need the review faster?",
+        "The standard time is 2 working days. If you have a signing deadline sooner than that, tell us when you send the documents. For short quotes we can often turn it around faster, and we will tell you honestly if we cannot meet your date."
+      ]
+    ],
+    "keywords": [
+      "software quote review",
+      "second opinion software proposal",
+      "is my software quote fair",
+      "review development proposal",
+      "software project quote check",
+      "technical plan review",
+      "software cost second opinion"
+    ]
+  },
+  {
+    "slug": "multi-branch-software",
+    "sol": "erp-development",
+    "project": null,
+    "related": [
+      "crm-vs-erp-which-does-your-business-need",
+      "inventory-management-software-development-cost",
+      "pos-system-development-cost",
+      "hr-payroll-software-development-cost"
+    ],
+    "title": "Multi-Branch Business Software for Franchises",
+    "description": "One system for every branch: central dashboard, per-branch stock, staff, sales, roles and reports. Built for franchises and chains, from $7,999.",
+    "eyebrow": "Multi-branch software",
+    "h1": "One system for all your branches",
+    "lead": "When you run several branches, every location tends to grow its own spreadsheets, apps and habits. We build one system where each branch manages its own stock, staff and sales, and head office sees everything in one place.",
+    "price": "From $7,999",
+    "priceNote": "The base covers an ERP with 3 modules; extra modules start at $1,760 and each new branch is a rollout task priced in the quote.",
+    "cta": "Plan my multi-branch system",
+    "signs": [
+      [
+        "Head office waits for reports",
+        "Branch managers send numbers by email or WhatsApp at the end of the week, and they rarely match."
+      ],
+      [
+        "Stock is a guess between branches",
+        "One location runs out while another has too much, and nobody can move stock without phone calls."
+      ],
+      [
+        "Every branch does it differently",
+        "Prices, discounts and processes drift apart, which makes a franchise hard to control and hard to grow."
+      ],
+      [
+        "Opening a new branch is slow",
+        "Each new location means setting up new tools, new logins and new spreadsheets from scratch."
+      ]
+    ],
+    "includes": [
+      "Central dashboard with sales, stock and staff numbers for every branch",
+      "Per-branch stock with transfers between branches and low stock alerts",
+      "Staff records, shifts and branch assignments",
+      "Sales and orders by branch, by day and by product",
+      "Roles and permissions: owner, head office, branch manager, staff",
+      "Reports you can filter by branch, region or the whole business",
+      "Branch setup tool so new locations go live in days",
+      "Source code, hosting setup and handover documents you own"
+    ],
+    "steps": [
+      [
+        "Map the branches",
+        "We study how one or two branches and head office work today, what they share and what must stay separate."
+      ],
+      [
+        "Fix the scope and price",
+        "You get a written plan with modules, roles and a fixed price, plus a per-branch rollout price for new locations."
+      ],
+      [
+        "Build and pilot",
+        "We build the system and run it first in one pilot branch, fixing issues before everyone depends on it."
+      ],
+      [
+        "Roll out branch by branch",
+        "We bring the other branches on one at a time, move their data in and train each manager."
+      ]
+    ],
+    "body": [
+      "Multi-branch software is mostly about one question: what is shared and what belongs to each branch. Products, prices and policies are usually set by head office. Stock, staff, cash and daily sales belong to the branch. Some things, like customer records or loyalty points, could go either way. We settle these rules with you before any code is written, because they decide how the database is built. Getting them right means a branch manager sees only their own location, while the owner can compare all branches side by side without exporting anything. Getting them wrong is what makes many off-the-shelf systems feel awkward for chains.",
+      "The base price of $7,999 covers an ERP system with 3 modules, which for most chains means sales and orders, inventory, and staff. Extra modules such as accounting and invoicing, HR and payroll, or CRM start at $1,760 each. Roles and permissions are included in the multi-branch design because they are central to it. Each branch rollout covers setup, data import and training for that location, and is priced per branch in the quote. Payments are 30% at the start, 40% midway and 30% at launch. You own the code, so adding the twentieth branch later does not mean paying per location to a software vendor forever.",
+      "This works for franchises, retail chains, restaurant groups, pharmacies, clinics with several locations, training centres and service businesses with regional offices. It also works if you have two branches today and plan to have ten. We design the system so that adding a branch is a setup task, not a rebuild. If your branches already use a POS, an accounting tool or an online store, we can connect to it rather than replace it, so each location keeps the tools staff already know. A pilot in one branch first keeps the risk low and shows you real results before the full rollout."
+    ],
+    "faqs": [
+      [
+        "How much does each extra branch cost?",
+        "Each branch rollout covers setting up the location, importing its stock and staff data, and training the manager. The price depends on how much data each branch has and whether training is on site or online, and it is fixed in your quote. Because you own the code, there is no ongoing per-branch license fee."
+      ],
+      [
+        "Can each branch see only its own data?",
+        "Yes. Roles and permissions control who sees what. A branch manager sees their own stock, staff and sales. A regional manager can see a group of branches. The owner and head office see everything. We agree these rules with you at the start."
+      ],
+      [
+        "Will it work if the internet drops at a branch?",
+        "The system runs in the browser and needs a connection for live numbers. If some branches have unreliable internet, tell us early. We can add offline support for key screens like sales, which then sync when the connection returns. This adds to the scope and is priced in the quote."
+      ],
+      [
+        "Can it connect to the POS we already use?",
+        "Often, yes. Many POS, accounting and e-commerce tools offer an API we can pull sales and stock from. Third-party integrations start at $950 each. If your current POS has no way to export data, we may suggest building sales into the new system instead."
+      ],
+      [
+        "How long does it take?",
+        "A base ERP with 3 modules starts at about 8 weeks. After that, we run a pilot branch for a short period, then roll out the rest one at a time. A business with five branches can usually be fully live within three to four months, depending on modules and data."
+      ]
+    ],
+    "keywords": [
+      "multi branch business software",
+      "franchise management software",
+      "software for multiple locations",
+      "multi branch inventory system",
+      "chain store management system",
+      "central dashboard for branches",
+      "franchise ERP development"
+    ]
+  },
+  {
+    "slug": "whatsapp-ordering-system",
+    "sol": "ecommerce-development",
+    "project": null,
+    "related": [
+      "whatsapp-marketing-for-small-business",
+      "restaurant-online-ordering-system-development",
+      "ai-chatbot-website-vs-whatsapp",
+      "add-online-payments-to-website-cost"
+    ],
+    "title": "WhatsApp Ordering System for Shops, From $1,999",
+    "description": "Let customers order in WhatsApp while you manage orders, payments and delivery on one screen. Catalog link, Business API or click-to-chat, from $1,999.",
+    "eyebrow": "WhatsApp ordering",
+    "h1": "A WhatsApp ordering system for your shop",
+    "lead": "Your customers already message you on WhatsApp to order. We give them a simple way to pick products and place the order there, and give you one screen to manage every order, payment and delivery.",
+    "price": "From $1,999",
+    "priceNote": "Includes a product catalog, order screen and one ordering flow; WhatsApp Business API message fees, if used, are paid by you directly to the provider.",
+    "cta": "Plan my WhatsApp ordering",
+    "signs": [
+      [
+        "Orders get lost in the chat",
+        "Messages pile up, some orders are missed, and you scroll back for hours to find what a customer asked for."
+      ],
+      [
+        "You type the same answers all day",
+        "Prices, sizes, stock and delivery charges are asked again and again, by every customer."
+      ],
+      [
+        "Payments are hard to track",
+        "Customers send screenshots of transfers, and matching them to orders takes time and causes mistakes."
+      ],
+      [
+        "Delivery status lives in your head",
+        "You cannot easily see which orders are packed, sent or paid, and staff cannot help without asking you."
+      ]
+    ],
+    "includes": [
+      "Mobile-friendly product catalog with prices, photos and stock",
+      "Ordering flow that sends a clean, complete order into WhatsApp",
+      "Owner screen listing every order with status: new, paid, packed, sent, delivered",
+      "Payment tracking, with an online payment option if you want it",
+      "Delivery details, charges by area and rider or courier notes",
+      "Automatic order confirmations and status updates by WhatsApp or SMS",
+      "Staff logins so team members can handle orders without your phone",
+      "Simple daily and monthly sales reports"
+    ],
+    "steps": [
+      [
+        "Choose the setup",
+        "We look at your order volume and pick the right approach: catalog link with click-to-chat, or the WhatsApp Business API."
+      ],
+      [
+        "Add your products",
+        "We set up the catalog with your products, prices, delivery areas and payment options, and import your list if you have one."
+      ],
+      [
+        "Build the order screen",
+        "We build the owner and staff screen and connect it to WhatsApp so every order lands in one place."
+      ],
+      [
+        "Launch and train",
+        "We test with real orders, train you and your staff, and share the catalog link with your customers."
+      ]
+    ],
+    "body": [
+      "There are three common ways to take orders through WhatsApp, and the right one depends on how many orders you get. The simplest is a catalog link: customers browse a small web page, add items and tap a button that opens WhatsApp with the full order already written. This is click-to-chat, it needs no approval from Meta and has no message fees. For busier shops, the WhatsApp Business API lets the system send automatic confirmations and status updates, and lets several staff handle chats. It needs a verified business and has per-conversation fees paid to Meta or a provider. We explain both clearly and start with what fits today.",
+      "The part that saves the most time is the owner screen. Every order arrives in one list with the customer name, phone, items, total, delivery address and payment status. You or your staff move it from new to paid, packed, sent and delivered with one tap, and the customer can get an update at each step. Payments can be cash on delivery, a bank transfer you mark as received, or online payment through a gateway such as Stripe, or bKash and SSLCommerz for shops in Bangladesh. Online payment is an add-on at $650. At the end of the day you see what sold, what is unpaid and what still needs to go out.",
+      "This fits clothing and fashion shops, home bakers and food businesses, grocery and pharmacy delivery, gift shops, and any seller who already gets most orders through WhatsApp or Facebook. It is often a better first step than a full online store, because customers keep using the app they trust and you keep the personal conversation. If you later want a full store, the products and order data move across, and our e-commerce stores start at $1,599. Payments for the build are 30% at the start, 40% midway and 30% at launch, and you own the code and your customer data."
+    ],
+    "faqs": [
+      [
+        "Do I need the WhatsApp Business API?",
+        "Not always. If you get a manageable number of orders a day, a catalog link with click-to-chat works well and has no message fees. If you want automatic updates, several staff on one number or high order volume, the Business API is the better fit. We help you decide before building."
+      ],
+      [
+        "What are the monthly costs?",
+        "With click-to-chat, you pay only for hosting, which is usually small. With the Business API, Meta charges per conversation, either directly or through a provider, and those fees are billed to you, not marked up by us. We estimate them with you based on your order volume before launch."
+      ],
+      [
+        "Can customers pay online?",
+        "Yes. We can add online payment through Stripe, or local gateways such as bKash or SSLCommerz in Bangladesh, as a $650 add-on. Many shops start with cash on delivery and bank transfer, marked as paid on the order screen, and add online payment later."
+      ],
+      [
+        "Can my staff manage orders too?",
+        "Yes. Each staff member gets their own login to the order screen, so they can update orders, check payments and arrange delivery without using your phone. You can limit what each person can see or change, and every change is recorded."
+      ],
+      [
+        "Will this replace my Facebook or Instagram orders?",
+        "It can bring them together. You can share the same catalog link on Facebook, Instagram, your website and in WhatsApp status. Wherever the customer starts, the order ends up on the same screen, so you stop tracking orders across several apps."
+      ]
+    ],
+    "keywords": [
+      "whatsapp ordering system",
+      "whatsapp order management for shops",
+      "take orders on whatsapp",
+      "whatsapp catalog ordering",
+      "whatsapp business api ordering",
+      "whatsapp shop software",
+      "f-commerce order management"
+    ]
+  },
+  {
+    "slug": "excel-to-software",
+    "sol": "custom-software-development",
+    "project": null,
+    "related": [
+      "no-code-vs-custom-development",
+      "custom-software-development-cost-2027",
+      "how-to-write-a-product-brief",
+      "workflow-automation-software-development"
+    ],
+    "title": "Excel to Software: Turn Your Spreadsheet Into an App",
+    "description": "Send us your spreadsheet and we will turn it into a simple app with logins, forms, validation, reports and history. Free review first, from $2,499.",
+    "eyebrow": "Excel to software",
+    "h1": "Turn your spreadsheet into a simple app",
+    "lead": "Almost every business runs something important on a spreadsheet that has grown too big, too fragile or too shared. Send it to us, and we will turn it into a simple web app with proper logins, forms, checks and reports, without changing how you work.",
+    "price": "From $2,499",
+    "priceNote": "The spreadsheet review is free, and you get a fixed price for the app before any work starts.",
+    "cta": "Send my spreadsheet",
+    "signs": [
+      [
+        "One wrong edit breaks everything",
+        "Someone deletes a formula or types in the wrong column, and the totals are wrong for weeks before anyone notices."
+      ],
+      [
+        "Several people edit the same file",
+        "Copies multiply, nobody knows which version is current, and changes overwrite each other."
+      ],
+      [
+        "Only one person understands it",
+        "The sheet was built by someone who has left or is too busy, and nobody else dares to touch it."
+      ],
+      [
+        "It has become slow and huge",
+        "Thousands of rows, many tabs and long formulas make it slow to open and hard to use on a phone."
+      ]
+    ],
+    "includes": [
+      "Free review of your spreadsheet and how your team uses it",
+      "User logins with roles, so each person sees and edits only what they should",
+      "Clean data entry forms that work on desktop and phone",
+      "Validation rules that stop wrong or missing data at the source",
+      "Your formulas rebuilt as reliable calculations",
+      "Reports, filters and exports to Excel or PDF",
+      "Full history of who changed what and when",
+      "Import of your existing data from the spreadsheet"
+    ],
+    "steps": [
+      [
+        "Send the spreadsheet",
+        "Share a copy of the file, with sample or real data, and tell us who uses it and what for."
+      ],
+      [
+        "Free review",
+        "We study the tabs, formulas and workflow, then send a short summary of what the app would do and a fixed price."
+      ],
+      [
+        "We build the app",
+        "We build the screens, rules and reports, keeping the layout familiar so your team feels at home."
+      ],
+      [
+        "Move your data and launch",
+        "We import your existing data, check the numbers match the spreadsheet, and train your team."
+      ]
+    ],
+    "body": [
+      "Spreadsheets are a great way to start. They are flexible, everyone knows them and they cost nothing. The trouble starts when a sheet becomes the real system for orders, stock, jobs, students, payroll or client records. At that point it needs things spreadsheets are bad at: controlled access, rules that prevent mistakes, a record of changes and a way for many people to work at once. An app gives you those things while keeping the logic you have already worked out. In a way, your spreadsheet is the best possible requirements document, because it shows exactly what you track and how you calculate it.",
+      "The free review is where we learn your process. We open every tab, follow the formulas and look for the hidden rules, like the column that must never be blank or the total that only the manager should change. Then we send a short summary of what the app would include and a fixed price. A typical spreadsheet app starts at $2,499 and covers logins, a few data entry forms, validation, calculations, reports and a change history. Larger sheets with many linked tabs, approval steps or integrations with other tools cost more, and we tell you exactly why. Payments are 30% at the start, 40% midway and 30% at launch.",
+      "Good examples include job and project trackers, stock and order sheets, quotation and pricing calculators, student or member records, staff rosters and leave trackers, sales pipelines, and inspection or audit checklists. If your team also uses Google Forms, email or WhatsApp to collect the data that ends up in the sheet, the app can replace those steps too. You own the code and the data. You can still export everything to Excel at any time, so accountants and managers who prefer spreadsheets for analysis keep their workflow. For small changes after launch, we work at $29 per hour."
+    ],
+    "faqs": [
+      [
+        "Is the spreadsheet review really free?",
+        "Yes. You send the file, we study it and reply with a short summary of the app and a fixed price, usually within a couple of working days. There is no charge and no obligation. If the sheet works well as it is, we will tell you that too."
+      ],
+      [
+        "Is my data safe if I send the spreadsheet?",
+        "We use the file only to understand your process and price the app, and we delete it if you do not go ahead. If the data is sensitive, you can replace names and numbers with sample data, as long as the structure and formulas stay the same. We can also sign an NDA."
+      ],
+      [
+        "Will the numbers match my spreadsheet?",
+        "That is a key part of our testing. Before launch we run your real data through the app and compare the results with the spreadsheet line by line. If there are differences, we find out why. Sometimes they reveal an old error in the sheet, which we show you."
+      ],
+      [
+        "Can we still use Excel after the app is built?",
+        "Yes. Every report and list can be exported to Excel or CSV, so you can keep doing analysis or sending files to your accountant. The difference is that the app becomes the one true source of data, and exports are copies rather than competing versions."
+      ],
+      [
+        "Why not use a no-code tool instead?",
+        "No-code tools can work for simple cases and we will say so if one fits. They get expensive per user, can be limited for complex rules and keep your data on their platform. A custom app costs more at the start, but has no per-user fees and you own it."
+      ]
+    ],
+    "keywords": [
+      "excel to software",
+      "convert spreadsheet to app",
+      "excel to web app",
+      "replace excel with software",
+      "spreadsheet to database app",
+      "google sheets to app",
+      "custom app from excel"
+    ]
+  },
+  {
+    "slug": "business-dashboard",
+    "sol": "web-application-development",
+    "project": null,
+    "related": [
+      "reporting-dashboard-feature-cost",
+      "text-to-sql-ai-dashboard-for-business",
+      "admin-panel-development-cost",
+      "custom-api-development-services"
+    ],
+    "title": "Business Dashboard for Sales, Stock and Staff Numbers",
+    "description": "See sales, stock and staff numbers in one dashboard, pulled from the tools you already use like POS, Shopify, QuickBooks and Google Sheets. From $1,999.",
+    "eyebrow": "Business dashboard",
+    "h1": "All your business numbers in one dashboard",
+    "lead": "Most owners check four or five apps to understand one day of business. We build one dashboard that pulls sales, stock and staff numbers from the tools you already use, so you see what matters in one place.",
+    "price": "From $1,999",
+    "priceNote": "Covers one dashboard with up to two connected data sources; each extra connection is priced in the quote.",
+    "cta": "Plan my dashboard",
+    "signs": [
+      [
+        "You open five apps every morning",
+        "Sales are in the POS, orders in Shopify, money in QuickBooks and staff hours in a sheet, and none of them talk to each other."
+      ],
+      [
+        "Reports arrive late",
+        "You only know how last month went when someone finally puts the numbers together, which is too late to act."
+      ],
+      [
+        "Everyone has a different number",
+        "Sales, finance and the warehouse each quote different totals because they use different sources."
+      ],
+      [
+        "You want to start small",
+        "You need better software but do not want a big project yet. A dashboard is a useful first step that can grow."
+      ]
+    ],
+    "includes": [
+      "One web dashboard that works on desktop and phone",
+      "Connections to your existing tools such as POS, Shopify, QuickBooks or Google Sheets",
+      "Key numbers: sales, margins, stock levels, top products, staff hours or performance",
+      "Charts and tables with filters by date, branch, product or staff member",
+      "Automatic data refresh on a schedule you choose",
+      "Logins and roles, so managers see only their area",
+      "Alerts by email or WhatsApp when a number crosses a limit",
+      "Exports to Excel and PDF for meetings and accountants"
+    ],
+    "steps": [
+      [
+        "Pick the numbers",
+        "We sit with you and agree the 8 to 15 numbers you actually use to run the business, and where each one comes from."
+      ],
+      [
+        "Check the data",
+        "We connect to your tools, check that the data can be pulled cleanly and confirm the fixed price."
+      ],
+      [
+        "Build the dashboard",
+        "We build the screens, charts and filters, and set the data to refresh automatically."
+      ],
+      [
+        "Launch and refine",
+        "You use it for a couple of weeks, and we adjust layouts and numbers based on what you really look at."
+      ]
+    ],
+    "body": [
+      "A good dashboard is not a wall of charts. It answers a few questions you ask every day: how much did we sell, what is running low, who is performing, and where is money stuck. The hardest part is not the design but the data. Each of your tools stores numbers in its own way, and the same product or customer can have different names in different places. We spend the first part of the project matching these up, so the totals in the dashboard agree with your POS and your accounts. When they do not, we show you why, which is often useful in itself.",
+      "The starting price of $1,999 covers one dashboard with logins and up to two connected data sources, for example your POS and a Google Sheet of staff hours. Common sources include Shopify, WooCommerce, QuickBooks, Xero, Google Sheets, Excel files and most POS systems that offer an API or export. If a tool has no way to export data, we tell you before you pay. Extra connections and features such as alerts or per-branch views are priced in the quote. Payments are 30% at the start, 40% midway and 30% at launch, you own the code and your data never sits on a dashboard vendor's platform.",
+      "A dashboard is often the first project of a longer relationship, and that is by design. Once you can see your numbers clearly, the next problem usually becomes obvious: stock that should reorder itself, a manual approval that slows staff down, or a spreadsheet that should be an app. Because the dashboard is already connected to your data, those next steps cost less. We build it as a small web application, so it can grow into a fuller system later, with new modules added rather than starting over. If you only need occasional changes to charts or numbers later, we work at $29 per hour."
+    ],
+    "faqs": [
+      [
+        "Which tools can you pull data from?",
+        "Most tools that offer an API or a regular export: Shopify, WooCommerce, QuickBooks, Xero, Google Sheets, Excel files, Stripe, many POS systems and custom databases. During the free scoping call we check each of your tools. If one has no way to share data, we say so and suggest a workaround."
+      ],
+      [
+        "How often does the data update?",
+        "It depends on the source. Many tools allow updates every few minutes, others once an hour or once a day. For most owners, hourly or daily is plenty. We set a refresh schedule that fits each source and show the last update time on every screen."
+      ],
+      [
+        "Why not just use Power BI or Looker Studio?",
+        "Those tools are good if someone on your team can set them up and maintain them. Many owners do not have that person, and per-user licenses add up. We can also build on top of those tools if you prefer. A custom dashboard fits your exact numbers and you own it."
+      ],
+      [
+        "Can different managers see different numbers?",
+        "Yes. Logins and roles are included. A branch manager can see only their branch, a sales lead only sales, and the owner everything. You decide who sees what, and an admin on your team can change those permissions later from the settings screen, without waiting for us."
+      ],
+      [
+        "What happens after the dashboard is built?",
+        "You use it, and we adjust it in the first couple of weeks based on what you actually look at. After that, many clients add features such as alerts, reorder rules or a small app for a manual process. Small changes are billed at $29 per hour, larger ones are quoted."
+      ]
+    ],
+    "keywords": [
+      "business dashboard development",
+      "sales and stock dashboard",
+      "custom kpi dashboard",
+      "owner dashboard software",
+      "shopify quickbooks dashboard",
+      "google sheets dashboard",
+      "small business reporting dashboard"
+    ]
+  },
+  {
+    "slug": "clinic-management-software",
+    "sol": "web-application-development",
+    "project": null,
+    "related": [
+      "clinic-appointment-booking-software-development",
+      "hospital-management-system-development",
+      "saas-subscriptions-vs-owning-custom-software",
+      "website-for-medical-clinics-2027"
+    ],
+    "title": "Clinic Management Software: Setup From $1,499",
+    "description": "Ready-made clinic software for appointments, patient records, prescriptions, billing and SMS reminders. Setup from $1,499 plus $79 per month per clinic.",
+    "eyebrow": "Clinic software",
+    "h1": "Clinic management software, ready to set up",
+    "lead": "Run appointments, patient records, prescriptions, billing and reminders from one simple system. You get a ready-made product set up for your clinic in a few weeks, for a one-time setup fee and a small monthly fee.",
+    "price": "From $1,499 setup + $79/month",
+    "priceNote": "The monthly fee is per clinic and covers hosting, updates and support; customization is quoted separately.",
+    "cta": "Book a clinic software demo",
+    "signs": [
+      [
+        "Appointments live in a paper diary",
+        "Double bookings happen, patients wait, and reception spends the day on the phone."
+      ],
+      [
+        "Patient history is hard to find",
+        "Past visits, prescriptions and test results are in files, folders or someone's memory."
+      ],
+      [
+        "Too many no-shows",
+        "Patients forget their appointments and empty slots cost the clinic money every week."
+      ],
+      [
+        "Billing is done by hand",
+        "Invoices, payments and dues are tracked in a notebook or spreadsheet, and month end takes days."
+      ]
+    ],
+    "includes": [
+      "Appointment booking with doctor schedules and online booking link",
+      "Patient records with visit history, notes, files and test results",
+      "Digital prescriptions you can print or send to the patient",
+      "Billing, invoices, payments and outstanding dues",
+      "Automatic SMS reminders before appointments",
+      "Logins for doctors, reception and admin with separate permissions",
+      "Daily and monthly reports on visits, income and doctor workload",
+      "Hosting, backups, updates and support in the monthly fee"
+    ],
+    "steps": [
+      [
+        "Demo and fit check",
+        "We show you the software and check it against how your clinic works: doctors, rooms, services and fees."
+      ],
+      [
+        "Set up your clinic",
+        "We add your doctors, schedules, services, prices, prescription template and clinic branding."
+      ],
+      [
+        "Import and train",
+        "We import existing patient lists where possible and train reception, doctors and admin staff."
+      ],
+      [
+        "Go live with support",
+        "You start using it with real patients, and we stay on hand to fix issues and answer questions."
+      ]
+    ],
+    "body": [
+      "This is a ready-made product, not a custom build, and the difference matters. With the monthly product, every clinic runs on the same tested base, and we set it up with your doctors, services, fees and branding. That makes it fast, usually live within a few weeks, and affordable: a one-time setup from $1,499 and $79 per month per clinic for hosting, backups, updates and support. You are renting the software, so you do not own the code, and big changes to how it works go into the shared product only if they make sense for all clinics. Smaller customizations, such as a special report or form, are quoted separately.",
+      "A fully custom build is different. We design and build software around your exact process, and you own the code, as with our web applications from $3,999 or a full hospital system. It costs more and takes longer, but it fits unusual workflows, such as several specialties with different forms, integration with lab machines, insurance claims, or a chain of clinics with central reporting. A simple rule: if your clinic works much like most clinics and you want to start quickly, the monthly product fits. If your process is unusual, you want to own the software, or you plan to sell it or build a group on it, choose custom.",
+      "Patient data needs extra care, and we treat it that way. Every user has their own login and only sees what their role allows: reception sees appointments and billing, doctors see clinical notes. Data is sent over encrypted connections, backed up daily and kept on servers we manage. You stay the owner of your patient data and can export it at any time, including if you stop the subscription. Health privacy rules differ by country, such as HIPAA in the United States, so tell us where you operate. We will explain plainly what the product covers and what extra steps your clinic needs to take."
+    ],
+    "faqs": [
+      [
+        "What does the $79 per month include?",
+        "It covers hosting on our managed servers, daily backups, security updates, new features added to the product and support for your staff. It is per clinic location. SMS reminders use a local SMS provider, and message costs are billed at what the provider charges, based on how many reminders you send."
+      ],
+      [
+        "Do I own the software?",
+        "With the monthly product, no. You rent it, and we maintain it. You always own your patient data and can export it at any time. If you want to own the code, we can build a fully custom clinic system instead, which costs more and takes longer but is yours."
+      ],
+      [
+        "Can you customize it for my clinic?",
+        "Yes, within limits. Setup already covers your doctors, services, fees, prescription layout and branding. Extra changes, such as a special form, report or integration, are quoted separately. If your needs go far beyond the product, we will suggest a custom build rather than stretching the shared base."
+      ],
+      [
+        "Is patient data safe and private?",
+        "Access is controlled by role, connections are encrypted, and data is backed up daily. Only your staff can see your clinic's records. Privacy rules vary by country, so tell us where you operate and we will explain what the product covers and what your clinic must handle, such as staff policies and patient consent."
+      ],
+      [
+        "What if I want to stop the subscription?",
+        "You can stop the subscription whenever you choose. Before the account closes, we give you a full export of your patients, appointments, prescriptions and billing records in standard formats, so you can move to another system without losing your history."
+      ]
+    ],
+    "keywords": [
+      "clinic management software",
+      "clinic software monthly",
+      "patient records software",
+      "doctor appointment software",
+      "clinic billing software",
+      "prescription software for clinics",
+      "clinic software bangladesh"
+    ]
+  },
+  {
+    "slug": "coaching-centre-software",
+    "sol": "lms-development",
+    "project": "vuy",
+    "related": [
+      "tutoring-centre-website-2027",
+      "school-management-system-development-cost",
+      "saas-subscriptions-vs-owning-custom-software",
+      "lms-development-cost"
+    ],
+    "title": "Coaching Centre Software: Setup From $999 + $59/mo",
+    "description": "Ready-made software for coaching and tuition centres: batches, attendance, fees, exams, results and parent updates. From $999 setup plus $59 a month.",
+    "eyebrow": "Coaching centre software",
+    "h1": "Software for coaching and tuition centres",
+    "lead": "Manage batches, attendance, fees, exams and results in one place, and keep parents informed without a hundred phone calls. It is a ready-made product set up for your centre, for a one-time fee and a small monthly fee.",
+    "price": "From $999 setup + $59/month",
+    "priceNote": "The monthly fee covers hosting, updates and support for one centre; customization is quoted separately.",
+    "cta": "Book a coaching software demo",
+    "signs": [
+      [
+        "Fee collection is a monthly headache",
+        "You chase dues by phone, track payments in a register and cannot quickly see who has not paid."
+      ],
+      [
+        "Attendance is on paper",
+        "Teachers mark registers by hand and parents only find out about absences much later."
+      ],
+      [
+        "Results take days to prepare",
+        "Marks are added up in spreadsheets and result sheets are typed one by one."
+      ],
+      [
+        "Parents call all the time",
+        "Questions about class times, fees, exams and progress take up hours of staff time every week."
+      ]
+    ],
+    "includes": [
+      "Student records with batch, course, guardian and contact details",
+      "Batch and class schedules with teacher assignment",
+      "Attendance by batch, with absence alerts to parents",
+      "Fee plans, invoices, payments, dues and automatic reminders",
+      "Exams, marks entry, result sheets and progress reports",
+      "Parent access through a simple app or SMS updates",
+      "Logins for owner, teachers and office staff",
+      "Hosting, backups, updates and support in the monthly fee"
+    ],
+    "steps": [
+      [
+        "Demo and fit check",
+        "We show you the software and check it against your courses, batches, fee plans and exams."
+      ],
+      [
+        "Set up your centre",
+        "We add your courses, batches, teachers, fee structure, exam types and branding."
+      ],
+      [
+        "Import students and train",
+        "We import your student list and train teachers and office staff on attendance, fees and results."
+      ],
+      [
+        "Go live with support",
+        "You start the next month or term on the system, and we stay on hand for questions and fixes."
+      ]
+    ],
+    "body": [
+      "This is a ready-made product built for coaching centres, tuition centres, admission and exam preparation centres, language schools and similar training businesses. All centres share the same tested base, which we set up with your courses, batches, fees and branding. That keeps it fast and low cost: a one-time setup from $999 and $59 per month for hosting, backups, updates and support. You rent the software rather than own it, and your data stays yours to export at any time. Small customizations, such as a special result format or fee rule, are quoted separately. Changes that would help every centre may go into the shared product.",
+      "A fully custom platform is a different choice. We have built complete education platforms, such as the Virtual University of Yahweh, a learning management system where admins, teachers, staff, students and parents each get their own experience. Custom LMS projects start at $6,399, you own the code, and they suit online courses, video lessons, live classes, your own mobile app or a plan to sell the platform to others. A simple rule: if you run a physical centre and mainly need batches, attendance, fees and results, the monthly product fits. If you want an online school or a unique system that becomes part of your brand, choose custom.",
+      "Fees are usually the reason centres switch. The software creates invoices for each student based on their fee plan, records payments in cash or online, and sends reminders before and after the due date by SMS or app notification. You see in one screen who has paid, who owes and how much. Attendance works the same way: a teacher marks a batch on a phone in under a minute, and parents of absent students can get an alert the same day. Exam marks entered by teachers become result sheets and progress reports automatically, ready to print or share with parents."
+    ],
+    "faqs": [
+      [
+        "Can we meet you in person in Dhaka?",
+        "Yes. Our studio is in Mirpur 12, Pallabi, Dhaka. Coaching centres in and around Dhaka can book a visit, see a live demo on a laptop and talk through fees, batches and results face to face. We can also visit your centre to set things up and train your staff."
+      ],
+      [
+        "What does the $59 per month include?",
+        "It covers hosting, daily backups, security updates, new features added to the product and support for your staff, for one centre. SMS costs depend on how many messages you send and are billed at what the SMS provider charges. If you have several branches, each one is priced in your quote."
+      ],
+      [
+        "Do parents get an app?",
+        "Parents can use a simple app or web login to see attendance, fees, results and notices. If many parents prefer not to install anything, SMS updates work well and can run alongside the app. Most centres use both and let each parent choose."
+      ],
+      [
+        "Can students pay fees online?",
+        "Yes. You can record cash and bank payments by hand, and we can connect online payment such as bKash or SSLCommerz in Bangladesh, or Stripe elsewhere. Online payment setup is quoted as a customization, and gateway fees are charged by the payment provider."
+      ],
+      [
+        "Do I own the software?",
+        "With the monthly product, no. You rent it and we maintain it, while you own your student and fee data and can export it any time. If you want to own the code, for example to build an online school or sell the platform, we can build a custom LMS instead."
+      ],
+      [
+        "How quickly can we start?",
+        "Most centres can go live within two to three weeks of setup starting, depending on how many courses and students you have. We suggest starting at the beginning of a month or term, so fees and attendance begin cleanly in the new system."
+      ]
+    ],
+    "keywords": [
+      "coaching centre software",
+      "tuition centre management software",
+      "coaching institute fee management",
+      "student attendance software",
+      "batch management software",
+      "coaching centre software bangladesh",
+      "tuition centre app"
+    ]
+  },
+  {
+    "slug": "travel-agency-software",
+    "sol": "web-application-development",
+    "project": null,
+    "related": [
+      "travel-booking-website-development-guide",
+      "saas-subscriptions-vs-owning-custom-software",
+      "crm-for-small-business-guide",
+      "custom-software-development-cost-2027"
+    ],
+    "title": "Travel Agency Software: Setup From $1,499 + $79/mo",
+    "description": "Ready-made travel agency system for bookings, packages, customers, invoices, payments, suppliers and staff commissions. From $1,499 setup plus $79 a month.",
+    "eyebrow": "Travel agency software",
+    "h1": "Software for travel agencies",
+    "lead": "Keep bookings, packages, customers, invoices, supplier payments and staff commissions in one system instead of spreadsheets and chat threads. It is a ready-made product set up for your agency, for a one-time fee and a small monthly fee.",
+    "price": "From $1,499 setup + $79/month",
+    "priceNote": "The monthly fee covers hosting, updates and support for one agency; customization and integrations are quoted separately.",
+    "cta": "Book a travel software demo",
+    "signs": [
+      [
+        "Bookings are scattered",
+        "Tickets, hotels, visas and tours are tracked in spreadsheets, email and WhatsApp, and details get missed."
+      ],
+      [
+        "You do not know your real profit",
+        "It is hard to see what each booking earned after supplier costs, discounts and commissions."
+      ],
+      [
+        "Customer payments are hard to follow",
+        "Deposits, part payments and balances due before travel are tracked by hand."
+      ],
+      [
+        "Commission disputes with staff",
+        "Calculating each agent's commission at month end takes time and leads to arguments."
+      ]
+    ],
+    "includes": [
+      "Booking records for flights, hotels, visas, tours and packages",
+      "Package builder with itineraries, inclusions and prices",
+      "Customer records with passport details, documents and travel history",
+      "Invoices, receipts, part payments and balances due",
+      "Supplier list with costs, payables and payment history",
+      "Profit per booking and staff commissions calculated automatically",
+      "Logins for owner, agents and accounts with separate permissions",
+      "Hosting, backups, updates and support in the monthly fee"
+    ],
+    "steps": [
+      [
+        "Demo and fit check",
+        "We show you the software and check it against your services, suppliers, payment rules and commission plans."
+      ],
+      [
+        "Set up your agency",
+        "We add your services, packages, suppliers, commission rules, invoice template and branding."
+      ],
+      [
+        "Import and train",
+        "We import your customer and supplier lists where possible and train agents and accounts staff."
+      ],
+      [
+        "Go live with support",
+        "You start recording new bookings in the system, and we stay on hand for questions and fixes."
+      ]
+    ],
+    "body": [
+      "This is a ready-made product for small and mid-sized travel agencies, tour operators, Hajj and Umrah agencies and visa service offices. All agencies share the same tested base, which we set up with your services, packages, suppliers and branding. That makes it quick to start and affordable: a one-time setup from $1,499 and $79 per month for hosting, backups, updates and support. You rent the software rather than own it, and you can export your data at any time. Small customizations, such as a new invoice format or report, are quoted separately. The product focuses on running the agency office, not on a public booking website.",
+      "A fully custom build suits a different kind of agency. If you want customers to search and book online, connect to flight or hotel supplier systems, run a B2B portal for sub-agents, or build software that becomes part of your brand, we design it around your process and you own the code. Custom web applications start at $3,999, and larger booking platforms cost more depending on the integrations. A simple rule: if your team books on behalf of customers and you need order in your office, the monthly product fits. If online booking, supplier integrations or a unique model is central to your business, choose custom.",
+      "The most useful part for many agencies is seeing profit per booking. Each booking records what the customer pays and what each supplier costs, so the system shows the margin after discounts, and calculates the agent's commission from your rules. At month end, you can see sales and profit by agent, by service and by supplier without adding anything up by hand. Customer payments are tracked against each booking, with reminders for balances due before travel. Passport details and travel documents are stored with role-based access, so only the right staff can see them, and all data is backed up daily."
+    ],
+    "faqs": [
+      [
+        "What does the $79 per month include?",
+        "It covers hosting on our managed servers, daily backups, security updates, new features added to the product and support for your staff, for one agency office. Extra branches, SMS reminders and integrations with outside systems are priced separately in your quote, so you know the full monthly cost before you start."
+      ],
+      [
+        "Can customers book online through it?",
+        "The ready-made product is built for running your office: bookings made by your agents, payments, suppliers and commissions. A public website where customers search and book online is a custom project. We can build one that connects to the office system, priced on its own."
+      ],
+      [
+        "Can it connect to GDS or airline systems?",
+        "Not in the standard product. Integrations with GDS, airline, hotel or visa systems depend on each supplier's access rules and fees, so they are custom work. Many agencies start with the product, enter bookings by hand, and add an integration later where it saves the most time."
+      ],
+      [
+        "How are staff commissions calculated?",
+        "You set the commission rules during setup, for example a percentage of profit per booking, a fixed amount per ticket or different rates per service. The system applies the rules to every booking and shows each agent's commission for any period, which removes most month end disputes."
+      ],
+      [
+        "Do I own the software?",
+        "With the monthly product, no. You rent it and we maintain it, while your customer, booking and financial data stays yours and can be exported at any time. If you want to own the code, we can build a fully custom system, which costs more and takes longer."
+      ]
+    ],
+    "keywords": [
+      "travel agency software",
+      "travel agency management system",
+      "tour operator software",
+      "travel booking management software",
+      "travel agency accounting software",
+      "hajj umrah agency software",
+      "travel agency software bangladesh"
+    ]
+  }
+]

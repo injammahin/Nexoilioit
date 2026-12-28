@@ -20,14 +20,14 @@ export const SITE = {
 };
 
 export const NAV = [
-  { label: 'Services', to: '/services' },
-  { label: 'Solutions', to: '/solutions' },
+  { label: 'Services', to: '/solutions' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Products', to: '/products' },
   { label: 'Work', to: '/work' },
   { label: 'Industries', to: '/industries' },
   { label: 'Company', to: '/company' },
   { label: 'Insights', to: '/insights' },
+  { label: 'Gifts', to: '/virtual-gifts' },
 ];
 
 export const STATS = [
@@ -116,7 +116,69 @@ export const WORK = [
     tech: ['Laravel', 'MySQL', 'Tailwind CSS', 'Custom CMS'],
     features: ['Live trends with niche-based signals', 'Proof-backed trend pages with screenshots & sources', 'Keyword and hashtag discovery', 'Advanced filters by status, category and purpose', 'Personal watchlists and saved trends', 'Light and dark mode, member accounts'],
     gallery: ['/images/work/cases/tiktokslang-1.webp', '/images/work/cases/tiktokslang-2.webp', '/images/work/cases/tiktokslang-3.webp', '/images/work/cases/tiktokslang-4.webp'], },
+  { slug: 'als-night-club', mobile: '/images/work/mobile/als-night-club.webp', title: "Al's Night Club", type: 'Nightlife · Hospitality', country: '🇺🇸 Margate, Florida, USA', url: 'https://alsnightclub.com/', cover: '/images/work/sites/als-night-club.webp', logo: '/images/clients/als-night-club.webp',
+    summary: 'A bold, video-led website for a Caribbean and international nightclub in Margate, Florida, built to fill VIP sections and event nights.',
+    tech: ['React', 'Video hero', 'Click-to-call', 'Local SEO'],
+    features: ['Full-screen venue video with optional sound', 'VIP section reservations', 'Events and daily happy hour pages', 'Sticky click-to-call on every screen', 'Birthdays and private celebrations', 'Restaurant and nightlife in one story'] },
+  { slug: 'hashtarg', title: 'Hashtarg', type: 'Presentation & Data Studio', country: '🌐 International clients', url: 'https://hashtarg.com/', cover: '/images/work/sites/hashtarg.webp', logo: '/images/clients/hashtarg.webp',
+    summary: 'A clean, portfolio-led website for a PowerPoint, Google Slides, Excel and Power BI studio, built to turn visitors into consultation bookings and quote requests.',
+    tech: ['Responsive design', 'Portfolio showcase', 'Quote and booking flow', 'On-page SEO'],
+    features: ['Bold headline with one clear "Schedule a consultation" action', 'Scrolling showcase of real slide and dashboard work', 'Service pages for PowerPoint, Google Slides, Excel and Power BI', 'Separate "Get a quote" and "Book a call" paths', 'Blog for search traffic', 'Floating WhatsApp button on every screen'] },
+  { slug: 'mypower', mobile: '/images/work/mobile/mypower.webp', title: 'MyPower', type: 'E-commerce · Batteries & Electronics', country: '🇧🇩 Bangladesh', url: 'https://mypower-v2.vercel.app/', cover: '/images/work/sites/mypower.webp',
+    summary: 'A bilingual Bangla and English online store for LiFePO4 easy-bike batteries, phones, audio and accessories, with cash on delivery and EMI.',
+    tech: ['Next.js', 'Bangla and English', 'Cart and checkout', 'Vercel'],
+    features: ['Bangla and English with one tap', 'Battery finder: "Will it fit my easy-bike?"', 'Cash on delivery or online payment', 'EMI on request and branch locator', 'Offers, categories and brand pages', 'Order tracking and WhatsApp support'] },
+  { slug: 'prime-time-lioness', mobile: '/images/work/mobile/prime-time-lioness.webp', title: 'Prime Time Lioness', type: 'Sports Coaching · Booking', country: '🇺🇸 Austin, Texas, USA (concept)', url: 'https://basketball-coaching.vercel.app/', cover: '/images/work/sites/prime-time-lioness.webp', logo: '/images/clients/prime-time-lioness.webp',
+    summary: 'A concept website for a girls basketball academy: programs by age, camps and clinics, a schedule and free-trial booking, with a cinematic video hero.',
+    tech: ['React', 'Video hero', 'Booking flow', 'Vercel'],
+    features: ['Free-trial booking from the first screen', 'Programs by age group and level', 'Camps and clinics calendar', 'Gallery and parent FAQ', 'Click-to-call and chat button', 'Fast on phones, where parents book'] },
+  { slug: 'beyond-borders', mobile: '/images/work/mobile/beyond-borders.webp', title: 'Beyond Borders & Cargo', type: 'Logistics · Booking', country: '🇺🇸 USA (concept)', url: 'https://truck-delivery-service.vercel.app/', cover: '/images/work/sites/beyond-borders.webp', logo: '/images/clients/beyond-borders.webp',
+    summary: 'A concept site for a US truck delivery company with an instant booking widget (pickup ZIP, drop-off ZIP, date), service pages, fleet and shipment tracking.',
+    tech: ['React', 'Booking widget', 'Tracking UI', 'Vercel'],
+    features: ['Book a delivery in about 60 seconds', 'Pickup and drop-off by ZIP code', 'Shipment tracking page', 'Fleet and service pages for every load type', 'Coverage map for the 48 states', 'FAQ and quote request'] },
+  { slug: 'dream-garden', mobile: '/images/work/mobile/dream-garden.webp', title: "Nowrin's Dream Garden", type: '3D Virtual Gift · Three.js', country: 'Personal project', url: 'https://nowrin-dream-garden.onrender.com/', cover: '/images/work/sites/dream-garden.webp',
+    summary: 'A walkable 3D flower garden made as a personal gift: visitors pick a character, enter a live shared garden and walk through lilies, roses and sunflowers that never wilt.',
+    tech: ['Three.js', 'WebGL', 'Real-time multiplayer', 'Web Audio'],
+    features: ['Thousands of animated flowers in real time', 'Choose a character and walk with WASD or touch', 'Other visitors appear live in the same garden', 'Day and evening light, birds and butterflies', 'Eye-view camera and screen recording', 'Ambient sound you can switch on'] },
+  { slug: 'bd3schools', title: 'bd3schools', type: 'EdTech · Exam Platform', country: '🇧🇩 Bangladesh', url: 'https://bd3schools.com/', cover: '/images/work/sites/bd3schools.webp',
+    summary: 'Our own exam-prep platform for BCS and government job exams in Bangladesh: a searchable question bank, flashcards, model tests, live exams with national rankings and personal analytics.',
+    tech: ['Laravel', 'MySQL', 'Live exams', 'Bangla and English'],
+    features: ['Searchable question bank and flashcards', 'Timed model tests with auto-grading', 'Live exams with national rankings', 'Mistake tracking that shows what to study next', 'Progress analytics for every learner', 'Job notices and exam dates in Bangla and English'],
+    challenge: 'Candidates for BCS and government job exams in Bangladesh study from scattered PDFs, guidebooks and social media groups. They cannot see where they rank against other candidates or which topics they keep getting wrong, and most practice tools do not work well on the low-cost phones many of them use.',
+    solution: 'We designed, built and run bd3schools as our own product. A large question bank powers flashcards, model tests and scheduled live exams; every answer is graded instantly, ranked nationally and fed into personal analytics, so each learner sees exactly which topics to revise next. Because we own it, it is also where we test the exam engine, auto-grading, ranking and certificate features we now build for training centres and schools.' },
 ];
+
+// Filters, our role and the matching service page for every project.
+// role: what Nexolio IT did. Edit if a project included more (for example SEO).
+const WORK_META = {
+  midpoint: { industry: 'Fintech', sol: 'web-application-development', role: ['Design', 'Development'] },
+  'greg-deskin': { industry: 'Real estate & mortgage', sol: 'website-development', role: ['Design', 'Development'] },
+  fluidstream: { industry: 'Energy & industrial', sol: 'website-development', role: ['Design', 'Development'] },
+  'mega-carpets': { industry: 'Retail', sol: 'ecommerce-development', role: ['Design', 'Development'] },
+  ascent: { industry: 'Education', sol: 'website-development', role: ['Design', 'Development'] },
+  'monty-tutor': { industry: 'Education', sol: 'website-development', role: ['Design', 'Development'] },
+  'flexible-learning': { industry: 'Education', sol: 'website-development', role: ['Design', 'Development'] },
+  vuy: { industry: 'Education', sol: 'lms-development', role: ['Design', 'Development'] },
+  'trafficflow-3d': { industry: 'Urban analytics', sol: 'custom-software-development', role: ['Design', 'Development'],
+    challenge: 'City planners and students need to see how traffic behaves when signal timings or car density change, but most traffic tools are heavy desktop software that takes hours to set up and cannot be shared with a link.',
+    solution: 'We built a browser-based 3D city on Three.js and WebGL with a cellular-automata engine that moves every vehicle cell by cell. Users orbit, pan and zoom around the grid, change density presets, edit green and yellow signal phases, and watch a live heatmap and dashboard (cars on the road, average wait time, average speed) react in real time. It runs on an ordinary laptop with nothing to install.' },
+  keshoriya: { industry: 'Fashion & retail', sol: 'ecommerce-development', role: ['Design', 'Development'] },
+  tiktokslang: { industry: 'Media & data', sol: 'saas-development', role: ['Design', 'Development'],
+    challenge: 'Creators, marketers and SEO teams hear about TikTok trends after they peak. They needed one place to spot emerging slang, hashtags and formats early, check proof that a trend is real, and keep their own watchlist.',
+    solution: 'We built a CMS-driven trend intelligence platform on Laravel, MySQL and Tailwind CSS. Editors publish proof-backed trend pages with screenshots and sources through a custom CMS; visitors filter live trends by niche, status, category and purpose, discover related keywords and hashtags, and save trends to personal watchlists in member accounts, with light and dark mode.' },
+  'als-night-club': { industry: 'Hospitality & nightlife', sol: 'website-development', role: ['Design', 'Development'], status: 'Live' },
+  hashtarg: { industry: 'Agencies & creative', sol: 'website-development', role: ['Design', 'Development'], status: 'Live',
+    challenge: 'Hashtarg sells presentation design and data analysis to busy founders, consultants and teams. The work itself is visual, so the website had to show it within seconds, explain four services without clutter and give two kinds of buyer a clear next step: people ready for a price, and people who first want to talk.',
+    solution: 'We built a light, premium layout around one headline and one main action, "Schedule a consultation", with "View our work" beside it. A wide scrolling showcase puts real decks and dashboards on the first screen. Each service has its own page for search, "Get a quote" and "Book a call" lead to separate flows, and a floating WhatsApp button keeps a quick question one tap away on mobile.' },
+  mypower: { industry: 'Retail', sol: 'ecommerce-development', role: ['Design', 'Development'], status: 'Preview build' },
+  'prime-time-lioness': { industry: 'Sports & coaching', sol: 'website-development', role: ['Design', 'Development'], status: 'Concept build' },
+  'beyond-borders': { industry: 'Logistics', sol: 'website-development', role: ['Design', 'Development'], status: 'Concept build' },
+  bd3schools: { industry: 'Education', sol: 'lms-development', role: ['Product', 'Design', 'Development', 'SEO'], status: 'Our product, live' },
+  'dream-garden': { industry: 'Virtual gifts', sol: 'custom-software-development', role: ['Concept', 'Design', 'Development'], status: 'Live' },
+};
+WORK.forEach((w) => Object.assign(w, WORK_META[w.slug]));
+export const WORK_INDUSTRIES = [...new Set(WORK.map((w) => w.industry).filter(Boolean))];
+
 export const CLIENTS = [
   { name: 'Keshoriya', logo: '/images/clients/keshoriya-client.png' },
   { name: 'VYU', logo: '/images/clients/logo_lms.png' },
@@ -152,7 +214,7 @@ export const PROCESS = [
 export const STACK = ['React', 'Next.js', 'Laravel', 'Node.js', 'Tailwind CSS', 'WordPress', 'PostgreSQL', 'MySQL', 'AWS', 'Vercel', 'Stripe', 'OpenAI', 'Claude'];
 
 export const FAQS = [
-  { q: 'Do you work with companies outside Asia?', a: 'Yes. Most of our clients are in the United States, Canada, the United Kingdom and Nigeria. We keep overlap hours with your time zone and report progress asynchronously every day.' },
+  { q: 'How do you work with clients in the USA, UK and Australia?', a: 'Remotely, in English, with fixed overlap hours. Our day in Dhaka overlaps your morning in the UK and your evening in the USA and Australia, so we hold calls when it suits you, reply to messages within one business day and share a staging link you can check any time. Quotes and invoices are in US dollars, you pay by milestone with card or bank transfer, and contracts follow your local data protection rules such as GDPR, CCPA or the Australian Privacy Act.' },
   { q: 'How much does a project cost?', a: 'Marketing websites typically start from $2,500. SaaS and custom platforms are scoped after a free discovery call, and you receive a fixed proposal before any work begins.' },
   { q: 'How quickly can you start?', a: 'Usually within one to two weeks of signing. Small websites can launch in as little as three weeks.' },
   { q: 'Will my site rank on Google?', a: 'Every build ships with technical SEO, structured data, fast load times and clean semantic markup. Ongoing SEO and content plans are available.' },

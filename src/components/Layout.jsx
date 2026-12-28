@@ -58,11 +58,12 @@ function Footer() {
     ['Solutions', SOLUTIONS.map((s) => [s.name, `/solutions/${s.slug}`])],
     ['Where we work', [...TOP_PLACES.map((l) => [`Software development in ${l.short}`, `/locations/${l.slug}`]), ['All 30 countries', '/locations']]],
     ['Company', [...NAV.map((n) => [n.label, n.to]), ['$1,899 Website + SEO package', '/packages/website-seo-growth-package'], ['Contact', '/contact']]],
+    ['Free resources', [['Free cost calculators', '/tools'], ['LMS Cost Calculator', '/tools/lms-cost-calculator'], ['App Cost Calculator', '/tools/app-cost-calculator'], ['Free checklists', '/free'], ['Topic guides', '/guides'], ['Comparisons', '/compare'], ['Who we help', '/for'], ['Sample proposal', '/sample-proposal'], ['Find my solution', '/find-my-solution'], ['Project brief builder', '/project-brief'], ['Website checker', '/website-checker'], ['Free sample shop', '/free-online-shop-builder'], ['Client questions', '/questions']]],
     ['Legal', [['Privacy', '/privacy'], ['Terms', '/terms'], ['Sitemap', '/sitemap.xml']]],
   ];
   return (
     <footer className="border-t bg-white">
-      <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_1.1fr_1fr_.8fr]">
+      <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_1.1fr_1fr_1fr_.7fr]">
         <div>
           <Logo className="h-12" />
           <p className="mt-5 max-w-xs text-sm leading-6 text-slate">Software, website and AI development for ambitious companies in the USA, UK, Canada, Australia, Nigeria, Europe and the Middle East.</p>

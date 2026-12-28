@@ -1,17 +1,15 @@
 import { useLocation } from 'react-router-dom';
 import { SITE } from '@/data/site';
-import { KEYWORDS } from '@/data/seo-keywords';
 
 const HREFLANG = ['x-default', 'en', 'en-US', 'en-GB', 'en-CA', 'en-AU', 'en-NG', 'en-IE', 'en-NZ', 'en-AE', 'en-SG', 'en-ZA'];
 
 /** React 19 hoists <title>, <meta>, <link> into <head> automatically. */
-export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, keywords, article, fullTitle, noindex }) {
+export default function Seo({ title, description = SITE.description, image = '/images/hero.png', type = 'website', schema, trail = [], crumb, article, fullTitle, noindex }) {
   const { pathname } = useLocation();
   const url = SITE.url + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''));
   // Google shows about 60 characters: add the brand only when it still fits.
   const brand = (t) => (`${t} | Nexolio IT`.length <= 60 ? `${t} | Nexolio IT` : t);
   const full = fullTitle ? brand(fullTitle.replace(/ \| Nexolio IT$/, '')) : title ? brand(title) : 'Nexolio IT | Web, SaaS & AI Automation Studio';
-  keywords = keywords || KEYWORDS[pathname.replace(/\/$/, '') || '/'];
   const img = image.startsWith('http') ? image : SITE.url + image;
   const items = [['Home', '/'], ...trail, [crumb || title, pathname]];
   const crumbs = pathname !== '/' && {
@@ -23,7 +21,6 @@ export default function Seo({ title, description = SITE.description, image = '/i
     <>
       <title>{full}</title>
       <meta name="description" content={description} />
-      {keywords && <meta name="keywords" content={keywords.join(', ')} />}
       {article && <meta property="article:published_time" content={article.published} />}
       {article && <meta property="article:modified_time" content={article.modified || article.published} />}
       {article && <meta property="article:section" content={article.section} />}

@@ -5,7 +5,7 @@ import LeadForm from '@/components/LeadForm';
 import { hasLead } from '@/lib/leads';
 
 const KEY = 'nx_pop';
-const SKIP = /^\/(admin|contact|pricing|packages)/;
+const SKIP = /^\/(admin|contact|pricing|packages|thank-you|tools|free|sample-proposal)/;
 
 /**
  * Gentle slide-in offer, shown only to engaged visitors: from the 2nd page of a visit, after 45s plus half the page read,

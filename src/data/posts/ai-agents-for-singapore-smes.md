@@ -1,4 +1,6 @@
 ai-agents-for-singapore-smes|Country Guides|ai-automation|AI Agents and Automation for Singapore SMEs: A 2027 Playbook|AI Automation for Singapore SMEs: A 2027 Action Plan|AI automation for Singapore SMEs: which tasks to hand to AI agents, costs from $2,399, PDPA safeguards and how to pilot one in just four weeks.|AI automation Singapore SME;AI agents for business Singapore;AI chatbot Singapore;automate operations with AI;AI solutions for small business SG;cost of AI automation Singapore
+TLDR: Singapore SMEs can use AI agents for multi-step routine work, such as turning a WhatsApp order into a confirmed invoice, while staff approve exceptions. Start with one process that has clear rules. Automation starts at $2,399, chatbots at $1,199, the AI agents add-on is $2,800 and an approvals admin screen is $1,200.
+
 Singapore SMEs can use AI agents to take on multi-step routine work, such as turning a WhatsApp order into a confirmed invoice, with staff approving exceptions. Start with one process that has clear rules, and budget from $2,399 for a first automation.
 
 ## Agent, chatbot or simple automation

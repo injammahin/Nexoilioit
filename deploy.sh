@@ -45,6 +45,9 @@ cp -a dist/. "$WEB_DIR/"
 
 echo "✓ Deployed $(git log -1 --format='%h %s')"
 
+# Follow-up emails for checklist subscribers (days 2, 5 and 9). Never fails the deploy.
+command -v php >/dev/null && php "$WEB_DIR/api/drip.php" || true
+
 # Tell Bing, Yandex and other IndexNow engines about new URLs (Bing also feeds ChatGPT search). Never fails the deploy.
 # The first run sends every URL; later runs send only pages not sent before (e.g. today's queued articles).
 KEY_FILE=$(ls dist/ | grep -E '^[0-9a-f]{32}\.txt$' | head -1 || true)

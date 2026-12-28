@@ -1,4 +1,6 @@
 monolith-vs-microservices-for-startups|Web Development|saas-development|Monolith vs Microservices for Startups: Which Architecture to Choose|Monolith vs Microservices for Startups: How to Choose|Should your startup build a monolith or microservices? Compare speed, cost, team size, scaling and complexity, plus when a modular monolith is the best choice.|monolith vs microservices;monolith vs microservices for startups;should startups use microservices;modular monolith;when to move to microservices;saas architecture for startups;microservices cost
+TLDR: Most startups should begin with a well-structured modular monolith and move parts to separate services only when a clear scaling or team problem demands it. Microservices add operational complexity, infrastructure cost and slower development that early teams rarely need. A SaaS MVP built as a modular monolith with billing and roles costs about $8,299.
+
 Most startups should begin with a well-structured monolith, ideally a modular monolith, and move parts to separate services only when a clear scaling or team problem demands it. Microservices add operational complexity, infrastructure cost and slower development that early teams rarely need. A single, clean codebase lets a small team ship features faster, which is what matters before product-market fit.
 
 ## What the terms mean

@@ -1,6 +1,7 @@
 import { prerenderToNodeStream } from 'react-dom/static';
 import { StaticRouter } from 'react-router-dom';
-import App, { ROUTES, preloadRoute } from './App';
+import App, { preloadRoute } from './App';
+import { ROUTES } from './routes-list';
 import { POSTS } from './data/blog';
 
 export const routes = [...ROUTES, ...POSTS.map((p) => `/insights/${p.slug}`)];

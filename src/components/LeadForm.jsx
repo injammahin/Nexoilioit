@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import Icon from '@/components/Icon';
 import CountrySelect from '@/components/CountrySelect';
 import { SITE } from '@/data/site';
@@ -22,8 +23,21 @@ export function LeadDone({ dark, name, title = 'Thanks, we have your request.', 
   );
 }
 
+export const HEARD = ['Google search', 'ChatGPT or another AI', 'LinkedIn', 'Fiverr', 'A friend or client', 'Social media', 'Other'];
+/** Optional "How did you find us?" for every form. */
+export const HeardSelect = ({ dark, className = '' }) => (
+  <select name="heard" defaultValue="" aria-label="How did you find us?" className={`field-x ${dark ? 'field-dark' : ''} heard-x ${className}`}>
+    <option value="">How did you find us? (optional)</option>
+    {HEARD.map((h) => <option key={h} value={h}>{h}</option>)}
+  </select>
+);
+
 /** Shared submit logic: returns [state, onSubmit]. */
-export function useLead(source, extra) {
+// Enquiries go on to /thank-you (next steps, booking, a case study; one clean page view per lead in GA4).
+// Quotes, checklists, gifts and bookings stay in place: they show their own result.
+const STAY = /^(quote|checklist-|virtual-gift|booking|email-page)/;
+export function useLead(source, extra, { thanks = !STAY.test(source) } = {}) {
+  const navigate = useNavigate();
   const started = useRef(0);
   const [state, setState] = useState({ status: 'idle' });
   useEffect(() => { started.current = formStart(); }, []);
@@ -34,8 +48,13 @@ export function useLead(source, extra) {
     setState({ status: 'sending' });
     try {
       const x = typeof extra === 'function' ? extra(f) : extra || {};
-      await sendLead(source, { ...f, ...x }, started.current);
+      // "How did you find us?" goes with every lead, so the dashboard shows which channels work.
+      if (f.heard) { x.extra = { ...(x.extra || {}), 'How they found us': f.heard }; delete f.heard; }
+      const all = { ...f, ...x };
+      await sendLead(source, all, started.current);
+      try { sessionStorage.setItem('nx_last_lead', JSON.stringify({ name: all.name, email: all.email, service: all.service || '', source })); } catch { /* ignore */ }
       setState({ status: 'done', name: f.name });
+      if (thanks) navigate('/thank-you');
     } catch (err) {
       setState({ status: 'error', error: err.message });
     }
@@ -78,6 +97,7 @@ export default function LeadForm({ source, dark, service, extra, fields = ['phon
         {fields.includes('country') && <div className={dark ? 'cs-dark' : ''}><CountrySelect name="country" /></div>}
       </div>
       {fields.includes('message') && <textarea name="message" rows={3} placeholder="What do you want to build? A sentence is enough." aria-label="What do you want to build?" className={`${fx} min-h-[96px] resize-none py-3`} />}
+      <HeardSelect dark={dark} />
       <FormError state={state} dark={dark} />
       <div className="lead-actions">
         <Submit state={state}>{cta}</Submit>

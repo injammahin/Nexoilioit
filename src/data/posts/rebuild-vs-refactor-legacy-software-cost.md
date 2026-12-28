@@ -1,4 +1,6 @@
 rebuild-vs-refactor-legacy-software-cost|Cost & Pricing|custom-software-development|Rebuild or Refactor Legacy Software? Cost and Risk Compared|Rebuild vs Refactor Legacy Software: Cost and Risk Guide|Rebuild vs refactor legacy software: compare cost, risk and timelines, use a simple scoring test and see why gradual replacement often wins.|rebuild vs refactor legacy software;cost of rewriting an application;should we rewrite our software;legacy system replacement cost;refactoring cost estimate;strangler pattern migration
+TLDR: Refactor when legacy software still does its job and problems are contained. Rebuild when the technology is unsupported, the structure blocks every change and the business has moved on. Often the best answer is replacing the system one part at a time while it runs. A business application rebuild typically costs $3,999 to $50,000.
+
 Refactor when the software still does its job and the problems are contained. Rebuild when the technology is unsupported, the structure blocks every change and the business process has moved on. In many cases the best answer is in between: replace the system one part at a time while it keeps running.
 
 A full rewrite feels clean, but it carries more risk than most teams expect.

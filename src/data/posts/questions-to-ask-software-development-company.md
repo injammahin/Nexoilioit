@@ -1,4 +1,6 @@
 questions-to-ask-software-development-company|Hiring & Outsourcing|custom-software-development|25 Questions to Ask a Software Development Company|25 Questions to Ask a Software Development Company|Questions to ask a software development company before signing: team, process, quality, security, pricing and ownership, with what good answers sound like.|questions to ask a software development company;what to ask developers before hiring;software vendor evaluation questions;interview a development agency;checklist for choosing developers;software agency due diligence
+TLDR: Ask a software development company who will do the work, how progress is shown, what the price includes, who owns the code and what happens after launch. Good answers are specific and comfortable with limits, while vague reassurance is a warning sign. Comparing about three vendors side by side is usually enough to see real differences.
+
 The most important questions to ask a software development company cover who will do the work, how progress is shown, what the price includes, who owns the code and what happens after launch. Good answers are specific and comfortable with limits. Vague reassurance is a warning.
 
 Take this list into your next vendor call and compare the answers side by side.

@@ -1,0 +1,862 @@
+{
+  "lms": {
+    "id": "lms",
+    "sol": "lms-development",
+    "title": "LMS Requirements Checklist",
+    "pitch": "A practical checklist that helps you define every role, course feature and integration your learning platform needs before you ask anyone for a quote.",
+    "bullets": [
+      "Map every user role and what each one can see and do",
+      "Decide on courses, exams, certificates and live classes up front",
+      "Spot the features that quietly double your budget"
+    ],
+    "sections": [
+      {
+        "h": "Users and roles",
+        "items": [
+          "List every user type: admin, instructor, student, parent, staff, manager",
+          "Write down what each role can view, create, edit and delete",
+          "Decide who can enroll students: self sign-up, admin only, or both",
+          "Decide whether one person can hold more than one role",
+          "Define how instructors are invited and approved",
+          "Choose login methods: email and password, Google, single sign-on",
+          "Decide if organizations or classes group students together",
+          "Plan what a parent or manager sees about a learner's progress",
+          "Note any age or privacy rules for younger learners",
+          "Decide how accounts are deactivated when someone leaves"
+        ]
+      },
+      {
+        "h": "Courses and content",
+        "items": [
+          "Estimate how many courses you will launch with",
+          "Choose lesson types: video, PDF, text, slides, audio, embedded links",
+          "Decide where videos are hosted and who pays for streaming",
+          "Decide if lessons unlock in order or can be taken in any order",
+          "Plan drip release: lessons opening on a schedule after enrollment",
+          "Decide who creates courses: your team only or outside instructors",
+          "Note whether courses need versions or updates without losing progress",
+          "Plan downloadable resources and attachments per lesson",
+          "Decide if learners can bookmark, take notes or leave comments",
+          "List any existing content that must be moved into the new system"
+        ]
+      },
+      {
+        "h": "Assessments and certificates",
+        "items": [
+          "Choose question types: multiple choice, true or false, short answer, essay, file upload",
+          "Decide which quizzes are graded automatically and which need a teacher",
+          "Set pass marks, retake limits and time limits",
+          "Decide if question banks should randomize questions per learner",
+          "Plan assignment submission and teacher feedback",
+          "Define what earns a certificate: completion, score, or both",
+          "Design certificate content: name, course, date, unique ID",
+          "Decide if certificates need public verification by ID or link",
+          "Plan gradebooks and report cards if you run a school"
+        ]
+      },
+      {
+        "h": "Live learning and communication",
+        "items": [
+          "Decide if you need live classes and which tool runs them",
+          "Plan class schedules, calendars and reminders",
+          "Decide whether recordings are saved and shared after class",
+          "Track attendance for live sessions if it matters for grades or compliance",
+          "Choose messaging: announcements only, or two-way chat",
+          "Plan discussion forums or comment threads per course",
+          "List email, SMS or WhatsApp alerts you want learners to receive",
+          "Decide who can message whom, especially for minors"
+        ]
+      },
+      {
+        "h": "Payments and access",
+        "items": [
+          "Decide if courses are free, one-time purchase, subscription or bundle",
+          "Choose payment providers that work in your country and your buyers' countries",
+          "Plan coupons, discounts and free trials",
+          "Decide how long access lasts after purchase",
+          "Plan refunds and what happens to access after a refund",
+          "Decide if organizations buy seats in bulk for their staff",
+          "List taxes, invoices and receipts you must issue",
+          "Note currencies you need to accept"
+        ]
+      },
+      {
+        "h": "Reporting and admin",
+        "items": [
+          "List the reports admins need: enrollments, completions, scores, revenue",
+          "Decide what instructors can see about their own students",
+          "Plan exports to CSV or Excel",
+          "Decide if you need bulk student import from a spreadsheet",
+          "Plan an activity log for important admin actions",
+          "Decide which numbers belong on the main dashboard",
+          "Note any compliance reports you must produce for a regulator or accreditor",
+          "Plan how admins reset passwords and fix enrollment mistakes"
+        ]
+      },
+      {
+        "h": "Integrations and technical",
+        "items": [
+          "List tools that must connect: CRM, email marketing, video, calendar, HR",
+          "Decide if you need a mobile app or a mobile-friendly website is enough",
+          "List languages the platform must support",
+          "Estimate how many learners will use it in year one and year three",
+          "Decide where the platform is hosted and who manages it",
+          "Plan backups and how quickly you must recover from a failure",
+          "Note accessibility requirements for learners with disabilities",
+          "Confirm you will own the code and the data"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "The 3 LMS scope mistakes that cost the most",
+        "body": [
+          "Hi, thanks for grabbing the LMS checklist. Here are the three scope mistakes I see most often when people plan a learning platform.",
+          "First, forgetting roles. Teams plan the student view in detail and treat the admin and instructor sides as an afterthought. In most LMS projects the admin side is where the real work is: enrollments, grading, reports and permissions. Before anything else, write one paragraph per role describing a normal day for that person.",
+          "Second, building everything for launch. Live classes, forums, gamification, a mobile app and multi-language all sound good, but each one adds weeks. A simple test: if you could not explain to a learner why they need it in the first month, move it to phase two.",
+          "Third, ignoring existing content. If you have hundreds of videos, PDFs or student records today, moving them is a real task with a real cost. Count what you have and decide what actually needs to come across.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "What an LMS really costs, with real numbers",
+        "body": [
+          "Hi again. Today is about budget, because it is the question everyone has and few people answer plainly.",
+          "Our LMS builds start from $6,399 and about 6 weeks. That covers a working platform with around 10 screens. Each extra screen is about $180. Larger features are priced as modules so you can see exactly what you are paying for: courses and lessons $1,200, exams and certificates $1,300, live classes $1,100, online payments $650, subscriptions and billing $1,200, roles and permissions $700.",
+          "The biggest cost drivers are the number of roles, how complex grading is, whether you need subscriptions instead of one-time payments, and whether you want native iOS and Android apps (about $4,800 on top). Multi-language adds about $700, and moving existing data adds about $700.",
+          "A useful exercise: go through your checklist and mark each item as launch or later. Price only the launch column first. Most people find they can start for far less than they expected and add the rest once real learners are using it.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "How to choose who builds your LMS",
+        "body": [
+          "Hi. Last email in this short series. Here is how I would pick a developer for an LMS if I were in your seat.",
+          "Ask to see a working learning platform they built, not just screenshots. Click through as a student and as an admin if they can give you a demo login. Ask how they handled roles and grading, because that is where weak builds fall apart.",
+          "Get a fixed price tied to a written scope. An hourly estimate with no cap moves all the risk to you. Also confirm in writing that you own the code and the data, and that you can move hosting to someone else later if you choose.",
+          "Finally, ask what happens after launch: who fixes bugs, how fast, and what ongoing changes cost. A clear answer here tells you a lot about how the project itself will go.",
+          "If you would like a second opinion on your checklist, just reply to this email. Or send us your requirements and we will come back with a fixed price within 24 hours, no obligation.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  },
+  "ecommerce": {
+    "id": "ecommerce",
+    "sol": "ecommerce-development",
+    "title": "E-commerce Store Requirements Checklist",
+    "pitch": "A step-by-step checklist that turns your store idea into a clear list of products, payments, shipping and features a developer can price accurately.",
+    "bullets": [
+      "Organize your catalog, variants and product data before the build",
+      "Plan checkout, payments, shipping and taxes for your real markets",
+      "Separate must-have launch features from nice-to-haves"
+    ],
+    "sections": [
+      {
+        "h": "Products and catalog",
+        "items": [
+          "Count how many products you will launch with",
+          "List your product categories and subcategories",
+          "Define variants: size, color, material, pack size",
+          "Decide what each product page shows: photos, video, specs, size guide, reviews",
+          "Prepare product photos in consistent sizes and backgrounds",
+          "Write or collect product descriptions before development starts",
+          "Decide how stock levels are tracked and shown",
+          "Plan related products, bundles or frequently bought together",
+          "Decide if some products are digital downloads or services",
+          "Choose filters shoppers need: price, size, brand, color"
+        ]
+      },
+      {
+        "h": "Cart and checkout",
+        "items": [
+          "Decide if guests can check out without an account",
+          "Keep checkout fields to the minimum you actually need",
+          "Plan coupons, discount codes and automatic sales",
+          "Decide on minimum order values or free shipping thresholds",
+          "Plan abandoned cart reminders",
+          "Decide whether to offer gift cards or store credit",
+          "Show delivery cost and estimated date before payment",
+          "Plan the order confirmation page and email"
+        ]
+      },
+      {
+        "h": "Payments and taxes",
+        "items": [
+          "Choose payment providers available in your country",
+          "List payment methods your customers expect: cards, wallets, bank transfer, cash on delivery",
+          "List the currencies you will accept",
+          "Confirm sales tax or VAT rules for each place you sell",
+          "Decide how invoices and receipts are generated",
+          "Plan refunds and partial refunds",
+          "Decide if you need installment or buy now, pay later options",
+          "Test a full payment and refund in sandbox mode before launch"
+        ]
+      },
+      {
+        "h": "Shipping and fulfillment",
+        "items": [
+          "List the countries and regions you ship to",
+          "Decide how shipping is priced: flat, by weight, by zone, or carrier rates",
+          "Choose courier or shipping partners and check if they offer an API",
+          "Plan local pickup or in-store collection if relevant",
+          "Decide how tracking numbers reach customers",
+          "Write your returns and exchange process step by step",
+          "Plan packing slips and order labels",
+          "Decide how out-of-stock or delayed orders are communicated"
+        ]
+      },
+      {
+        "h": "Customer accounts and communication",
+        "items": [
+          "Decide what customers can do in their account: order history, addresses, wishlists",
+          "List the emails a customer receives from order to delivery",
+          "Decide if you need SMS or WhatsApp order updates",
+          "Plan product reviews and how you moderate them",
+          "Decide how customers contact support: form, chat, email, phone",
+          "Plan newsletter sign-up and where it connects",
+          "Plan a simple order tracking page customers can check themselves",
+          "Decide if repeat customers get saved payment methods or quick reorder"
+        ]
+      },
+      {
+        "h": "Store admin and operations",
+        "items": [
+          "List who on your team needs admin access and what they can change",
+          "Plan how orders move through statuses: new, packed, shipped, delivered",
+          "Decide if you need inventory across more than one warehouse or shop",
+          "Plan low stock alerts",
+          "Decide which sales reports you need each week",
+          "Plan bulk product import and export by spreadsheet",
+          "Decide if other sellers will list on your store (marketplace)",
+          "Note any connection to accounting or ERP software"
+        ]
+      },
+      {
+        "h": "Marketing, SEO and technical",
+        "items": [
+          "Plan clean URLs for products and categories",
+          "Set up page titles and descriptions for every product and category",
+          "List tracking you need: analytics, ad pixels, conversion events",
+          "Decide if the store needs more than one language",
+          "Plan redirects if you are moving from an old store",
+          "Set a target for page speed on mobile",
+          "List legal pages: privacy, terms, shipping, returns",
+          "Confirm you will own the code, the domain and the customer data"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "3 store planning mistakes that delay launch",
+        "body": [
+          "Hi, thanks for downloading the e-commerce checklist. Here are three mistakes that push store launches back by weeks.",
+          "First, starting the build before the product data is ready. Developers can build a beautiful product page, but without real photos, prices, variants and descriptions you cannot test it or launch it. Put your products into one spreadsheet now, even a rough one.",
+          "Second, leaving shipping and returns until the end. Shipping rules affect checkout, pricing and even which payment options make sense. Write down exactly how you will charge for delivery in each region before design starts.",
+          "Third, copying every feature from a big retailer. Wishlists, loyalty points, product quizzes and live chat can all wait. A fast, clear store with a short checkout usually beats a busy one with every feature switched on.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "What an online store costs, and why",
+        "body": [
+          "Hi again. Let's talk numbers, using our own published pricing so you have a real reference point.",
+          "Our e-commerce stores start from $1,599 and about 3 weeks. That includes up to 5 product categories, and each extra category is about $60. Online payments are about $650 as a module, technical SEO setup about $350, and email, SMS or WhatsApp alerts about $500.",
+          "The cost jumps come from a few specific things: full inventory and order management (about $1,450), connecting to outside systems like couriers or accounting software (about $950), multi-language (about $700), moving products and customers from an old store (about $700), and turning the store into a multi-vendor marketplace (about $2,400).",
+          "A simple way to budget: price your launch store with only what you need to take your first orders smoothly. Then list the upgrades in order of how much they will save you time or earn you sales, and add them one at a time.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "Choosing the right team for your store",
+        "body": [
+          "Hi. Final email in this series, on picking who builds your store.",
+          "Ask for live stores they have built and place a test order if you can. Pay attention to how fast pages load on your phone and how many steps checkout takes. That tells you more than any portfolio slide.",
+          "Ask who owns what after launch. You should own the code, the domain and all customer and order data, with admin logins in your name. Ask too how product updates work day to day, because you will be the one doing them.",
+          "Get a fixed price against a written feature list, and ask what is not included. Clear exclusions are a good sign, not a bad one.",
+          "If you want, reply to this email with your checklist and I will point out anything that looks risky. Or send your requirements and we will send a fixed price within 24 hours.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  },
+  "app": {
+    "id": "app",
+    "sol": "saas-development",
+    "title": "App & SaaS Requirements Checklist",
+    "pitch": "A clear checklist for defining your web app or SaaS product, from user roles and core workflows to billing, data and launch scope.",
+    "bullets": [
+      "Define the one core workflow your product must nail",
+      "Plan accounts, teams, billing and permissions properly",
+      "Cut your first version down to what users will actually pay for"
+    ],
+    "sections": [
+      {
+        "h": "Problem and core workflow",
+        "items": [
+          "Write the problem your product solves in one sentence",
+          "Name the specific type of user who has that problem",
+          "Describe the main workflow step by step, from sign-up to result",
+          "List what users do today without your product",
+          "Decide the single outcome that makes a user say it was worth it",
+          "List the screens needed for that main workflow",
+          "Mark every other feature as launch or later",
+          "Write down what you will not build in version one"
+        ]
+      },
+      {
+        "h": "Accounts, teams and roles",
+        "items": [
+          "Decide if customers sign up as individuals, teams or companies",
+          "List roles inside a team: owner, admin, member, viewer",
+          "Write what each role can see and change",
+          "Plan team invitations and removing members",
+          "Choose login methods: email, Google, Microsoft, single sign-on",
+          "Decide if you need two-factor authentication",
+          "Plan password reset and email verification",
+          "Decide if one user can belong to several workspaces"
+        ]
+      },
+      {
+        "h": "Billing and plans",
+        "items": [
+          "Choose a pricing model: flat, per seat, usage based or tiered",
+          "List the plans and what each one unlocks",
+          "Decide on free trial length and whether a card is required",
+          "Plan upgrades, downgrades and cancellations",
+          "Decide what happens when a payment fails",
+          "Plan invoices and receipts with tax details",
+          "List currencies and payment methods",
+          "Decide if annual billing gets a discount"
+        ]
+      },
+      {
+        "h": "Data and features",
+        "items": [
+          "List the main records your product stores: projects, orders, clients, files",
+          "Define the fields for each record",
+          "Decide what users can import and export",
+          "Plan search and filters for long lists",
+          "List notifications users receive and through which channel",
+          "Decide if you need real-time updates or chat",
+          "Decide if AI features are core or a later add-on",
+          "Plan file uploads: types, size limits and storage"
+        ]
+      },
+      {
+        "h": "Admin and internal tools",
+        "items": [
+          "List what your team needs to see about customers",
+          "Plan an admin dashboard with key numbers: sign-ups, active users, revenue",
+          "Decide if support staff can view an account as the user",
+          "Plan ways to change a customer's plan or extend a trial manually",
+          "Plan an audit log for sensitive actions",
+          "Decide how you will collect feedback and bug reports",
+          "Plan a way to pause or suspend an account",
+          "Decide which internal team members get admin access and at what level"
+        ]
+      },
+      {
+        "h": "Integrations and platforms",
+        "items": [
+          "List outside tools your product must connect to",
+          "Decide if customers need an API or webhooks",
+          "Decide if you need iOS and Android apps or a responsive web app is enough",
+          "List the browsers and devices you must support",
+          "Plan emails sent by the product and the service that sends them",
+          "Decide on analytics to understand how people use the product",
+          "Decide if users can connect their own accounts, such as Google Calendar or Slack",
+          "Plan error alerts so you know when an integration stops working"
+        ]
+      },
+      {
+        "h": "Security, hosting and ownership",
+        "items": [
+          "Note any data protection rules that apply: GDPR, HIPAA, local laws",
+          "Decide where data must be stored geographically",
+          "Plan backups and recovery time",
+          "Estimate users in the first year to size hosting",
+          "Plan staging and production environments",
+          "Decide who handles hosting and monitoring after launch",
+          "Confirm you own the code, the accounts and the data",
+          "Prepare privacy policy and terms of service"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "The scope mistakes that sink first versions",
+        "body": [
+          "Hi, thanks for downloading the App and SaaS checklist. Here are the scope mistakes I see most often in first versions.",
+          "First, building for every type of customer at once. A product that tries to serve freelancers, agencies and enterprises in version one usually serves none of them well. Pick one user type and design every screen for them.",
+          "Second, treating billing as a small detail. Plans, trials, failed payments, upgrades and cancellations each need screens and logic. Decide your pricing model before development, even if the actual prices change later.",
+          "Third, no written list of what is out of scope. Write a short 'not in version one' list and share it with whoever builds the product. It protects your budget more than any other document.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "How to budget for an app or SaaS product",
+        "body": [
+          "Hi again. Today: what drives the cost of an app, using our real pricing.",
+          "A custom web application with us starts from $3,999 and about 5 weeks, with around 8 screens and about $200 per extra screen. A full SaaS product starts from $6,399 and about 6 weeks, with around 10 screens and about $220 per extra screen. Native mobile apps start from $4,799.",
+          "The main cost drivers are features that carry real logic: subscriptions and billing (about $1,200), roles and permissions (about $700), an admin dashboard (about $950), analytics and reports (about $800), third-party integrations (about $950), real-time chat (about $1,100) and AI features using language models (about $2,000).",
+          "The best way to control cost is to count screens. Sketch every screen in your main workflow on paper, then cross out any that do not help the user reach the core result. Fewer screens means a faster launch and a lower price, and you learn sooner whether people will pay.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "Picking a development partner for your product",
+        "body": [
+          "Hi. This is the last email in the series, on choosing who builds your product.",
+          "Ask to see real products they have shipped, with logins if possible. Look at the boring parts: sign-up, settings, billing, permissions. Those show whether a team builds products or just pretty screens.",
+          "Ask for a fixed price based on a written scope, and ask how changes are handled once work starts. A good partner will tell you plainly which ideas to cut and why.",
+          "Make sure the contract says you own all the code and data, and that you get access to the code repository and hosting accounts from day one, not at the end.",
+          "If it would help, reply with your checklist and I will give you honest feedback on the scope. Or send your requirements and we will return a fixed price within 24 hours.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  },
+  "website": {
+    "id": "website",
+    "sol": "website-development",
+    "title": "Business Website Planning Checklist",
+    "pitch": "A planning checklist that gets your goals, pages, content and technical needs in order so your new website launches on time and actually brings in leads.",
+    "bullets": [
+      "Set a clear goal and one main action for your site",
+      "Plan every page and the content it needs before design",
+      "Cover SEO, speed and tracking from day one"
+    ],
+    "sections": [
+      {
+        "h": "Goals and audience",
+        "items": [
+          "Write the one main action you want visitors to take: call, book, buy, request a quote",
+          "Describe your ideal customer in two or three sentences",
+          "List the top questions customers ask before they buy",
+          "Note what is not working on your current website",
+          "List two or three competitor sites and what you like or dislike",
+          "Decide how you will measure success after launch",
+          "Set a realistic launch date and work back from it",
+          "Decide which services or products deserve the most attention on the site"
+        ]
+      },
+      {
+        "h": "Pages and structure",
+        "items": [
+          "List every page you need: home, about, services, contact, and so on",
+          "Decide if each service gets its own page",
+          "Plan a page for each location if you serve several areas",
+          "Decide if you need a blog or news section",
+          "Plan case studies or a portfolio page",
+          "Sketch the main menu with no more than six or seven items",
+          "Plan a clear footer with contact details and key links",
+          "List legal pages: privacy policy, terms, cookie notice"
+        ]
+      },
+      {
+        "h": "Content",
+        "items": [
+          "Decide who writes the text: you, your team or a copywriter",
+          "Gather real photos of your team, work and premises",
+          "Collect genuine testimonials with permission to publish them",
+          "Prepare your logo files and brand colors",
+          "Write a short, clear headline for each page",
+          "Prepare answers for a frequently asked questions section",
+          "List any videos, downloads or brochures to include",
+          "Set a deadline for final content, ideally before design is finished"
+        ]
+      },
+      {
+        "h": "Features and forms",
+        "items": [
+          "Plan contact and quote forms and the fields each needs",
+          "Decide where form submissions go: email, CRM, spreadsheet",
+          "Decide if you need online booking or appointment scheduling",
+          "Plan a click-to-call button and map on mobile",
+          "Decide if the site needs more than one language",
+          "Decide if you need live chat or a chatbot",
+          "Plan a newsletter sign-up if you send emails",
+          "Add spam protection to every form"
+        ]
+      },
+      {
+        "h": "Editing and management",
+        "items": [
+          "List which pages you want to edit yourself after launch",
+          "Decide who on your team will update the site",
+          "Plan simple training or a short guide for editors",
+          "Decide who is responsible for updates, security and backups",
+          "Confirm you will have full admin access in your own name",
+          "Decide if you need a blog editor with drafts and scheduled posts",
+          "Plan how new pages are created without breaking the design",
+          "Plan a monthly check of forms, links and plugins"
+        ]
+      },
+      {
+        "h": "SEO, speed and tracking",
+        "items": [
+          "List the main search phrases customers use to find businesses like yours",
+          "Plan a unique title and description for every page",
+          "Map old page URLs to new ones and set up redirects",
+          "Set up Google Search Console and an XML sitemap",
+          "Set up analytics and track form submissions and calls",
+          "Compress images and use modern formats like WebP",
+          "Write alt text for every meaningful image",
+          "Test the site on a real phone before launch"
+        ]
+      },
+      {
+        "h": "Domain, hosting and launch",
+        "items": [
+          "Confirm who owns and controls your domain",
+          "Choose hosting and confirm who pays for it",
+          "Set up business email if you do not have it",
+          "Install an SSL certificate so the site uses https",
+          "Plan a launch checklist: forms tested, links checked, redirects live",
+          "Decide what happens to the old site after launch",
+          "Confirm you own the final code, design files and content",
+          "Plan a short review period after launch to fix small issues"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "3 website planning mistakes to skip",
+        "body": [
+          "Hi, thanks for downloading the website planning checklist. Here are three mistakes that slow down almost every website project.",
+          "First, waiting on content. Design and development often finish on time, and then the site sits for weeks waiting for text and photos. Set a content deadline that lands before design is done, and stick to it.",
+          "Second, too many goals. A homepage that asks people to call, subscribe, follow you and download a brochure ends up getting none of those. Pick one main action and make it obvious on every page.",
+          "Third, breaking old links. If your current site has pages that appear in Google, changing the URLs without redirects can lose that traffic. List your existing pages and decide where each one should point.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "What a business website should cost",
+        "body": [
+          "Hi again. Here is a plain breakdown of website pricing using our own numbers.",
+          "A single landing page starts from $399 and about 1 week, with 6 sections. A full business website starts from $1,199 and about 2 weeks, with 5 pages included and about $100 for each extra page.",
+          "What moves the price up: online booking (about $900), a content management system so you can edit pages yourself (about $550), multi-language (about $700), technical SEO setup (about $350), conversion copywriting (about $300) and premium animations (about $400).",
+          "A useful budget rule: spend first on the pages that bring in customers, such as your main service pages and a strong contact page. Extra pages like a detailed history or team bios can be added once the site is live and bringing in leads.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "How to pick a web developer you can trust",
+        "body": [
+          "Hi. Last email in this series: how to choose who builds your website.",
+          "Look at live sites they have built and open them on your phone. Check how fast they load and whether it is easy to find a phone number or contact form. That is what your customers will do too.",
+          "Ask what is included in the price: content entry, SEO basics, forms, analytics, training. Ask who owns the domain, hosting and code at the end. The answer should be you.",
+          "Ask what support looks like after launch and what small changes cost. A clear, written answer saves arguments later.",
+          "If you would like feedback on your plan, reply to this email and I will take a look. Or send your page list and we will send a fixed price within 24 hours.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "id": "ai",
+    "sol": "ai-automation",
+    "title": "AI Automation Readiness Checklist",
+    "pitch": "A readiness checklist that helps you pick the right process to automate with AI, check your data and tools, and set the guardrails before you spend money.",
+    "bullets": [
+      "Find the one workflow where AI will save the most time",
+      "Check your data, tools and access are ready",
+      "Set human approval and safety rules up front"
+    ],
+    "sections": [
+      {
+        "h": "Pick the right process",
+        "items": [
+          "List repetitive tasks your team does every week",
+          "Estimate the hours each task takes per week",
+          "Mark which tasks follow clear rules and which need judgment",
+          "Pick one process to automate first",
+          "Write the current steps of that process from start to finish",
+          "Define what a correct result looks like",
+          "Decide what success means: hours saved, faster replies, fewer errors",
+          "Note who does the task today and who will own the automation"
+        ]
+      },
+      {
+        "h": "Data and knowledge",
+        "items": [
+          "List where the information lives: email, documents, spreadsheets, CRM, database",
+          "Check that the data is reasonably up to date and consistent",
+          "Collect example inputs and the correct outputs for testing",
+          "Decide which documents a chatbot or assistant may use as sources",
+          "Remove outdated or conflicting documents from those sources",
+          "Note any personal or sensitive data involved",
+          "Decide how often the knowledge needs refreshing",
+          "Decide who on your team approves changes to the knowledge sources"
+        ]
+      },
+      {
+        "h": "Tools and access",
+        "items": [
+          "List every tool the automation must read from or write to",
+          "Check whether each tool has an API or integration option",
+          "Confirm who can grant access and API keys",
+          "Decide where the automation runs and who maintains it",
+          "Note usage limits or costs for each tool and AI model",
+          "Plan a test account or sandbox so nothing breaks live data",
+          "Use separate accounts or keys for the automation instead of personal logins",
+          "Note which tools are critical so failures there get fixed first"
+        ]
+      },
+      {
+        "h": "Guardrails and human review",
+        "items": [
+          "Decide which actions need human approval before they happen",
+          "List things the AI must never do, such as sending payments or deleting records",
+          "Plan what happens when the AI is unsure",
+          "Decide how customers can reach a human if a bot is involved",
+          "Plan logging so every AI action can be reviewed later",
+          "Set limits on how many actions run per hour or day",
+          "Decide who gets alerted when something fails",
+          "Plan a simple off switch to pause the automation instantly"
+        ]
+      },
+      {
+        "h": "Chatbots and assistants",
+        "items": [
+          "Decide where the chatbot lives: website, WhatsApp, internal tool",
+          "List the questions it must answer well",
+          "List topics it must refuse or hand to a person",
+          "Decide whether it can take actions like booking or creating tickets",
+          "Write the tone and style it should use",
+          "Plan how leads or conversations are saved and sent to your team",
+          "Decide which languages it must support",
+          "Review a sample of real conversations every week after launch"
+        ]
+      },
+      {
+        "h": "Privacy and compliance",
+        "items": [
+          "Check which data protection rules apply to you",
+          "Decide if data may be sent to outside AI providers",
+          "Review AI provider terms on data retention and training",
+          "Update your privacy policy if customer data is processed by AI",
+          "Limit access so the automation sees only what it needs",
+          "Plan how to delete data on request",
+          "Tell customers clearly when they are talking to an AI",
+          "Keep a record of what data each automation uses and why"
+        ]
+      },
+      {
+        "h": "Testing and rollout",
+        "items": [
+          "Test with real past examples before going live",
+          "Compare AI results with what your team would have done",
+          "Run in suggestion mode first, with a person approving each output",
+          "Track accuracy and time saved for the first month",
+          "Plan how your team will give feedback on bad results",
+          "Decide when to expand to a second workflow",
+          "Confirm you own the code, prompts and configuration",
+          "Plan a written handover so your team understands how it works"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "Where AI automation projects go wrong",
+        "body": [
+          "Hi, thanks for downloading the AI automation readiness checklist. Here are the mistakes that cause most AI projects to stall.",
+          "First, starting with the tool instead of the task. Teams pick an AI product and then look for something to use it on. Start instead with a task that eats hours every week and has a clear right answer.",
+          "Second, automating a messy process. If three people do the same task three different ways, AI will not fix that. Write the steps down and agree on one way first, then automate it.",
+          "Third, skipping human approval. Letting AI send emails, change records or reply to customers without review on day one is a real risk. Run it in suggestion mode first and remove approval only for steps that have proven reliable.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "How to budget for AI automation",
+        "body": [
+          "Hi again. Today: what AI automation costs and what drives the price, using our real numbers.",
+          "Our AI automation projects start from $2,399 and about 3 weeks for one automated workflow, with about $960 for each additional workflow. An AI chatbot starts from $1,199 and about 1.5 weeks with two knowledge sources, and about $200 for each extra source.",
+          "What adds cost: connecting more tools (third-party integrations are about $950), AI agents that take multi-step actions (about $2,800), and AI features built into an existing product (about $2,000). Remember there are also running costs from AI model usage, which depend on volume.",
+          "A simple way to judge value: multiply the hours a task takes per week by the hourly cost of the person doing it, then by 52. If one year of that is well above the build cost, it is usually worth automating. If not, choose a different task first.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "Choosing who builds your AI automation",
+        "body": [
+          "Hi. Final email in this series, on picking a partner for AI work.",
+          "Ask how they test accuracy. A good answer involves real examples from your business, measured results and a plan for what happens when the AI gets something wrong. Be careful with anyone who promises it will always be right.",
+          "Ask how they handle your data: which AI providers are used, where data goes, and whether it is kept. Ask for logs of what the automation does, so you can always check its work.",
+          "Get a fixed price for a clear first workflow, and make sure you own the code, prompts and settings so you are not locked in.",
+          "If you want a second opinion on which task to automate first, just reply to this email. Or describe the workflow and we will send a fixed price within 24 hours.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  },
+  "erp": {
+    "id": "erp",
+    "sol": "erp-development",
+    "title": "ERP Requirements Checklist",
+    "pitch": "A detailed checklist that helps you map your departments, processes, data and reports so you can scope a custom ERP that fits how your business really works.",
+    "bullets": [
+      "Map which modules you need now and which can wait",
+      "Document the processes and approvals each department follows",
+      "Plan data migration, reports and permissions before the build"
+    ],
+    "sections": [
+      {
+        "h": "Business scope and modules",
+        "items": [
+          "List every department that will use the system",
+          "Choose launch modules: inventory, sales, purchasing, accounting, HR, CRM, production",
+          "Rank modules by how much pain they solve today",
+          "List the spreadsheets and tools each module will replace",
+          "Note the number of users per department",
+          "Decide if you run several companies, branches or warehouses",
+          "Write down what will stay in existing software for now",
+          "Name one owner per module on your side"
+        ]
+      },
+      {
+        "h": "Processes and approvals",
+        "items": [
+          "Map each core process step by step: quote to cash, purchase to pay, hire to payroll",
+          "List the approvals in each process and who gives them",
+          "Note approval limits by amount or role",
+          "Identify steps that are done twice today",
+          "List the documents each process produces: quotes, invoices, purchase orders, delivery notes",
+          "Decide which documents need your branding and numbering format",
+          "Note any exceptions your team handles often",
+          "Decide which steps should trigger automatic alerts or reminders"
+        ]
+      },
+      {
+        "h": "Inventory and operations",
+        "items": [
+          "Count products or items and how they are coded",
+          "Decide if you track batches, serial numbers or expiry dates",
+          "List all stock locations",
+          "Plan stock transfers between locations",
+          "Decide how stock is counted and adjusted",
+          "Plan reorder points and low stock alerts",
+          "Note if you need barcode scanning",
+          "Plan production or assembly if you make products"
+        ]
+      },
+      {
+        "h": "Finance and accounting",
+        "items": [
+          "Decide if accounting lives in the ERP or stays in existing software",
+          "List currencies and tax rules you work with",
+          "Plan your chart of accounts",
+          "Plan invoicing, payments received and payments made",
+          "Decide how expenses and receipts are recorded",
+          "List the financial reports your accountant needs",
+          "Plan month-end closing steps",
+          "Decide how the ERP shares data with your accountant or auditor"
+        ]
+      },
+      {
+        "h": "People, HR and customers",
+        "items": [
+          "Decide if you need employee records, attendance and leave",
+          "Plan payroll rules, allowances and deductions",
+          "Note local labor and tax rules for payroll",
+          "Decide if you need a CRM for leads and the sales pipeline",
+          "Plan customer and supplier records and what they hold",
+          "Decide if customers or suppliers get their own portal",
+          "Plan credit limits and payment terms per customer",
+          "Decide how employees request leave and managers approve it"
+        ]
+      },
+      {
+        "h": "Users, permissions and audit",
+        "items": [
+          "List roles and what each one can see and change",
+          "Decide if users are limited to their own branch or department",
+          "Hide sensitive data like salaries and margins from most roles",
+          "Plan an audit trail for edits to financial and stock records",
+          "Decide who can approve, cancel or reverse transactions",
+          "Plan how new staff get access and leavers lose it",
+          "Decide if certain actions need two people to approve",
+          "Plan regular reviews of who has access to what"
+        ]
+      },
+      {
+        "h": "Reports and dashboards",
+        "items": [
+          "List the ten reports management looks at most",
+          "Decide what each department head sees on their dashboard",
+          "Plan exports to Excel and PDF",
+          "Decide if reports are emailed on a schedule",
+          "Note the key numbers you want in real time",
+          "Collect examples of reports you use today",
+          "Decide who can build or change reports themselves",
+          "Plan report filters by date, branch, department and product"
+        ]
+      },
+      {
+        "h": "Data migration and technical",
+        "items": [
+          "List all data to move: products, customers, suppliers, open balances, staff",
+          "Decide how much history to bring across",
+          "Clean duplicate and outdated records before migration",
+          "List integrations: e-commerce, banking, couriers, payment gateways",
+          "Decide if staff need mobile access on the floor or in the field",
+          "Plan hosting, backups and who maintains the system",
+          "Plan training for each department before go-live",
+          "Confirm you own the code and all business data"
+        ]
+      }
+    ],
+    "emails": [
+      {
+        "day": 2,
+        "subject": "The ERP scope mistakes that cause the most pain",
+        "body": [
+          "Hi, thanks for downloading the ERP checklist. ERP projects are the ones where scope mistakes hurt most, so here are the three biggest.",
+          "First, launching every module at once. Rolling out inventory, accounting, HR and CRM on the same day puts every department through change together. Start with the two or three modules that solve the biggest problem, get them stable, then add the rest.",
+          "Second, not writing down processes. The system has to follow how your business actually works, including the exceptions. Ask each department head to describe their process step by step, with every approval, before any design starts.",
+          "Third, underestimating data cleanup. Duplicate customers, inconsistent product codes and old balances all have to be fixed before migration. Start cleaning now, because it takes longer than people expect.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 5,
+        "subject": "What a custom ERP costs, in real numbers",
+        "body": [
+          "Hi again. Today: how ERP pricing works, using our published numbers so you have something concrete.",
+          "Our custom ERP builds start from $7,999 and about 8 weeks, with 3 modules included. Each extra module is about $1,760. Typical modules priced on their own include inventory and orders (about $1,450), accounting and invoicing (about $1,750), HR and payroll (about $1,900) and CRM and sales pipeline (about $1,600).",
+          "The other cost drivers are roles and permissions (about $700), analytics and reports (about $800), data migration from old systems (about $700), and integrations with outside software such as banks, couriers or online stores (about $950). Mobile apps for field or warehouse staff add more on top.",
+          "A good budgeting method: give each module a rough yearly value, such as hours saved, errors avoided or stock losses reduced. Build the modules with the highest value first. That way the system starts paying back while later modules are still being built.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      },
+      {
+        "day": 9,
+        "subject": "How to choose an ERP development partner",
+        "body": [
+          "Hi. Last email in this series, on choosing who builds your ERP.",
+          "Look for a team that asks a lot of questions about your processes before giving a price. If someone quotes an ERP without understanding your approvals, stock flow and reports, the price will change later.",
+          "Ask how they handle data migration, training and go-live support, because that is where most ERP projects struggle. Ask for a phased plan with a fixed price per phase.",
+          "Make sure you own the code and all business data, and that you can host the system wherever you choose. An ERP sits at the center of your business, so avoid any arrangement that locks you in.",
+          "If you would like feedback on your module list, reply to this email. Or send your requirements and we will come back with a fixed price within 24 hours.",
+          "Mahin Nur, Founder, Nexolio IT"
+        ]
+      }
+    ]
+  }
+}

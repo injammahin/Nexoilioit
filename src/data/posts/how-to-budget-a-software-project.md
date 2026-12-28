@@ -1,4 +1,6 @@
 how-to-budget-a-software-project|Cost & Pricing|custom-software-development|How to Budget a Software Project Without Nasty Surprises|How to Budget a Software Project: A Step-by-Step Guide|How to budget a software project step by step: define outcomes, estimate features, add contingency and running costs, and release money by milestone.|how to budget a software project;software project budget template steps;estimate software development budget;software budget contingency;planning software development costs;it project budgeting
+TLDR: To budget a software project, define the business outcome, list the features needed to reach it, price a first release, add a 15 to 25 percent contingency and include at least one year of running costs. Release money in milestones tied to working software. Starting prices include web applications from $3,999 and mobile apps from $4,799.
+
 To budget a software project, define the business outcome, list the features needed to reach it, price a first release, add a contingency of about 15 to 25 percent and include at least one year of running costs. Then release money in milestones tied to working software. A budget built this way survives contact with reality much better than a single guess.
 
 The process takes a few hours and improves every conversation with vendors.

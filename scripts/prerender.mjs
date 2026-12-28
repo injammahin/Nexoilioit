@@ -16,7 +16,9 @@ const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json
 const PAGE_SRC = [
   [/^\/$/, 'Home'], [/^\/insights$/, 'Insights'], [/^\/insights\/.+/, 'Post'], [/^\/services/, 'Services'], [/^\/work$/, 'Work'], [/^\/work\/.+/, 'CaseStudyPage'],
   [/^\/products/, 'Products'], [/^\/industries$/, 'Industries'], [/^\/company/, 'Company'], [/^\/contact/, 'Contact'],
-  [/^\/(privacy|terms)/, 'Legal'], [/^\/solutions/, 'Solution'], [/^\/(locations|industries\/.)/, 'Landing'], [/^\/pricing/, 'Pricing'], [/^\/packages\//, 'Package'], [/^\/admin/, 'Admin'],
+  [/^\/(privacy|terms)/, 'Legal'], [/^\/solutions/, 'Solution'], [/^\/(locations|industries\/.)/, 'Landing'], [/^\/pricing/, 'Pricing'], [/^\/virtual-gifts/, 'Gifts'], [/^\/packages\//, 'Package'], [/^\/admin/, 'Admin'],
+  [/^\/tools/, 'Tools'], [/^\/for(\/|$)/, 'Buyers'], [/^\/compare/, 'Compare'], [/^\/free/, 'Free'], [/^\/(guides|thank-you|sample-proposal|authors)/, 'Extra'],
+  [/^\/(search|find-my-solution|project-brief|website-checker|free-online-shop-builder|client-portal-demo|building|questions|bn|one-pager)$/, 'Grow'], [/^\/[a-z0-9-]+$/, 'Offers'], [/^\/integrations/, 'Offers'],
 ];
 const chunkFiles = (key, seen = new Set()) => {
   const e = manifest[key];
@@ -31,7 +33,10 @@ const preloads = (url) => {
   const name = PAGE_SRC.find(([re]) => re.test(url))?.[1];
   const post = url.match(/^\/insights\/([^/]+)/);
   const md = post ? Object.keys(manifest).find((k) => k.startsWith(`src/data/posts/${post[1]}.md`)) : null;
-  const js = name ? [...new Set([...chunkFiles(`src/pages/${name}.jsx`), ...(md ? chunkFiles(md) : [])])].map((f) => `<link rel="modulepreload" crossorigin href="/${f}">`) : [];
+  const kind = { for: 'buyer', compare: 'compare', locations: 'location', industries: 'industry', integrations: 'integration' }[url.split('/')[1]];
+  const seg = url.split('/').pop();
+  const pageJson = Object.keys(manifest).find((k) => (kind ? k === `src/data/pages/${kind}/${seg}.json` : /^src\/data\/pages\/(offer|budget|a11y)\//.test(k) && k.endsWith(`/${seg}.json`)) && url.split('/').length <= 3);
+  const js = name ? [...new Set([...chunkFiles(`src/pages/${name}.jsx`), ...(md ? chunkFiles(md) : []), ...(pageJson ? chunkFiles(pageJson) : [])])].map((f) => `<link rel="modulepreload" crossorigin href="/${f}">`) : [];
   return [fontLink, ...js].filter(Boolean).join('\n    ');
 };
 
@@ -47,7 +52,7 @@ for (const url of [...routes, '/404']) {
 }
 
 const lastmod = new Date().toISOString().slice(0, 10);
-const PRIVATE = ['/admin'];
+const PRIVATE = ['/admin', '/thank-you', '/one-pager', '/search'];
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const entry = (r) => {
   const post = r.startsWith('/insights/') && POSTS.find((p) => r === `/insights/${p.slug}`);

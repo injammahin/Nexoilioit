@@ -1,4 +1,6 @@
 ai-chatbot-website-vs-whatsapp|AI Development|ai-automation|AI Chatbot on Your Website vs WhatsApp: Which Should You Build First?|AI Chatbot Website vs WhatsApp: Which to Build First?|Website chatbot or WhatsApp AI assistant? Compare reach, cost, lead capture and limits, with a priced example and a simple rule for choosing in 2027.|ai chatbot website vs whatsapp;website chatbot or whatsapp bot;whatsapp ai assistant for business;best channel for ai chatbot;website ai chatbot lead capture;whatsapp business api chatbot cost;omnichannel ai chatbot
+TLDR: Build a website AI chatbot first if most customers find you through search and browse before buying. Build a WhatsApp AI assistant first if customers already message you there or live in markets where WhatsApp is the default. Many companies end up with both, sharing one knowledge base. A website chatbot base build costs $1,199.
+
 Build a website AI chatbot first if most of your customers find you through search and browse before buying; build a WhatsApp AI assistant first if customers already message you on WhatsApp or live in markets where it is the default way to talk to businesses. Many companies end up with both, sharing one knowledge base and one set of rules. The right first channel is the one where your customers already ask questions.
 
 ## How customers behave on each channel

@@ -1,0 +1,2668 @@
+[
+  {
+    "slug": "lms-for-nursing-schools",
+    "sol": "lms-development",
+    "project": "ascent",
+    "title": "LMS for Nursing Schools: Custom Platforms from $6,399",
+    "description": "A custom LMS for nursing and CNA schools: course modules, skills checklists, exams and certificates. Fixed-price quote in 24 hours, from $6,399.",
+    "h1": "A Custom LMS for Nursing Schools",
+    "lead": "Give your students one place for theory lessons, quizzes and clinical hour records, and give your instructors less paperwork. We build it at a fixed price, and you own the code.",
+    "audience": "nursing schools",
+    "priceFrom": 6399,
+    "typical": "$7,600 to $10,500",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Clinical hours live on paper",
+        "Instructors sign paper logs that get lost or arrive late. When a state reviewer or an employer asks for proof of hours, staff spend days digging through folders."
+      ],
+      [
+        "Generic LMS tools do not fit",
+        "Off-the-shelf platforms are built for corporate training. They rarely handle skills checklists, cohort start dates or the way a nursing program tracks theory and practice side by side."
+      ],
+      [
+        "Students fall behind quietly",
+        "Without a clear view of who missed a quiz or a module, instructors only notice a struggling student near the final exam, when it is hard to catch up."
+      ],
+      [
+        "Certificates take manual work",
+        "Staff copy names into a template and email PDFs one by one. Errors in names or dates mean reissuing documents and answering calls."
+      ]
+    ],
+    "features": [
+      [
+        "Cohort-based courses",
+        "Students join a class by start date, so lessons, deadlines and exams line up with the schedule your program already runs."
+      ],
+      [
+        "Skills checklists with sign-off",
+        "Instructors mark each skill as demonstrated on a phone or tablet, with the date and their name recorded for later review."
+      ],
+      [
+        "Clinical hour tracking",
+        "Hours are logged per student and per site, with totals visible to the student, the instructor and the admin office."
+      ],
+      [
+        "Quizzes and final exams",
+        "Timed tests with question banks help you prepare students for the state competency exam and spot weak topics early."
+      ],
+      [
+        "Automatic certificates",
+        "When a student completes the required items, the system creates a certificate with the correct name, dates and program details."
+      ],
+      [
+        "Admin reports",
+        "See enrolment, completion and pass rates by cohort, and export the data when an auditor or partner asks for it."
+      ]
+    ],
+    "body": [
+      "Start by writing down what your program must prove. Federal rules for nurse aide training set a minimum of 75 hours, including at least 16 hours of supervised practical training, and many states require more. Your state nursing board or health department decides the exact numbers and what records you keep. Build the LMS around those records first: hours, skills, instructor sign-off and exam results. Course content can grow over time, but if the record keeping is wrong, the platform will create work instead of saving it.",
+      "Think about who uses the system on a normal day. Students often study on phones between shifts, so lessons and quizzes must work well on a small screen. Instructors at clinical sites need a fast way to sign off skills without logging into a desktop. The admin office needs exports for reviews and employer partners. Plan three simple dashboards rather than one crowded screen. Also decide early whether you want online payments for tuition, because adding a payment step later can change how enrolment works.",
+      "Avoid two common mistakes. The first is copying every page of a paper binder into the LMS on day one. Launch with one program, learn from the first cohort, then add more. The second is storing health information you do not need. Students in clinical training may see patient details, but your LMS should not hold them. Keep patient names out of logs and notes, and keep student records behind proper logins with roles so only the right staff can see them."
+    ],
+    "projectNote": "We built the website for Ascent Training Center, a licensed CNA and home-health training school in New York. That project focused on filling every class through a clear enrolment path. An LMS extends the same idea past sign-up, into the course itself.",
+    "steps": [
+      [
+        "Map your program",
+        "We list your courses, required hours, skills and exams, and agree on what records the system must keep."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline based on the screens and modules you need."
+      ],
+      [
+        "Build and review",
+        "We share working screens every week so instructors can test the sign-off flow and quizzes early."
+      ],
+      [
+        "Launch with one cohort",
+        "We go live with a single class, fix what they report, then roll out to every program."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can the LMS track clinical hours and skills sign-off?",
+        "Yes. Each student has a record of hours by site and a checklist of skills. Instructors sign off from a phone or tablet, and the system stores who signed and when. Admin staff can export the records for state reviews or employer partners."
+      ],
+      [
+        "How much does a nursing school LMS cost?",
+        "Our LMS projects start at $6,399, which covers 10 screens. Most nursing schools add courses and lessons ($1,200) and exams and certificates ($1,300), which puts a typical build between $7,600 and $10,500. You get a fixed quote before any work starts."
+      ],
+      [
+        "Is the platform HIPAA compliant?",
+        "An LMS for training should not store patient health information, so we design it to keep patient data out entirely. Student records are protected with logins and role-based access. If your program needs to handle protected health information, tell us early so we plan hosting and agreements accordingly."
+      ],
+      [
+        "Can students use it on their phones?",
+        "Yes. Every screen is built to work on phones first, because many nursing students study between work shifts. Lessons, quizzes and hour logs all work in a mobile browser, and a native iOS and Android app can be added later if you want one."
+      ],
+      [
+        "Do we own the platform?",
+        "Yes. You own all the code and the content. There are no per-student license fees from us. You pay for hosting, which we can set up in your own account, and you can move to another developer at any time."
+      ]
+    ],
+    "keywords": [
+      "lms for nursing schools",
+      "nursing school learning management system",
+      "cna training lms",
+      "clinical hours tracking software",
+      "nursing education platform",
+      "custom lms for healthcare training"
+    ]
+  },
+  {
+    "slug": "website-for-cna-training-schools",
+    "sol": "website-development",
+    "project": "ascent",
+    "title": "Websites for CNA Training Schools: From $1,199",
+    "description": "An enrolment-focused website for CNA and home health aide schools: class dates, program details, online sign-up and clear licensing info. From $1,199.",
+    "h1": "Websites That Fill CNA Training Classes",
+    "lead": "Prospective students want three things fast: when the next class starts, what it costs and whether the program is approved. We build sites that answer those questions and turn visits into enrolments.",
+    "audience": "CNA and home health aide training schools",
+    "priceFrom": 1199,
+    "typical": "$1,800 to $3,200",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Class dates are hard to find",
+        "Many school sites bury the schedule in a PDF or a Facebook post. Visitors who cannot see the next start date leave and call a competitor."
+      ],
+      [
+        "Phones ring with the same questions",
+        "Staff answer the same calls about cost, requirements and schedules all day, which takes time away from students already enrolled."
+      ],
+      [
+        "Approval status is unclear",
+        "Students worry about scams and unapproved programs. If your state approval and license details are not visible, trust drops."
+      ],
+      [
+        "Leads go nowhere",
+        "Contact forms send emails that sit in an inbox. Nobody follows up within the hour, and the student signs up somewhere else."
+      ]
+    ],
+    "features": [
+      [
+        "Class schedule page",
+        "Upcoming cohorts with start dates, times and seats left, updated by your staff without a developer."
+      ],
+      [
+        "Program pages",
+        "One page per program, such as CNA or home health aide, with hours, cost, requirements and what students learn."
+      ],
+      [
+        "Online enrolment form",
+        "Students apply or reserve a seat online, and your team gets an instant email or SMS alert to follow up."
+      ],
+      [
+        "Licensing and approval details",
+        "Your approval information is shown clearly in the footer and on program pages so students can verify it."
+      ],
+      [
+        "Search-ready structure",
+        "Clean page titles and local SEO setup help you show up when people search for CNA classes in your area."
+      ],
+      [
+        "Mobile-first design",
+        "Most students browse on phones, so forms and schedules are built for small screens first."
+      ]
+    ],
+    "body": [
+      "Before you start, collect the facts students ask about most: start dates, total hours, tuition, payment plans, entry requirements such as age or background checks, and what the state exam involves. Put each answer on the site in plain words. A student comparing three schools will pick the one that answers questions without a phone call. Also gather your state approval details exactly as your regulator lists them. Showing them correctly builds trust and helps students confirm the program is real.",
+      "Plan the enrolment path as a short series of steps. The visitor lands on a program page, sees the next class, clicks one button and fills a short form. Ask only for what you need to call them back: name, phone, email and preferred class. You can collect documents later. Every extra field lowers the number of people who finish. Make sure someone on your team gets an alert the moment a form arrives, because a fast callback often decides who wins the student.",
+      "Avoid promises you cannot back up. Claims about job placement rates, pass rates or guaranteed employment can create legal trouble if they are not documented. State facts you can prove and let real course details do the selling. Keep the design calm and clear rather than loud. Also avoid stock photos that look nothing like your classroom. Real photos of your lab and instructors, taken with a decent phone, often work better than polished images from a library. Show what a real day in your program looks like."
+    ],
+    "projectNote": "Ascent Training Center is a licensed CNA and home-health training school in New York. We built its website around enrolment, with the goal of filling every class. This page describes the same approach for other schools.",
+    "steps": [
+      [
+        "Gather your program facts",
+        "You send us class dates, costs, requirements and approval details, and we plan the pages."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before anything starts."
+      ],
+      [
+        "Design and build",
+        "We build the schedule, program pages and enrolment form, and share previews as we go."
+      ],
+      [
+        "Launch and hand over",
+        "We go live, connect lead alerts and show your staff how to update class dates."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a CNA school website cost?",
+        "Business websites start at $1,199 for 5 pages. Schools that want online enrolment alerts, extra program pages or a booking step usually land between $1,800 and $3,200. You get a fixed price in writing within 24 hours, so there are no surprise invoices."
+      ],
+      [
+        "Can my staff update class dates themselves?",
+        "Yes. We set up a simple editor where staff can add a new cohort, change times or mark a class as full. It takes a few minutes and needs no technical skills. We show your team how to do it before launch."
+      ],
+      [
+        "Can students pay a deposit online?",
+        "Yes. Online payments can be added for $650. Students can pay a seat deposit or full tuition by card, and you see each payment in your dashboard. Many schools start with deposits only and keep payment plans handled in person."
+      ],
+      [
+        "Will the site help us show up on Google?",
+        "We build every page with clean titles, descriptions and local search basics, and we can add a technical SEO setup for $350. Rankings also depend on your Google Business Profile, reviews and content, and we will tell you plainly what helps most."
+      ],
+      [
+        "How long does it take?",
+        "A standard school site takes about 2 to 4 weeks, depending on the number of pages and how quickly we receive your content. The biggest delay is usually photos and program details, so gathering those early keeps the project on schedule."
+      ]
+    ],
+    "keywords": [
+      "cna school website",
+      "cna training school website design",
+      "home health aide school website",
+      "nurse aide training website",
+      "healthcare training school web design",
+      "enrollment website for cna classes"
+    ]
+  },
+  {
+    "slug": "lms-for-healthcare-training-providers",
+    "sol": "lms-development",
+    "project": "ascent",
+    "title": "LMS for Healthcare Training Providers, from $6,399",
+    "description": "Custom LMS for healthcare training providers: CPR, phlebotomy and caregiver courses with exams, renewals and certificates. Fixed quote in 24 hours.",
+    "h1": "An LMS Built for Healthcare Training Providers",
+    "lead": "Short certification courses need clear lessons, fair exams and reliable renewal reminders. We build an LMS that handles all three so your staff can focus on teaching.",
+    "audience": "healthcare training providers",
+    "priceFrom": 6399,
+    "typical": "$8,400 to $11,500",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Renewals slip through the cracks",
+        "Many healthcare certifications expire after a set period. Without reminders, past students forget to renew and you lose repeat business."
+      ],
+      [
+        "Mixed online and in-person classes",
+        "Your courses combine online theory with a hands-on skills session. Most platforms handle one or the other, not both in one record."
+      ],
+      [
+        "Employers want proof fast",
+        "Clinics and agencies ask you to confirm that their staff completed training. Answering by email and spreadsheet takes hours each week."
+      ],
+      [
+        "Too many tools",
+        "Payments in one system, exams in another and certificates in a third. Data does not match and staff fix it by hand."
+      ]
+    ],
+    "features": [
+      [
+        "Blended course records",
+        "Online lessons and in-person skills sessions sit in one student record, so completion is clear in one place."
+      ],
+      [
+        "Expiry and renewal reminders",
+        "The system tracks each certificate's expiry date and sends email or SMS reminders before it runs out."
+      ],
+      [
+        "Employer accounts",
+        "Agencies and clinics can enrol staff in bulk and view completion status without calling your office."
+      ],
+      [
+        "Online payments",
+        "Students or employers pay when they book, which cuts no-shows and removes manual invoicing."
+      ],
+      [
+        "Question banks and exams",
+        "Randomized questions and pass marks keep tests fair, and results feed straight into the certificate."
+      ],
+      [
+        "Certificate verification",
+        "Each certificate has a unique code that an employer can check on your site."
+      ]
+    ],
+    "body": [
+      "Begin with the certifications you offer and the rules behind each one. Some courses follow a national body's curriculum, others are set by state agencies, and each may have its own expiry period and exam format. Write those rules down per course before design starts. The LMS should enforce them, for example blocking a certificate until the skills session is marked complete. When the rules live in the software instead of in a staff member's head, mistakes drop and new staff learn faster.",
+      "Employers are often your biggest customers, so plan for them from day one. An agency that sends twenty caregivers a month wants to enrol them in one step, pay one invoice and see who finished. A simple employer account with a staff list and completion view saves both sides time. Decide whether employers pay by card or by invoice, and whether they can see exam scores or only pass and fail. These choices shape the screens, so settle them before the quote.",
+      "Avoid building features nobody asked for. A discussion forum or a points system sounds nice, but most adult learners in short healthcare courses want to finish, pass and get their certificate. Spend the budget on reliable reminders, clean certificates and a fast checkout. Also be careful with brand names. If you teach a course licensed from a national organization, follow their rules on logos and wording, and check whether they require their own certificate format. Getting this right early avoids a costly redesign later."
+    ],
+    "projectNote": "Our work with Ascent Training Center, a licensed CNA and home-health training school in New York, centred on enrolment and filling classes. A training provider LMS takes that student journey further, through lessons, exams and certificates.",
+    "steps": [
+      [
+        "List your courses and rules",
+        "We document each course, its exam, its expiry period and who needs access."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price for the screens and modules you need."
+      ],
+      [
+        "Build in weekly releases",
+        "You test booking, exams and certificates as each part is ready."
+      ],
+      [
+        "Go live and train staff",
+        "We launch, import your current students if needed and walk your team through the admin tools."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can the LMS send renewal reminders?",
+        "Yes. Each certificate stores an expiry date, and the system sends reminders by email, SMS or WhatsApp at the times you choose, such as 60 and 14 days before expiry. Alerts are a $500 module and often bring past students back without any marketing spend."
+      ],
+      [
+        "Can employers enrol their staff?",
+        "Yes. We can add employer accounts where an agency or clinic adds staff, pays for seats and sees completion status. This uses roles and permissions ($700) so each employer only sees its own people and nothing else in your system."
+      ],
+      [
+        "What does a typical build cost?",
+        "The LMS base starts at $6,399. Providers usually add exams and certificates ($1,300), online payments ($650) and reminders ($500), which puts most projects between $8,400 and $11,500. The quote is fixed, and you approve it before work begins. Extra screens are $180 each if you need more."
+      ],
+      [
+        "Can we move our existing students over?",
+        "Yes. If you have student records in spreadsheets or another system, data migration is available for $700. We clean and import names, course history and certificate dates so reminders work from day one. We check the imported data with you before launch, so nothing important is lost or duplicated."
+      ],
+      [
+        "Do we pay per student?",
+        "No. You own the platform and the code, so there are no per-seat fees from us. Your ongoing costs are hosting and any third-party services you choose, such as an SMS provider or payment processor fees. You can also move hosting or developers whenever you like."
+      ]
+    ],
+    "keywords": [
+      "lms for healthcare training",
+      "healthcare training provider software",
+      "cpr course lms",
+      "certification renewal tracking",
+      "caregiver training platform",
+      "medical training lms development"
+    ]
+  },
+  {
+    "slug": "lms-for-online-schools",
+    "sol": "lms-development",
+    "project": "vuy",
+    "title": "LMS for Online Schools: Custom Platforms from $6,399",
+    "description": "A full LMS for online schools with separate portals for admins, teachers, students and parents. Classes, grades, live lessons. From $6,399.",
+    "h1": "A Complete LMS for Online Schools",
+    "lead": "An online school is more than a course library. You need enrolment, classes, grades, live lessons and a place for parents, all in one system that you own.",
+    "audience": "online schools",
+    "priceFrom": 6399,
+    "typical": "$9,000 to $13,000",
+    "weeks": "8 to 12 weeks",
+    "pains": [
+      [
+        "Too many separate tools",
+        "Video calls in one app, grades in a spreadsheet, payments in another tool. Teachers waste time switching and families get confused."
+      ],
+      [
+        "Parents feel left out",
+        "Parents of younger students want to see assignments and grades. Most course platforms only give access to the learner."
+      ],
+      [
+        "Course platforms are not schools",
+        "Tools built to sell single courses do not handle grade levels, terms, report cards or class rosters."
+      ],
+      [
+        "Per-student fees grow fast",
+        "Platforms that charge per seat become expensive as enrolment grows, and you never own the system."
+      ]
+    ],
+    "features": [
+      [
+        "Role-based portals",
+        "Admins, teachers, staff, students and parents each see a dashboard made for their job, with only the data they need."
+      ],
+      [
+        "Classes and terms",
+        "Organise students into grade levels, classes and terms, just like a physical school."
+      ],
+      [
+        "Live classes",
+        "Scheduled live lessons with join links, attendance and recordings attached to the class."
+      ],
+      [
+        "Assignments and grading",
+        "Teachers set work, students submit online and grades roll up into progress reports."
+      ],
+      [
+        "Parent view",
+        "Parents see their children's schedule, assignments and grades, and can message teachers."
+      ],
+      [
+        "Tuition and billing",
+        "Families pay tuition online, with optional monthly plans through subscriptions and billing."
+      ]
+    ],
+    "body": [
+      "Write down how your school actually runs before choosing features. How many grade levels, how many terms, how teachers grade and how families pay. List every role: admin, teacher, support staff, student and parent, and what each needs to do on a normal school day. This list becomes the plan for the system. Schools that skip this step often end up with a platform shaped like a course store, which then needs expensive rework to fit real classes and report cards.",
+      "Student privacy needs attention from the start. In the United States, schools that receive certain federal funding must follow FERPA for education records, and services aimed at children under 13 have COPPA obligations. Even private schools that are not covered should treat student data with the same care. That means proper logins, roles that limit who sees grades, no public student profiles and clear rules on who can message whom. Ask your legal adviser which laws apply to your school.",
+      "Avoid launching everything at once. Start with the core loop: classes, live lessons, assignments and grades. Once teachers are comfortable, add parent messaging, payments and reports. Plan for accessibility too, since students may use screen readers or need captions, and following WCAG guidelines helps everyone. Finally, think about how you will support families who struggle with technology. A short help page and a clear contact option save your staff many calls in the first term. Plan that support before the first day of class."
+    ],
+    "projectNote": "Virtual University of Yahweh is a complete online school we built: a cradle-to-career LMS where admins, teachers, staff, students and parents each get a tailored experience. This page applies that same role-based structure to other online schools.",
+    "steps": [
+      [
+        "Map roles and school year",
+        "We document every role, your grade levels, terms and grading rules."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline based on the screens and modules you choose."
+      ],
+      [
+        "Build in phases",
+        "We deliver the core classroom first, then parent tools, payments and reports."
+      ],
+      [
+        "Pilot and launch",
+        "A small group of teachers and families tests the system before the full school moves over."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can parents have their own accounts?",
+        "Yes. Parents get their own login and see only their children's classes, assignments, grades and messages. One parent account can link to several children. This is built with roles and permissions so teachers, students and parents each see the right information."
+      ],
+      [
+        "Does it support live classes?",
+        "Yes. The live classes module ($1,100) adds scheduled lessons with join links, attendance tracking and recordings stored with the class. We can connect to a video service you already use or set up a new one, depending on your budget and class sizes."
+      ],
+      [
+        "How much does an online school LMS cost?",
+        "The LMS base starts at $6,399 for 10 screens. A full online school usually adds roles and permissions, live classes, exams and online payments, which puts most projects between $9,000 and $13,000. The price is fixed in writing before work starts."
+      ],
+      [
+        "Is it FERPA compliant?",
+        "We build with FERPA principles in mind: private records, role-based access and controlled sharing. Whether FERPA legally applies depends on your school's funding and status, so please confirm that with your legal adviser. We will build to the requirements you give us."
+      ],
+      [
+        "Can it grow with our school?",
+        "Yes. You own the code, so new grade levels, programs or features can be added at any time without license changes. Extra screens are priced at $180 each, and larger modules such as a mobile app can be quoted separately when you are ready."
+      ]
+    ],
+    "keywords": [
+      "lms for online schools",
+      "online school platform",
+      "virtual school software",
+      "custom school management lms",
+      "parent portal lms",
+      "online academy learning platform"
+    ]
+  },
+  {
+    "slug": "lms-for-homeschool-academies",
+    "sol": "lms-development",
+    "project": "vuy",
+    "title": "LMS for Homeschool Academies and Co-ops, from $6,399",
+    "description": "Custom LMS for homeschool academies and co-ops: parent-led courses, class sign-ups, progress records and transcripts. Fixed quote in 24 hours.",
+    "h1": "An LMS for Homeschool Academies and Co-ops",
+    "lead": "Homeschool families need flexibility, and academies need structure. We build a platform where parents stay in charge and your academy still runs smoothly.",
+    "audience": "homeschool academies and co-ops",
+    "priceFrom": 6399,
+    "typical": "$7,600 to $11,000",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Parents are the real teachers",
+        "In many homeschool programs, parents guide daily work. Most school software assumes a full-time teacher and leaves parents with a weak view."
+      ],
+      [
+        "Records for many families",
+        "Each family follows its own pace and choices. Tracking progress across dozens of families in spreadsheets becomes a full-time job."
+      ],
+      [
+        "Transcripts at the last minute",
+        "When a student applies to college, parents scramble to assemble a transcript from old notes and emails."
+      ],
+      [
+        "Class sign-ups are chaotic",
+        "Co-op classes fill up through group chats and forms, leading to double bookings and unpaid fees."
+      ]
+    ],
+    "features": [
+      [
+        "Parent-led dashboards",
+        "Parents assign lessons, record grades and see progress for each child from one account."
+      ],
+      [
+        "Class enrolment with limits",
+        "Families sign up for co-op or academy classes online, with seat limits and waitlists."
+      ],
+      [
+        "Flexible pacing",
+        "Students move through courses at their own speed, while the academy still sees who is on track."
+      ],
+      [
+        "Progress and hour records",
+        "Log lessons, hours and grades per subject, which helps families meet record-keeping rules where they apply."
+      ],
+      [
+        "Transcript builder",
+        "Generate a clean transcript from stored grades and courses whenever a student needs one."
+      ],
+      [
+        "Fee payments",
+        "Families pay class fees or memberships online, and admins see who has paid."
+      ]
+    ],
+    "body": [
+      "Homeschool rules vary a lot by state. Some states require little more than a notice of intent, while others expect portfolios, set subjects, attendance records or standardized testing. Your academy probably serves families in more than one situation, so build flexible record keeping rather than one rigid format. Let families choose which records to keep and export them easily. Avoid giving legal advice in the platform itself; instead, link families to their state's official guidance or a recognized homeschool association.",
+      "Decide what role your academy plays. Some academies teach full courses with their own teachers, some run weekly co-op classes, and some simply provide curriculum and records for parents. Each model needs different screens. A teaching academy needs assignments and grading, while a co-op needs sign-ups, rosters and volunteer schedules. Be clear about your model before the quote, because it changes the scope. Many academies are a mix, which is fine as long as the roles are mapped out. Write it down in one page.",
+      "Avoid making parents do extra admin. If logging a lesson takes more than a few taps, families will stop doing it and your records will have gaps. Keep the parent view simple, with large buttons and clear lists. Families often share one device between several children, so make it easy to switch between kids. Also respect privacy: student names and work should never be public, and parents should control what other families in the co-op can see. Parents should feel in control at all times."
+    ],
+    "projectNote": "Virtual University of Yahweh is a cradle-to-career online school we built, where admins, teachers, staff, students and parents each get a tailored experience. A homeschool academy LMS uses the same role-based approach, with parents given a larger part.",
+    "steps": [
+      [
+        "Define your academy model",
+        "We confirm whether you teach, run a co-op, provide records or all three."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price based on the roles and modules needed."
+      ],
+      [
+        "Build and test with families",
+        "A few families try the parent tools early so we can simplify anything confusing."
+      ],
+      [
+        "Launch before the term",
+        "We go live ahead of your enrolment period and help you invite families."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can parents assign and grade work?",
+        "Yes. Parents can have teacher-like permissions for their own children only. They can assign lessons, record grades and log hours, while your academy staff manage shared classes and see overall progress. Roles are set so families never see each other's records."
+      ],
+      [
+        "Can it produce high school transcripts?",
+        "Yes. Grades and completed courses are stored per student, and the system can generate a transcript in a clean, printable format. You decide the layout, the grading scale and whether credits are shown. Families can download it whenever they need it."
+      ],
+      [
+        "Does it help with state homeschool rules?",
+        "It helps families keep records such as hours, subjects and grades, which many states ask for. Requirements differ by state and change over time, so the platform does not decide compliance. We can add links to official state guidance on the parent dashboard."
+      ],
+      [
+        "What does it cost?",
+        "The LMS base starts at $6,399. Homeschool academies often add courses and lessons ($1,200) and payments ($650), with exams and certificates ($1,300) if they issue transcripts and awards. Most builds cost between $7,600 and $11,000, quoted as a fixed price."
+      ],
+      [
+        "Can co-op classes have waitlists?",
+        "Yes. Each class can have a seat limit, and once it is full, families join a waitlist. When a seat opens, the next family gets an alert and a set time to confirm. This ends the group chat scramble at the start of each term."
+      ]
+    ],
+    "keywords": [
+      "homeschool lms",
+      "homeschool academy software",
+      "homeschool co-op management platform",
+      "homeschool transcript software",
+      "lms for homeschool families",
+      "online homeschool program platform"
+    ]
+  },
+  {
+    "slug": "lms-for-church-and-faith-schools",
+    "sol": "lms-development",
+    "project": "vuy",
+    "title": "LMS for Church and Faith-Based Schools, from $6,399",
+    "description": "A custom LMS for church schools, Bible colleges and faith-based academies: courses, live classes, parent access and tuition. Fixed price, from $6,399.",
+    "h1": "An LMS for Church and Faith-Based Schools",
+    "lead": "Teach your curriculum your way, with a platform that reflects your values and that your ministry owns outright. No per-student fees and no content limits from a vendor.",
+    "audience": "church and faith-based schools",
+    "priceFrom": 6399,
+    "typical": "$7,600 to $12,000",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Generic platforms clash with your mission",
+        "Mainstream course tools come with their own branding, content rules and ads that may not fit a faith-based school."
+      ],
+      [
+        "Volunteers and staff mixed together",
+        "Many faith schools rely on volunteers. You need simple tools and careful permissions for people who help a few hours a week."
+      ],
+      [
+        "Families across distances",
+        "Members and students may live far apart, so live and recorded classes matter as much as in-person ones."
+      ],
+      [
+        "Tight budgets",
+        "Monthly per-student fees eat into limited ministry budgets and grow every time enrolment rises."
+      ]
+    ],
+    "features": [
+      [
+        "Your own branded platform",
+        "Your name, colors and statement of faith, with content and community rules you set."
+      ],
+      [
+        "Courses and lesson series",
+        "Organise Bible studies, academic subjects or ministry training into courses with lessons and quizzes."
+      ],
+      [
+        "Live and recorded classes",
+        "Run live lessons for remote students and keep recordings for those in other time zones."
+      ],
+      [
+        "Volunteer-friendly roles",
+        "Give volunteers access to just their class, with simple screens and no access to sensitive records."
+      ],
+      [
+        "Parent and guardian access",
+        "Parents follow progress for younger students and receive updates from teachers."
+      ],
+      [
+        "Tuition and gifts",
+        "Collect tuition online and, if you wish, accept one-time or recurring gifts through a separate flow."
+      ]
+    ],
+    "body": [
+      "Start with your mission and audience. A church day school, a Bible college and a weekend ministry training program need very different systems. Write down who your students are, their ages, how they learn and what you want them to complete. If you award diplomas or certificates, check what your accrediting body, if you have one, expects in terms of records, hours and assessment. Building these records in from the start saves trouble when it is time for review. It also helps new staff.",
+      "Plan for child safety if minors use the platform. Limit direct messaging between adults and children, keep conversations within class spaces that staff can see, and make sure volunteers only see the students in their group. Many churches already have safeguarding policies; the platform should follow them. If you serve children under 13 in the United States, COPPA rules may apply to how you collect their data, so ask your adviser and design the sign-up flow with parents in control.",
+      "Keep money flows clear. Tuition is payment for a service, while gifts and donations may have different tax treatment, so keep them separate in your records and receipts. Talk to your accountant about how each should be handled. Also avoid over-building. Many faith schools start with courses, live classes and parent access, then add features once they see how families use them. A focused first version is easier for volunteers to learn and cheaper to maintain. You can always add more in a later phase."
+    ],
+    "projectNote": "Virtual University of Yahweh is an online school we built as a cradle-to-career LMS, where admins, teachers, staff, students and parents each get a tailored experience. Faith-based schools can use the same structure with their own curriculum and roles.",
+    "steps": [
+      [
+        "Share your mission and programs",
+        "We learn your programs, roles, age groups and safeguarding rules."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a clear price with no recurring per-student fees from us."
+      ],
+      [
+        "Build with your team",
+        "Staff and a few volunteers test the platform as screens are ready."
+      ],
+      [
+        "Launch and support",
+        "We go live, train your leaders and stay available for fixes after launch."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can we use our own curriculum and statement of faith?",
+        "Yes. The platform is yours, so you decide the content, wording and community rules. We do not add outside content or ads. Your statement of faith, doctrine pages and course material can sit inside the platform exactly as you write them."
+      ],
+      [
+        "Can volunteers teach without seeing private records?",
+        "Yes. We set up roles so a volunteer sees only the classes assigned to them, with no access to grades from other classes, payment details or family contact information unless you allow it. Roles and permissions are a $700 module."
+      ],
+      [
+        "Can we accept donations through the platform?",
+        "We can add online payments for tuition and a separate giving flow for gifts. Keeping them separate helps with receipts and accounting. Your accountant should advise on tax treatment; we build the flows and reports to match their guidance. Donors can also get automatic email receipts."
+      ],
+      [
+        "How much does it cost?",
+        "The LMS base starts at $6,399. Faith schools commonly add courses and lessons ($1,200), live classes ($1,100) and payments ($650). Most projects cost between $7,600 and $12,000, fixed in writing before we start. There are no monthly license fees from us."
+      ],
+      [
+        "Can remote members join live classes?",
+        "Yes. The live classes module adds scheduled sessions with join links and attendance, and recordings are saved to the class for anyone who missed it. This works well for members in other cities or time zones. Students can also watch on phones."
+      ]
+    ],
+    "keywords": [
+      "lms for church schools",
+      "faith-based school lms",
+      "bible college learning platform",
+      "christian school online platform",
+      "ministry training lms",
+      "church online school software"
+    ]
+  },
+  {
+    "slug": "booking-website-for-tutors",
+    "sol": "website-development",
+    "project": "monty-tutor",
+    "title": "Booking Websites for Tutors: Packages and Online Booking",
+    "description": "A tutor website where parents and students pick a package, book a session and pay online. Calm design, clear pricing. Fixed price from $1,199.",
+    "h1": "A Booking Website for Independent Tutors",
+    "lead": "Stop arranging lessons over text messages. Give families a clear site where they choose a package, pick a time and pay, so you can spend your hours teaching.",
+    "audience": "independent tutors",
+    "priceFrom": 1199,
+    "typical": "$2,100 to $3,500",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Scheduling by text eats your evenings",
+        "Back-and-forth messages to find a time can take longer than the lesson itself, and mistakes lead to missed sessions."
+      ],
+      [
+        "Chasing payments is awkward",
+        "Asking families to pay after lessons feels uncomfortable, and unpaid sessions add up over a term."
+      ],
+      [
+        "A social profile is not enough",
+        "Parents searching for a tutor want to see your subjects, approach and prices on a proper site before they reach out."
+      ],
+      [
+        "Cancellations at the last minute",
+        "Without a clear policy and a deposit, late cancellations leave gaps in your week that you cannot fill."
+      ]
+    ],
+    "features": [
+      [
+        "Online booking calendar",
+        "Families see your open slots and book in a few taps, with confirmations sent to both sides."
+      ],
+      [
+        "Lesson packages",
+        "Sell single sessions or bundles of lessons, which rewards commitment and steadies your income."
+      ],
+      [
+        "Payment at booking",
+        "Families pay by card when they book, so you never chase invoices again."
+      ],
+      [
+        "Reminders",
+        "Automatic email or SMS reminders before each lesson reduce no-shows."
+      ],
+      [
+        "Subject and approach pages",
+        "Explain what you teach, who you help and how sessions work, in your own voice."
+      ],
+      [
+        "Cancellation rules",
+        "Set how late a family can cancel or move a lesson, and the system applies it for you."
+      ]
+    ],
+    "body": [
+      "Decide what you sell before you build. Many tutors do best with a short trial session plus two or three packages, for example a set of four or eight lessons at a small discount per lesson. Packages make your schedule more predictable and give students time to make progress. Write a clear cancellation policy, such as 24 hours notice, and show it on the booking page. When the rules are visible before payment, families accept them and you avoid uncomfortable conversations later.",
+      "Think about where and how you teach. If you work online, the booking confirmation can include your video link. If you travel to homes, you may want to limit bookings by area or add travel time between sessions so the calendar does not stack lessons too close together. Time zones matter if you teach students in other states or countries, so the calendar should show each family their own local time. Sort these details out early, because they shape how the booking flow works.",
+      "Parents choose tutors they trust. Share your qualifications, experience and teaching approach honestly, and add a friendly photo. If you teach children, explain how sessions are supervised and how parents are kept informed. Avoid making claims about grade improvements or test scores unless you can document them. Also avoid long sign-up forms. Ask for the student's name, grade level, subject and a parent contact, then collect anything else after the first lesson when you already have a relationship. Keep the first contact light and friendly."
+    ],
+    "projectNote": "Monty Tutor is a premium tutoring brand we built with packages, online booking and a calm, confidence-building design. This page describes how the same approach works for independent tutors.",
+    "steps": [
+      [
+        "Tell us how you teach",
+        "Subjects, packages, prices, hours and whether lessons are online or in person."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline before any work begins."
+      ],
+      [
+        "Design and connect booking",
+        "We build your pages, booking calendar and payments, and you test them with a friend."
+      ],
+      [
+        "Launch and share",
+        "We go live and give you a simple link to share with families and on social profiles."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a tutor booking website cost?",
+        "A business website starts at $1,199 for 5 pages. Booking and scheduling adds $900 and online payments add $650, so most tutor sites with booking cost between $2,100 and $3,500. The price is fixed before we start, and there are no monthly fees from us."
+      ],
+      [
+        "Can families pay for packages of lessons?",
+        "Yes. You can sell single lessons, bundles of sessions or a trial lesson. When a family buys a package, the system keeps track of how many sessions they have left and lets them book each one from your open times without contacting you first."
+      ],
+      [
+        "Will it work with Google Calendar?",
+        "Yes. We can sync bookings with your Google Calendar so personal events block out times automatically and new lessons appear on your phone. This prevents double bookings when you also have school, family or other work commitments during the week."
+      ],
+      [
+        "Can I teach students in other time zones?",
+        "Yes. The booking calendar shows each family your available times in their own local time zone, and confirmations and reminders use the right time too. This matters a lot if you teach online across states or countries, where mix-ups are common."
+      ],
+      [
+        "Can I change my prices and hours myself?",
+        "Yes. You get a simple dashboard to update prices, packages, available hours and time off. Changes go live right away. We show you how everything works before launch, and you can contact us if you ever get stuck later. Small changes never need a developer."
+      ]
+    ],
+    "keywords": [
+      "booking website for tutors",
+      "tutor website design",
+      "online tutoring booking system",
+      "tutor scheduling website",
+      "private tutor website with payments",
+      "tutoring package booking"
+    ]
+  },
+  {
+    "slug": "website-for-tutoring-centers",
+    "sol": "website-development",
+    "project": "monty-tutor",
+    "title": "Websites for Tutoring Centers: Booking and Enrolment",
+    "description": "A tutoring center website with programs, tutor profiles, assessment booking and online payments. Built to turn parent visits into sign-ups. From $1,199.",
+    "h1": "Websites for Tutoring Centers",
+    "lead": "Parents compare several centers before they call. A clear site with programs, prices and an easy way to book an assessment helps them choose you.",
+    "audience": "tutoring centers",
+    "priceFrom": 1199,
+    "typical": "$2,700 to $4,800",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Several tutors, one messy schedule",
+        "Coordinating rooms, tutors and students across a week in spreadsheets leads to double bookings and frustrated staff."
+      ],
+      [
+        "Parents cannot see what you offer",
+        "Programs, grade levels and pricing are often missing online, so parents call or move on."
+      ],
+      [
+        "Front desk overload",
+        "Staff spend hours on calls about availability, assessments and billing instead of helping families in the center."
+      ],
+      [
+        "Leads are hard to follow up",
+        "Enquiries arrive by phone, email and social media, and some are never answered."
+      ]
+    ],
+    "features": [
+      [
+        "Program pages by subject and grade",
+        "Each program explains who it is for, how sessions run and what it costs."
+      ],
+      [
+        "Free assessment booking",
+        "Parents book an assessment or trial session online, which is often the first step to enrolment."
+      ],
+      [
+        "Tutor profiles",
+        "Short profiles with subjects and experience help parents feel comfortable before the first visit."
+      ],
+      [
+        "Multi-tutor scheduling",
+        "Bookings respect each tutor's hours and room availability, so the center does not double book."
+      ],
+      [
+        "Online payments and packages",
+        "Families pay for packages or monthly plans online, which reduces end-of-month billing work."
+      ],
+      [
+        "Lead alerts",
+        "Every form and booking triggers an email or SMS alert so staff can follow up quickly."
+      ]
+    ],
+    "body": [
+      "Map your center's offer before the build. List each program by subject and grade level, the session length, group size and price. Decide how a new family starts. For many centers, it is a free or low-cost assessment that leads to a recommended plan. Make that first step the main call to action on every page. A parent who books an assessment is far more likely to enrol than one who only fills a general contact form, so the site should guide visitors toward it.",
+      "Plan the scheduling rules with your team. Who can be booked online, and who only through the front desk? Are sessions tied to rooms or seats? Do siblings book together? Rules like these decide whether online booking helps or causes chaos. Start with assessments and trial sessions online, then open regular sessions once staff trust the system. If you use a student management tool already, check whether it has an API, because connecting the two avoids typing data twice. Agree on these rules in one short meeting.",
+      "Be careful with what you promise. Parents respond to honest descriptions of how you teach, how you track progress and how you communicate with families. Avoid guaranteed grade increases unless you can document them. If tutors work with children, describe your background check and safety practices in general terms, and make sure they match what you actually do. Finally, keep the design calm and readable. Many parents visit the site late in the evening on a phone, often worried about their child."
+    ],
+    "projectNote": "Monty Tutor is a premium tutoring brand we built with packages, online booking and a calm, confidence-building design. A tutoring center site uses the same booking and package ideas, extended to several tutors and programs.",
+    "steps": [
+      [
+        "Map programs and scheduling",
+        "We list your programs, tutors, rooms and how families start with you."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline for the pages and modules needed."
+      ],
+      [
+        "Build and test with staff",
+        "Your front desk tests bookings and payments before families see them."
+      ],
+      [
+        "Launch and train",
+        "We go live, set up lead alerts and show staff how to manage the schedule."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can parents book with a specific tutor?",
+        "Yes. Parents can choose a tutor or let the center assign one. Each tutor has their own available hours, and the system only shows open slots. You can also hide some tutors from online booking and keep them for students placed by your staff."
+      ],
+      [
+        "How much does a tutoring center website cost?",
+        "Websites start at $1,199. Centers usually add booking and scheduling ($900), payments ($650) and lead alerts ($500), and may need extra pages for programs. Most projects cost between $2,700 and $4,800, with a fixed quote agreed before work begins. Extra pages are $100 each."
+      ],
+      [
+        "Can we offer monthly plans?",
+        "Yes. Subscriptions and billing ($1,200) lets families pay a monthly fee automatically for a set number of sessions. It handles renewals, failed card payments and cancellations, which removes a lot of manual billing work at the end of each month."
+      ],
+      [
+        "Can it connect to our current student system?",
+        "Often, yes. If your current tool offers an API or exports, we can connect it through our integrations module ($950) so new bookings and families flow in automatically. We check this during the quote so you know what is possible before you commit."
+      ],
+      [
+        "How long until we can launch?",
+        "Most tutoring center sites take 3 to 5 weeks. The timeline depends on the number of programs and tutors and how quickly we receive content and photos. We can launch the assessment booking first if you need it before a busy season."
+      ]
+    ],
+    "keywords": [
+      "tutoring center website",
+      "learning center website design",
+      "tutoring center booking system",
+      "after-school tutoring website",
+      "tutoring business website with scheduling",
+      "tutoring center enrollment website"
+    ]
+  },
+  {
+    "slug": "booking-website-for-test-prep-coaches",
+    "sol": "website-development",
+    "project": "monty-tutor",
+    "title": "Booking Websites for Test Prep Coaches, from $1,199",
+    "description": "A test prep coaching site for SAT, ACT and other exams: program pages, diagnostic booking, lesson packages and online payment. Fixed quote in 24 hours.",
+    "h1": "Booking Websites for Test Prep Coaches",
+    "lead": "Students preparing for an exam work to a deadline. Your site should help them pick a plan, book a diagnostic and start before test day gets too close.",
+    "audience": "test prep coaches",
+    "priceFrom": 1199,
+    "typical": "$2,700 to $4,500",
+    "weeks": "3 to 4 weeks",
+    "pains": [
+      [
+        "Demand comes in waves",
+        "Bookings spike before test dates and drop after. Without online booking, you lose students during the busiest weeks."
+      ],
+      [
+        "Plans are hard to explain",
+        "Families do not know whether they need four sessions or twenty. A confusing offer leads to long calls and slow decisions."
+      ],
+      [
+        "Materials scattered everywhere",
+        "Practice sets, notes and homework live in emails and shared drives, and students lose track of them."
+      ],
+      [
+        "Payments for big packages",
+        "Larger test prep packages are a real expense for families, and collecting them by bank transfer is slow."
+      ]
+    ],
+    "features": [
+      [
+        "Diagnostic session booking",
+        "Students book a first diagnostic online, so you can recommend a plan based on where they start."
+      ],
+      [
+        "Plans by test date",
+        "Show packages sized by how many weeks remain before the exam, which makes the choice easier."
+      ],
+      [
+        "Package and installment payments",
+        "Take full payment or split it into installments through subscriptions and billing."
+      ],
+      [
+        "Student resource area",
+        "Logged-in students find their homework, practice sets and session notes in one place."
+      ],
+      [
+        "Reminders before sessions and test dates",
+        "Automatic messages keep students on schedule as the exam approaches."
+      ],
+      [
+        "Exam-specific landing pages",
+        "Separate pages for each exam you coach help families find the right plan in search."
+      ]
+    ],
+    "body": [
+      "Build your offer around the calendar. Students usually start test prep with a specific test date in mind, so present plans by how much time is left: a longer plan for students starting months ahead and a shorter, more intense one for those starting late. A diagnostic session is a natural first step, because it lets you recommend the right plan instead of guessing. Make it easy to book and clearly priced, whether it is free or paid. Students who start early get the most out of it.",
+      "Use official test names carefully. Exam names such as SAT and ACT are trademarks owned by their organizations, so describe your services as preparation for those tests and avoid suggesting any endorsement. Link to the official test websites for registration and dates rather than copying their schedules, which change. Keep your own claims honest. Saying you have coached students for years is fine; quoting average score increases is risky unless you have documented data to back it up. Honest copy also reads better to parents.",
+      "Plan the student area early if you share materials. A simple logged-in page with homework, practice sets and session notes keeps everything in one place and saves you resending files. Keep it simple at first. A full course platform is rarely needed for one coach, and you can add more later. Avoid building separate tools for parents and students unless you need them; one family account with clear notifications is often enough, and it keeps costs down. Grow the site once you see real demand."
+    ],
+    "projectNote": "Monty Tutor is a premium tutoring brand we built with packages, online booking and a calm, confidence-building design. Test prep coaching uses the same package and booking model, organised around exam dates.",
+    "steps": [
+      [
+        "Outline your plans",
+        "We list the exams you coach, your packages, prices and how students start."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price for the site and modules before anything starts."
+      ],
+      [
+        "Build booking and payments",
+        "We set up diagnostics, packages and the student area, then you test them."
+      ],
+      [
+        "Launch before peak season",
+        "We aim to go live ahead of your busiest test dates."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can students pay in installments?",
+        "Yes. With subscriptions and billing ($1,200), larger packages can be split into weekly or monthly payments that charge automatically. You set the number of installments, and the system handles reminders and failed card payments, so you do not chase families for money."
+      ],
+      [
+        "Can I share homework and practice tests?",
+        "Yes. A logged-in student area (user accounts are a $500 module) gives each student a page with their materials and session notes. You upload files from your dashboard, and students get a notification when something new is added for them."
+      ],
+      [
+        "What does a test prep site cost?",
+        "Websites start at $1,199. Coaches typically add booking ($900), payments ($650) and user accounts for a student area ($500), which puts most projects between $2,700 and $4,500. We confirm a fixed price within 24 hours of hearing your plan. Larger programs may cost more."
+      ],
+      [
+        "Can I offer group classes too?",
+        "Yes. Group sessions can be listed with a seat limit, and students book and pay for a seat just like a private lesson. When a class is full, the booking closes automatically. You can run private and group options side by side on the same site."
+      ],
+      [
+        "Can I use exam names like SAT on my site?",
+        "You can describe your services as preparation for named exams, but those names are trademarks of their owners. Avoid using their logos or implying endorsement. We write page titles and copy that describe your services accurately without suggesting an official link."
+      ]
+    ],
+    "keywords": [
+      "test prep coach website",
+      "sat prep booking website",
+      "act tutoring website",
+      "test prep business website",
+      "exam coaching booking system",
+      "test prep packages online"
+    ]
+  },
+  {
+    "slug": "ecommerce-for-carpet-stores",
+    "sol": "ecommerce-development",
+    "project": "mega-carpets",
+    "title": "E-commerce for Carpet Stores: Catalog and Measure Booking",
+    "description": "An online store for carpet and flooring retailers: shoppable catalog, product ranges, sample requests and in-home measure booking. From $1,599.",
+    "h1": "E-commerce Websites for Carpet Stores",
+    "lead": "Most people do not buy carpet with one click. They browse ranges, order samples and book a measure. We build stores that support how flooring is really sold.",
+    "audience": "carpet and flooring stores",
+    "priceFrom": 1599,
+    "typical": "$2,900 to $4,800",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Flooring is priced per area",
+        "Standard shop templates price per item, which does not fit carpet sold by square meter or square foot with underlay and fitting."
+      ],
+      [
+        "Customers want to see and touch",
+        "Shoppers hesitate to buy flooring online without samples or a visit, so a plain cart rarely closes the sale."
+      ],
+      [
+        "Measure bookings by phone",
+        "In-home measure requests come in by phone and email, and staff juggle installer calendars by hand."
+      ],
+      [
+        "Large catalogs are hard to browse",
+        "Hundreds of colors, fibers and ranges overwhelm visitors when filters are poor."
+      ]
+    ],
+    "features": [
+      [
+        "Range and color catalog",
+        "Organise products by range, fiber, color and room, with filters that match how customers shop."
+      ],
+      [
+        "Area-based pricing",
+        "Show prices per square meter or foot, with a simple calculator for room sizes."
+      ],
+      [
+        "Sample requests",
+        "Customers order a few samples online, which keeps them engaged until they are ready to buy."
+      ],
+      [
+        "In-home measure booking",
+        "Customers pick a time for a measure visit based on your installers' availability."
+      ],
+      [
+        "Quote requests",
+        "For larger jobs, customers send room details and get a quote rather than buying directly."
+      ],
+      [
+        "Store and showroom info",
+        "Opening hours, location and directions for customers who want to visit in person."
+      ]
+    ],
+    "body": [
+      "Decide how much of the sale happens online. Some flooring stores sell rugs and accessories directly, but use the site for carpet mainly to generate measure bookings and showroom visits. Others sell remnants or click-and-collect items outright. Be honest about your model, because it shapes the checkout. A store that mainly books measures needs a strong booking flow and clear service areas; a store that ships products needs accurate shipping rates for heavy, bulky items, which can be expensive. Shipping full rolls is rarely worth it.",
+      "Product data is the biggest job. Each range needs photos that show color accurately, fiber type, pile, width, care notes and any warranty terms from the manufacturer. Ask your suppliers for their product files and images early, since they often have them ready. Write short, practical descriptions focused on where the carpet works best, such as bedrooms or high-traffic areas. Be careful with claims like stain-proof or pet-proof; use the manufacturer's exact wording and warranty terms to avoid disputes. Good data also helps search engines.",
+      "Avoid hiding prices completely. Many flooring sites show nothing and force a call, which loses shoppers comparing options at night. Show a from price per area, explain what affects the final cost such as underlay, removal of old flooring and stairs, and invite a measure for an exact quote. Also plan your service area clearly, with a list of suburbs or a postcode check, so you do not get bookings from places your installers cannot reach. Show that list on every booking page too."
+    ],
+    "projectNote": "Mega Carpets is a flooring retailer in Melbourne, Australia. We built its storefront with product ranges, in-home measure booking and a shoppable catalog. This page describes the same structure for other carpet and flooring stores.",
+    "steps": [
+      [
+        "Plan your catalog and sales model",
+        "We agree on ranges, pricing method and what customers can buy, sample or book."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price for the store, booking and any extras."
+      ],
+      [
+        "Build and load products",
+        "We set up the catalog, calculator and booking flow, and import your product data."
+      ],
+      [
+        "Launch and hand over",
+        "We go live and show your staff how to update ranges, prices and installer times."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can you price carpet per square meter or foot?",
+        "Yes. Products can be priced by area, and customers enter room sizes into a simple calculator to see an estimate. We can include underlay and fitting as options. For complex jobs such as stairs, the site invites a measure visit for an exact quote."
+      ],
+      [
+        "Can customers book an in-home measure online?",
+        "Yes. The booking and scheduling module ($900) lets customers pick a time slot based on your installers' availability and service area. Staff get an alert for each booking, and customers receive confirmations and reminders by email or SMS. You can block holidays easily."
+      ],
+      [
+        "How much does a carpet store website cost?",
+        "E-commerce stores start at $1,599 with 5 product categories. Flooring stores usually add booking ($900), extra categories ($60 each) and technical SEO ($350), which puts most projects between $2,900 and $4,800. The quote is fixed before work starts. There are no monthly fees from us."
+      ],
+      [
+        "Can customers order free samples?",
+        "Yes. Samples can be added to the cart at no charge or a small fee, with a limit per order. This is a common way to keep shoppers engaged. You see each sample request in your dashboard and can follow up when they are ready."
+      ],
+      [
+        "Can staff update products without a developer?",
+        "Yes. Your team can add ranges, change prices, upload photos and mark items as out of stock from the admin panel. We train your staff before launch, and the guide we leave behind covers common tasks such as adding a new range."
+      ]
+    ],
+    "keywords": [
+      "carpet store website",
+      "ecommerce for carpet stores",
+      "flooring store website design",
+      "carpet shop online store",
+      "flooring retailer ecommerce",
+      "in-home measure booking website",
+      "carpet catalog website"
+    ]
+  },
+  {
+    "slug": "website-for-flooring-installers",
+    "sol": "website-development",
+    "project": "mega-carpets",
+    "title": "Websites for Flooring Installers: Quotes and Bookings",
+    "description": "A website for flooring installers and contractors: service pages, project gallery, quote requests and measure booking. Fixed price from $1,199.",
+    "h1": "Websites for Flooring Installers and Contractors",
+    "lead": "Homeowners want to see your work, know where you operate and book a measure without phone tag. We build sites that do exactly that.",
+    "audience": "flooring installers and contractors",
+    "priceFrom": 1199,
+    "typical": "$2,100 to $3,400",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Word of mouth has limits",
+        "Referrals keep you busy some months, but without a site that ranks locally, new customers struggle to find you."
+      ],
+      [
+        "Quote requests lack details",
+        "Calls and messages arrive without room sizes or photos, so you drive out to jobs that are not a good fit."
+      ],
+      [
+        "No proof of quality",
+        "Homeowners want to see finished floors. A few photos on social media are hard to browse and easy to miss."
+      ],
+      [
+        "Booking measures by phone",
+        "You are on site most of the day, so calls go unanswered and leads go cold."
+      ]
+    ],
+    "features": [
+      [
+        "Service pages",
+        "Separate pages for carpet, vinyl, laminate, timber or tile installation, each explaining what is included."
+      ],
+      [
+        "Project gallery",
+        "Before and after photos organised by floor type and room, easy for you to add from your phone."
+      ],
+      [
+        "Smart quote form",
+        "Customers share room sizes, floor type and photos so you can price jobs faster."
+      ],
+      [
+        "Measure booking",
+        "Customers book a measure visit in your open slots, with reminders sent automatically."
+      ],
+      [
+        "Service area page",
+        "A clear list of suburbs or regions you cover, which also helps local search."
+      ],
+      [
+        "Click to call and message",
+        "Large buttons for calling or messaging, which most mobile visitors prefer."
+      ]
+    ],
+    "body": [
+      "Start with your service area and services. List the floor types you install, any you do not, and the suburbs or towns you cover. Local search engines match businesses to nearby searches, so a clear service area page plus a complete Google Business Profile matter more than fancy design. Write each service page with practical details: what preparation is needed, how long a typical room takes, whether you move furniture and how you handle old flooring removal and disposal. Short, honest pages work best here.",
+      "Make the quote form work for you. Ask for the rooms, rough sizes, the floor type they want and a few photos. This lets you filter out jobs that are too small or outside your area, and give faster estimates. Keep it short enough that people finish it on a phone. If you hold a contractor license where your state or region requires one, show the license number on the site. It builds trust and, in some places, advertising rules expect it.",
+      "Avoid generic stock photos. Homeowners can tell the difference, and real photos of your own jobs, even taken on a phone, build far more confidence. Ask past customers if you can share photos of their floors and, if they agree, collect short reviews through your Google profile rather than inventing quotes. Also avoid long paragraphs about your passion for flooring. Visitors want to know what you do, where you work, what it roughly costs and how to book. Keep every page short and direct."
+    ],
+    "projectNote": "Mega Carpets is a Melbourne flooring retailer whose storefront we built with product ranges, in-home measure booking and a shoppable catalog. Installers can use the same measure booking flow, without needing a full product catalog.",
+    "steps": [
+      [
+        "Share your services and area",
+        "We list what you install, where you work and how you like to quote."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before anything starts."
+      ],
+      [
+        "Build and add your photos",
+        "We design the pages, gallery and booking, using your real project photos."
+      ],
+      [
+        "Launch and set alerts",
+        "We go live and connect alerts so you see new leads on your phone right away."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a flooring installer website cost?",
+        "Websites start at $1,199 for 5 pages. Most installers add booking ($900), a few extra service pages ($100 each) and lead alerts ($500), which puts typical projects between $2,100 and $3,400. You get a fixed price before work begins. There are no monthly fees from us."
+      ],
+      [
+        "Can I add photos of new jobs myself?",
+        "Yes. You can upload photos to the gallery from your phone, choose the floor type and room, and they appear on the site right away. No technical skills are needed. We show you how during the handover, and it takes a minute per job."
+      ],
+      [
+        "Will customers be able to book a measure online?",
+        "Yes. Customers choose an open slot for a measure visit, and you get an alert by email or SMS. You control your available hours and can block days when you are on large jobs, so you never get booked when you cannot attend."
+      ],
+      [
+        "Will this help me show up in local search?",
+        "We build each page with clean titles and local details, and can add a technical SEO setup for $350. Local rankings also depend on your Google Business Profile, reviews and how long your site has been live, so we explain what you can do too."
+      ],
+      [
+        "Do I need to sell products online?",
+        "No. Most installers do not need a store. A website with service pages, a gallery, quote requests and booking is usually enough. If you later want to sell materials or accessories, we can add an online store as a separate step."
+      ]
+    ],
+    "keywords": [
+      "flooring installer website",
+      "flooring contractor website design",
+      "website for carpet installers",
+      "flooring company website",
+      "flooring quote request form",
+      "flooring business web design"
+    ]
+  },
+  {
+    "slug": "ecommerce-for-furniture-stores",
+    "sol": "ecommerce-development",
+    "project": "mega-carpets",
+    "title": "E-commerce for Furniture Stores: Catalog and Delivery",
+    "description": "An online store for furniture and home stores: room-based catalog, fabric options, delivery zones and showroom consultations. Fixed price from $1,599.",
+    "h1": "E-commerce Websites for Furniture and Home Stores",
+    "lead": "Furniture is a considered purchase. Shoppers compare sizes, fabrics and delivery dates before they buy. Your store should answer those questions on every product page.",
+    "audience": "furniture and home stores",
+    "priceFrom": 1599,
+    "typical": "$2,900 to $5,200",
+    "weeks": "3 to 6 weeks",
+    "pains": [
+      [
+        "Delivery costs are complex",
+        "Bulky items need delivery zones, carry-in options and sometimes assembly, which simple shipping settings cannot handle."
+      ],
+      [
+        "Too many product options",
+        "Sizes, fabrics and finishes multiply into hundreds of variants that are hard to manage and confusing to browse."
+      ],
+      [
+        "Online and showroom do not connect",
+        "Customers research online and buy in store, but staff cannot see what they looked at or saved."
+      ],
+      [
+        "Stock changes daily",
+        "Popular pieces sell out or have long lead times, and the website shows outdated availability."
+      ]
+    ],
+    "features": [
+      [
+        "Shop by room and style",
+        "Categories for living room, bedroom and dining, plus style filters, match how people furnish a home."
+      ],
+      [
+        "Variant options",
+        "Customers pick size, fabric and finish on one product page, with the price updating as they choose."
+      ],
+      [
+        "Delivery zones and options",
+        "Set delivery prices by area and offer extras like carry-in, assembly or removal of old furniture."
+      ],
+      [
+        "Showroom consultation booking",
+        "Customers book a visit or design consultation, which suits large or custom orders."
+      ],
+      [
+        "Inventory and lead times",
+        "Show what is in stock and expected lead times for made-to-order items."
+      ],
+      [
+        "Dimensions and care details",
+        "Clear measurements and care notes reduce returns from pieces that do not fit."
+      ]
+    ],
+    "body": [
+      "Get your product data in order first. For every piece, collect the exact dimensions, materials, available options, care instructions, weight and lead time. Shoppers measure their rooms and doorways, so accurate measurements reduce returns more than anything else. Ask your suppliers for product sheets and high-quality images, and photograph floor models yourself if needed. Decide early whether you show every possible variant or a curated set; a smaller, well-presented range is often easier to sell and manage. Good data makes every later step easier.",
+      "Plan delivery before you design. Furniture delivery depends on distance, floor level, access and whether assembly is included. List the areas you serve, what each costs and any items you only offer for pickup. Show expected delivery times honestly, including lead times for made-to-order pieces. Consumer law in most places gives buyers rights around delivery and returns, so write a clear policy and check it with someone who knows your local rules. Clear policies also cut down on support calls.",
+      "Avoid treating the site as separate from the showroom. Many customers browse online, then visit to sit on a sofa or feel fabric. Let them save items, book a consultation and see which store has the piece on display. Make it easy for staff to look up a product by name or code. Also avoid heavy pages full of large images that load slowly on phones; compressed modern image formats keep pages fast while still showing the detail buyers want."
+    ],
+    "projectNote": "Mega Carpets is a Melbourne flooring retailer whose storefront we built with product ranges, in-home measure booking and a shoppable catalog. Furniture stores share many of the same needs: large ranges, considered purchases and a link between online browsing and in-person visits.",
+    "steps": [
+      [
+        "Plan catalog and delivery",
+        "We agree on categories, variant rules, delivery zones and policies."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price for the store and any modules such as inventory."
+      ],
+      [
+        "Build and import products",
+        "We build the store, import your product data and test the checkout."
+      ],
+      [
+        "Launch and train staff",
+        "We go live and show your team how to manage stock, orders and bookings."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can customers choose fabrics and sizes on one page?",
+        "Yes. Each product can have options such as size, fabric and finish, with the price and photo updating as the customer chooses. You manage options from the admin panel, and you can mark specific combinations as unavailable or made-to-order with a longer lead time."
+      ],
+      [
+        "How do you handle delivery for bulky items?",
+        "We set up delivery zones by postcode or distance, with prices you control. Extras such as carry-in, assembly or removal of old furniture can be added at checkout. Items that are pickup only can be marked so they never show home delivery as an option."
+      ],
+      [
+        "How much does a furniture store website cost?",
+        "E-commerce stores start at $1,599 with 5 categories. Furniture stores often add extra categories ($60 each), inventory and orders ($1,450) and booking for consultations ($900). Most projects cost between $2,900 and $5,200, and the quote is fixed before we start."
+      ],
+      [
+        "Can the website show live stock levels?",
+        "Yes. The inventory and orders module tracks stock as orders come in, and can show in stock, low stock or lead time messages. If you use another stock system, we can often connect it through an integration so you do not update stock in two places."
+      ],
+      [
+        "Can customers book a showroom visit?",
+        "Yes. Customers can book a consultation or showroom visit at a time that suits them, and staff receive an alert. This works well for custom orders and large purchases, where many buyers prefer to see pieces in person before paying."
+      ]
+    ],
+    "keywords": [
+      "furniture store website",
+      "ecommerce for furniture stores",
+      "online furniture store development",
+      "home furnishings ecommerce",
+      "furniture website with delivery zones",
+      "furniture showroom booking"
+    ]
+  },
+  {
+    "slug": "website-for-daycare-centers",
+    "sol": "website-development",
+    "project": "flexible-learning",
+    "title": "Websites for Daycare Centers: Tours, Programs, Tuition",
+    "description": "A warm, family-first website for daycare and childcare centers: programs by age, tuition info and online tour booking. Fixed price from $1,199.",
+    "h1": "Websites for Daycare and Childcare Centers",
+    "lead": "Parents choosing childcare want to feel safe before they visit. A clear, warm website with programs, tuition and easy tour booking helps them take that first step.",
+    "audience": "daycare and childcare centers",
+    "priceFrom": 1199,
+    "typical": "$1,900 to $3,200",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Parents cannot find basic answers",
+        "Ages served, hours, tuition and openings are often missing, so parents call during your busiest times or give up."
+      ],
+      [
+        "Tour requests get lost",
+        "Tour enquiries come by phone, email and social messages, and some never get a reply."
+      ],
+      [
+        "The site does not reflect your center",
+        "An outdated or generic site makes a caring center look cold, which matters a great deal to anxious parents."
+      ],
+      [
+        "Waitlists in notebooks",
+        "Managing interest for future openings on paper makes it hard to contact families when a spot opens."
+      ]
+    ],
+    "features": [
+      [
+        "Programs by age group",
+        "Infant, toddler, preschool and school-age pages that explain daily routines and what children learn."
+      ],
+      [
+        "Online tour scheduling",
+        "Parents pick a tour time that suits your staff, with reminders sent automatically."
+      ],
+      [
+        "Tuition and enrolment info",
+        "Clear tuition ranges, what is included and the steps to enrol, so parents arrive ready."
+      ],
+      [
+        "Waitlist form",
+        "Families join a waitlist by age group and start date, giving you an organised list to contact."
+      ],
+      [
+        "Licensing and safety section",
+        "Show your state license details, staff training approach and safety practices in plain words."
+      ],
+      [
+        "Photo gallery",
+        "Real photos of classrooms and outdoor areas, taken with care for children's privacy."
+      ]
+    ],
+    "body": [
+      "Begin with the questions parents ask on every tour call. Which ages do you take, what are your hours, what does tuition cost, is food included, what is the daily routine and when is there an opening? Answer each one on the site in simple language. Parents often compare several centers in one evening, and the center with clear answers usually gets the tour booking. If tuition varies by age or schedule, show ranges and explain what changes the price rather than hiding it.",
+      "Childcare centers in the United States are licensed by the state, and rules cover things like ratios, staff training and inspections. Show your license information clearly, and link to your state's childcare lookup site if it has one, so parents can verify it themselves. Describe your safety practices, such as check-in procedures and staff background checks, in general terms that match what you really do. Never overstate qualifications or accreditation. Parents may ask during tours, and any mismatch damages trust quickly and is hard to repair.",
+      "Take care with photos of children. Get written permission from parents before using any image where a child can be recognized, and avoid showing names, faces in close-up or anything that reveals a child's identity or schedule. Photos of empty classrooms, art on the walls, outdoor play areas and staff work well. Also avoid long, crowded pages. Busy parents read on phones, so use short sections, large buttons and one clear action on each page: book a tour. Everything else can wait for the visit."
+    ],
+    "projectNote": "Flexible Learning is a childcare center in Texas. We built its warm, family-first website with programs, tuition information and tour scheduling. This page applies the same approach to other daycare centers.",
+    "steps": [
+      [
+        "Gather programs and policies",
+        "We collect your age groups, hours, tuition, licensing details and photos."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before anything begins."
+      ],
+      [
+        "Design and build",
+        "We create the pages, tour booking and waitlist, with previews along the way."
+      ],
+      [
+        "Launch and train staff",
+        "We go live and show your director how to update openings and tour times."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a daycare website cost?",
+        "Business websites start at $1,199 for 5 pages. Most daycare centers add tour booking ($900) and sometimes extra program pages ($100 each), which puts a typical project between $1,900 and $3,200. The price is fixed in writing before we start, with no surprises later."
+      ],
+      [
+        "Can parents book a tour online?",
+        "Yes. Parents choose an open time slot for a tour, and your director gets an alert. Confirmations and reminders go out automatically by email or SMS, which reduces no-shows. You decide which days and times are available and can block busy periods."
+      ],
+      [
+        "Should we show tuition on the website?",
+        "We recommend showing at least a range by age group and schedule. Parents compare costs early, and centers that hide prices often lose families before the first call. If you prefer not to show exact numbers, we can show starting prices and explain what is included."
+      ],
+      [
+        "How do you handle photos of children?",
+        "We only use photos you have parent permission to share, and we recommend images that do not identify children, such as classrooms, activities from behind or children's artwork. We never add names or captions that identify a child. Your policy always comes first."
+      ],
+      [
+        "Can we manage a waitlist through the site?",
+        "Yes. Families fill a short waitlist form by age group and desired start date, and entries are stored in a simple list you can sort and export. When a spot opens, you can see who has been waiting longest for that age group."
+      ]
+    ],
+    "keywords": [
+      "daycare website design",
+      "childcare center website",
+      "preschool and daycare website",
+      "daycare tour booking",
+      "childcare website with tuition",
+      "daycare marketing website"
+    ]
+  },
+  {
+    "slug": "website-for-after-school-programs",
+    "sol": "website-development",
+    "project": "flexible-learning",
+    "title": "Websites for After-School Programs and Summer Camps",
+    "description": "A website for after-school programs and summer camps: session schedules, online registration, permission forms and payments. Fixed price from $1,199.",
+    "h1": "Websites for After-School Programs and Camps",
+    "lead": "Families sign up for programs in short, busy windows. A clear site with sessions, prices and online registration means fewer phone calls and fuller groups.",
+    "audience": "after-school programs and summer camps",
+    "priceFrom": 1199,
+    "typical": "$2,400 to $3,800",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Registration day chaos",
+        "When sign-ups open, paper forms and emails pile up, and staff spend nights entering details into spreadsheets."
+      ],
+      [
+        "Forms and permissions on paper",
+        "Medical details, pickup permissions and photo consent arrive on paper, get lost and are hard to check quickly."
+      ],
+      [
+        "Payments arrive late",
+        "Collecting fees by cash or check slows everything down and leaves balances unpaid when sessions begin."
+      ],
+      [
+        "Session details change",
+        "Dates, times and locations shift, and families keep calling to confirm what is current."
+      ]
+    ],
+    "features": [
+      [
+        "Session schedule",
+        "Each program or camp week shows dates, ages, times, location and seats left."
+      ],
+      [
+        "Online registration",
+        "Families register children online with the details you require, saving hours of data entry."
+      ],
+      [
+        "Digital forms",
+        "Emergency contacts, allergies, authorized pickup and photo consent collected online and stored securely."
+      ],
+      [
+        "Online payments",
+        "Families pay fees or deposits at registration, with sibling or early-bird options if you offer them."
+      ],
+      [
+        "Capacity limits",
+        "Registration closes automatically when a session is full, with an optional waitlist."
+      ],
+      [
+        "Family alerts",
+        "Email or SMS updates for schedule changes, reminders and closures."
+      ]
+    ],
+    "body": [
+      "Plan your registration data carefully. Write down exactly what you need for each child: age or grade, emergency contacts, allergies and medications, who may pick them up and any consent forms. Collect only what you truly use, and decide who on your team can see sensitive details like medical notes. Children's information deserves strong protection, so it should sit behind staff logins, never in shared spreadsheets sent by email. Ask your insurer or licensing agency what records you must keep for each child.",
+      "Think about the busiest moment of your year, which is usually the day registration opens. The site must handle many families at once and fill sessions fairly. Seat limits that close sessions automatically prevent overbooking, and a waitlist keeps interest organised. Decide in advance how you handle siblings, early-bird pricing and refunds. Write a clear refund and cancellation policy and show it before payment. If you are licensed as a childcare provider, your state may have rules that affect ratios and capacity.",
+      "Avoid making families register the same child again every term. Returning families should be able to log in and confirm details rather than typing everything again. Keep the design friendly but practical: parents want dates, prices and a register button, not long welcome speeches. Show real photos of activities where you have consent, and use them sparingly. Finally, test the full registration flow on a phone before launch, since many parents sign up during lunch breaks. Fix anything that feels slow on a small screen."
+    ],
+    "projectNote": "Flexible Learning is a childcare center in Texas. We built its family-first website with programs, tuition details and tour scheduling. After-school programs and camps need the same family-friendly clarity, with registration and payments added.",
+    "steps": [
+      [
+        "List programs and required data",
+        "We confirm your sessions, prices, forms and who can see each record."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price for the site and modules you need."
+      ],
+      [
+        "Build and test registration",
+        "We build the schedule, forms and payments, and you run a test registration."
+      ],
+      [
+        "Launch before sign-ups open",
+        "We go live ahead of your registration window and watch it closely on opening day."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can parents fill permission and medical forms online?",
+        "Yes. Registration can include emergency contacts, allergies, authorized pickup people and consent checkboxes. The data is stored behind staff logins with roles, so only the right people see medical details. You can print or export a list for each session when needed."
+      ],
+      [
+        "What does an after-school program website cost?",
+        "Websites start at $1,199. Programs usually add online payments ($650), user accounts for returning families ($500) and alerts ($500), which puts most projects between $2,400 and $3,800. The quote is fixed in writing before we begin any work. There are no monthly fees from us."
+      ],
+      [
+        "Can sessions close when they are full?",
+        "Yes. Each session has a seat limit, and registration closes automatically when it fills. You can turn on a waitlist so families are added in order, and you get an alert when someone cancels so the next family can be offered the place."
+      ],
+      [
+        "Can we offer sibling discounts?",
+        "Yes. Discounts for siblings, early registration or multiple weeks can be applied automatically at checkout based on rules you set. You can change the rules each season from your dashboard without needing a developer to update anything for you. Totals always show before payment."
+      ],
+      [
+        "Will it handle many sign-ups at once?",
+        "Yes. We build and host the site to handle the rush when registration opens. Before launch, we test the flow with many sign-ups at the same time, and we keep an eye on the site during your first opening day so we can act quickly if needed."
+      ]
+    ],
+    "keywords": [
+      "after-school program website",
+      "summer camp registration website",
+      "camp website with online registration",
+      "youth program website design",
+      "after-school registration and payments",
+      "kids program sign-up website"
+    ]
+  },
+  {
+    "slug": "website-for-mortgage-brokers",
+    "sol": "website-development",
+    "project": "greg-deskin",
+    "title": "Websites for Mortgage Brokers: Leads and Pre-Approval",
+    "description": "A lead-focused website for mortgage brokers and loan officers: pre-approval forms, loan guides and compliance-ready licensing details. From $1,199.",
+    "h1": "Lead-Focused Websites for Mortgage Brokers",
+    "lead": "Borrowers want to know if they can qualify and who they are dealing with. A clear site with loan guides, a short pre-approval form and visible licensing details helps them start with you.",
+    "audience": "mortgage brokers and loan officers",
+    "priceFrom": 1199,
+    "typical": "$2,000 to $3,600",
+    "weeks": "2 to 4 weeks",
+    "pains": [
+      [
+        "Leads come from portals you do not control",
+        "Paying for shared leads gets expensive, and the same borrower is contacted by five other brokers."
+      ],
+      [
+        "Licensing details are missing or wrong",
+        "Advertising rules for mortgage businesses expect certain disclosures, and an outdated footer can create problems."
+      ],
+      [
+        "Forms ask too much too soon",
+        "Long applications on the first visit scare borrowers away before you have a conversation."
+      ],
+      [
+        "Slow follow-up",
+        "A lead that waits hours for a reply often goes to the lender who called first."
+      ]
+    ],
+    "features": [
+      [
+        "Short pre-approval form",
+        "A step-by-step form that asks a few easy questions first, then collects contact details."
+      ],
+      [
+        "Loan program guides",
+        "Plain-English pages on loan types you offer, such as first-time buyer or refinance options."
+      ],
+      [
+        "Licensing and disclosure footer",
+        "Your license numbers and required notices placed consistently across the site."
+      ],
+      [
+        "Instant lead alerts",
+        "Email or SMS alerts the moment a form is submitted, so you call back fast."
+      ],
+      [
+        "Consent wording for calls and texts",
+        "Clear consent checkboxes so you can follow up by phone and text appropriately."
+      ],
+      [
+        "Calculators",
+        "Simple payment and affordability calculators that keep visitors on your site."
+      ]
+    ],
+    "body": [
+      "Mortgage advertising is regulated, so plan disclosures before design. In the United States, loan originators and companies must generally show their NMLS identifier, and state regulators have their own rules on license display and advertising wording. Equal housing language and logos are common. Rules on advertising rates and terms can be strict, so many brokers avoid showing specific rates unless their compliance team reviews them. Have your compliance contact review the copy before launch. We build the site so those details are easy to update.",
+      "Design the form for a nervous borrower. Many people worry about their credit or whether they earn enough. Start with simple questions such as purchase or refinance, price range and timeline, then ask for contact details at the end. Explain what happens next and how quickly you will call. If you plan to follow up by text or automated calls, the TCPA and similar rules require proper consent, so include clear consent wording next to the submit button. Then call back within minutes.",
+      "Avoid building a site that only says you offer great rates. Borrowers search for answers to questions like how much they need for a down payment or what a pre-approval involves. Short, accurate guides on these topics build trust and bring search traffic over time. Keep them general and avoid promising approval. Also avoid collecting sensitive data like Social Security numbers through a simple web form. Send borrowers to your secure loan application system when they are ready. Your loan system is built for that."
+    ],
+    "projectNote": "Greg Deskin is a mortgage and real estate professional in California. We built his lead-focused mortgage broker site with pre-approval flows, loan guides and compliance-ready licensing details. This page describes the same approach for other brokers.",
+    "steps": [
+      [
+        "Collect licensing and programs",
+        "We gather your license details, loan programs and preferred follow-up process."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before work begins."
+      ],
+      [
+        "Build and compliance review",
+        "We build the site, and your compliance contact reviews copy and disclosures."
+      ],
+      [
+        "Launch and connect alerts",
+        "We go live and route every new lead to your phone and inbox."
+      ]
+    ],
+    "faqs": [
+      [
+        "What licensing details should appear on the site?",
+        "Most US mortgage businesses show their NMLS identifier and state license details, often with equal housing language. Exact requirements depend on your state and company, so we follow the list your compliance contact or regulator provides and place it consistently on every page."
+      ],
+      [
+        "How much does a mortgage broker website cost?",
+        "Websites start at $1,199 for 5 pages. Brokers often add lead alerts ($500), technical SEO ($350) and extra loan guide pages ($100 each), which puts most projects between $2,000 and $3,600. The quote is fixed in writing before any work starts."
+      ],
+      [
+        "Can the form connect to my CRM?",
+        "Yes, in most cases. If your CRM or loan origination system accepts leads through an API or email parsing, we can send form data straight into it. Third-party integrations are a $950 module. We check your system during the quote so you know what is possible."
+      ],
+      [
+        "Should I show interest rates on my website?",
+        "Rate advertising is tightly regulated and rates change daily, so many brokers choose not to publish them. If you do, your compliance team should approve the wording and required disclosures. We can build a rate section that is easy to update or remove at any time."
+      ],
+      [
+        "Do you collect full loan applications?",
+        "We recommend keeping the website form short and sending borrowers to your secure application system for the full application. Web forms should not collect Social Security numbers or bank details. This keeps sensitive data where it belongs and reduces your risk."
+      ]
+    ],
+    "keywords": [
+      "mortgage broker website",
+      "loan officer website design",
+      "mortgage lead generation website",
+      "mortgage pre-approval form",
+      "nmls compliant website",
+      "mortgage company web design"
+    ]
+  },
+  {
+    "slug": "website-for-real-estate-agents",
+    "sol": "website-development",
+    "project": "greg-deskin",
+    "title": "Websites for Real Estate Agents: Leads and Listings",
+    "description": "A real estate agent website with listings, area guides, home valuation requests and lead alerts. Built for local search and fast follow-up. From $1,199.",
+    "h1": "Websites for Real Estate Agents",
+    "lead": "Your brokerage profile looks like everyone else's. A site of your own, with local guides, listings and clear ways to contact you, builds a pipeline you control.",
+    "audience": "real estate agents",
+    "priceFrom": 1199,
+    "typical": "$2,500 to $4,200",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Your brand lives on someone else's site",
+        "Portal and brokerage profiles put competing agents beside you and keep the visitor data."
+      ],
+      [
+        "Leads arrive without context",
+        "A name and email with no idea whether they are buying, selling or just browsing makes follow-up harder."
+      ],
+      [
+        "Listings are out of date",
+        "Manually adding listings means sold homes stay up and new ones appear late."
+      ],
+      [
+        "No local authority",
+        "Without content about your neighborhoods, you have little to rank for and little to share with past clients."
+      ]
+    ],
+    "features": [
+      [
+        "Listings display",
+        "Show your listings, or connect to an IDX feed where your MLS allows it, so data stays current."
+      ],
+      [
+        "Neighborhood guides",
+        "Pages about the areas you serve, with schools, amenities and market notes in your words."
+      ],
+      [
+        "Home valuation request",
+        "Sellers request a valuation, which gives you a qualified listing lead to follow up."
+      ],
+      [
+        "Buyer and seller paths",
+        "Separate pages and forms for buyers and sellers so leads arrive already sorted."
+      ],
+      [
+        "Lead alerts and routing",
+        "Instant email or SMS alerts, with optional routing to team members."
+      ],
+      [
+        "Brokerage and license details",
+        "Your license and brokerage information placed as your state and brokerage require."
+      ]
+    ],
+    "body": [
+      "Check your brokerage and MLS rules first. Many brokerages require their name and contact details on agent sites, and state real estate regulators have rules on how agents advertise, including license numbers and team names. If you want live listings, your MLS controls IDX access and display rules, and you usually need an approved IDX vendor. Ask your broker for their advertising guidelines and your MLS for IDX options. These answers decide what we build and which integration is needed.",
+      "Focus on the places you know best. Neighborhood guides written from experience, covering streets, parks, schools and what buyers ask about, set you apart from portals. Keep them factual and follow fair housing rules: describe the property and the area's features, and avoid language that suggests who should or should not live somewhere. Update them a few times a year. Good local content gives past clients something to share and gives search engines a reason to show your pages. Share them in your newsletter too.",
+      "Avoid a site that collects leads but does not help you act on them. Every form should tell you whether the person wants to buy, sell or both, plus their timeline. Route those leads to your phone instantly, and to a CRM if you use one. Also avoid automated valuation numbers that look precise but are not. A request form that leads to your own analysis is more honest and usually starts a better conversation with a seller. Sellers notice the difference."
+    ],
+    "projectNote": "Greg Deskin is a mortgage and real estate professional in California. We built his lead-focused site with pre-approval flows, loan guides and compliance-ready licensing details. Agent sites use the same lead-first structure, with listings and area guides added.",
+    "steps": [
+      [
+        "Confirm brokerage and MLS rules",
+        "We review your brokerage guidelines and IDX options before planning pages."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline, including any listing integration."
+      ],
+      [
+        "Build pages and lead flows",
+        "We build guides, listings and forms, then test lead alerts with you."
+      ],
+      [
+        "Launch and add content",
+        "We go live and show you how to add new guides and update listings."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can my site show MLS listings automatically?",
+        "Usually, yes. Most MLSs allow listings on agent sites through an approved IDX provider. We connect that feed using our integrations module ($950) and style it to match your site. Your MLS sets the display rules, so we confirm them before building anything."
+      ],
+      [
+        "How much does a real estate agent website cost?",
+        "Websites start at $1,199 for 5 pages. Agents commonly add an IDX integration ($950), technical SEO ($350) and extra neighborhood pages ($100 each), which puts most projects between $2,500 and $4,200. The quote is fixed in writing before work begins."
+      ],
+      [
+        "Can I write my own neighborhood guides?",
+        "Yes. You get a simple editor to add and update guides, photos and market notes whenever you like. We can set up the first few pages with you so you have a template. Regular updates help the pages stay useful for visitors and search."
+      ],
+      [
+        "Will leads go to my CRM?",
+        "If your CRM accepts leads by API or email, we can send each form straight into it with the lead type and timeline. This means you can start follow-up campaigns right away without copying details by hand from your email inbox."
+      ],
+      [
+        "Is the site compliant with fair housing rules?",
+        "We write and review copy to avoid language that could break fair housing rules, and we include the equal housing notices your brokerage requires. You and your broker remain responsible for final approval, and we update anything they ask us to change."
+      ]
+    ],
+    "keywords": [
+      "real estate agent website",
+      "realtor website design",
+      "real estate website with idx",
+      "home valuation lead form",
+      "real estate lead generation website",
+      "agent website with neighborhood guides"
+    ]
+  },
+  {
+    "slug": "escrow-platform-for-online-marketplaces",
+    "sol": "saas-development",
+    "project": "midpoint",
+    "title": "Escrow Platform Development for Online Marketplaces",
+    "description": "Build an escrow platform that holds payment until buyers confirm delivery: disputes, payouts, admin tools. SaaS builds from $6,399, fixed quote in 24h.",
+    "h1": "Escrow Platform Development for Online Marketplaces",
+    "lead": "Buyers and sellers who do not know each other need a safe middle step. An escrow platform holds the money until the buyer confirms delivery, then releases it to the seller.",
+    "audience": "marketplace and fintech founders",
+    "priceFrom": 6399,
+    "typical": "$9,200 to $12,500",
+    "weeks": "8 to 12 weeks",
+    "pains": [
+      [
+        "Trust blocks the sale",
+        "Buyers fear paying for goods that never arrive, and sellers fear shipping before they are paid. Many deals never happen."
+      ],
+      [
+        "Disputes handled in chat",
+        "Without a clear process, disagreements become long message threads with no record and no fair outcome."
+      ],
+      [
+        "Payment rules are complex",
+        "Holding funds, releasing them, refunds and fees create many edge cases that simple checkout tools do not cover."
+      ],
+      [
+        "Regulatory uncertainty",
+        "Holding other people's money is regulated in most countries, and getting it wrong can stop a business."
+      ]
+    ],
+    "features": [
+      [
+        "Transaction workflow",
+        "Clear stages from agreement to payment, delivery, confirmation and release, visible to both sides."
+      ],
+      [
+        "Held funds through a licensed partner",
+        "Payments are collected and held through a regulated payment provider rather than your own bank account."
+      ],
+      [
+        "Dispute center",
+        "Buyers raise a dispute with evidence, and your team resolves it with a full record of the deal."
+      ],
+      [
+        "Buyer and seller accounts",
+        "Verified profiles with transaction history, which builds trust over time."
+      ],
+      [
+        "Admin dashboard",
+        "Staff review transactions, disputes, payouts and fees in one place."
+      ],
+      [
+        "Alerts at every stage",
+        "Email, SMS or WhatsApp updates when payment is received, goods ship or funds are released."
+      ]
+    ],
+    "body": [
+      "Talk to a lawyer and a payment provider before writing code. In most countries, holding funds on behalf of others falls under payment, money transmission or escrow regulation, and the rules differ by country and sometimes by state. Many startups work with a licensed payment partner that supports held or delayed payouts, so the regulated part is handled by them. Your platform then manages the agreement, the workflow and the records. Knowing which model you will use changes the build, so settle this first.",
+      "Map every path a transaction can take, not just the happy one. What happens if the seller never ships, the buyer never confirms, the item arrives damaged or the parties agree to a partial refund? Set time limits for each stage and decide what happens automatically when time runs out. Write your fee rules clearly, including who pays and when. These rules become your terms of service, and they also become the logic in the software, so both must match exactly.",
+      "Avoid launching with too many payment methods and countries. Start with one market, one currency and the payment methods most of your users already use. Identity checks, often called KYC, may be required by your payment partner, so plan the sign-up flow around them. Keep an audit log of every action on a transaction, because disputes and regulators both rely on records. Finally, design for mobile first if your users trade through social media, since that is where most deals begin."
+    ],
+    "projectNote": "Midpoint is a secure escrow platform we built for the Nigerian market. It holds payment until buyers confirm delivery, making social-commerce deals safe. This page explains how we approach similar escrow platforms for other marketplaces.",
+    "steps": [
+      [
+        "Define the model and partners",
+        "We confirm your market, payment partner and transaction rules before design."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline for the platform and modules."
+      ],
+      [
+        "Build the workflow",
+        "We build accounts, transaction stages, disputes and admin tools in weekly releases."
+      ],
+      [
+        "Test and launch",
+        "We run end-to-end tests with real payment sandbox flows, then launch in your first market."
+      ]
+    ],
+    "faqs": [
+      [
+        "Do I need a license to run an escrow platform?",
+        "Often, yes, or you need to work with a licensed partner. Rules depend on the country and the way funds are held. Many founders use a regulated payment provider that supports held payouts. Please get legal advice for your market; we build the platform around the model you choose."
+      ],
+      [
+        "How much does an escrow platform cost?",
+        "Our SaaS builds start at $6,399 for 10 screens. Escrow platforms usually add payments ($650), roles and permissions ($700), an admin dashboard ($950) and alerts ($500), which puts most projects between $9,200 and $12,500. The quote is fixed before we begin."
+      ],
+      [
+        "How are disputes handled?",
+        "Either party can open a dispute within a set time, upload photos or messages as evidence and describe the problem. Funds stay held while your team reviews the case in the admin dashboard. The decision, whether release, refund or partial refund, is recorded and both parties are notified."
+      ],
+      [
+        "Can it work with social media sellers?",
+        "Yes. Sellers can create a transaction and share a link with a buyer in any chat app or social platform. The buyer pays through the link, and both follow the deal from their phone. This was the core idea behind Midpoint, built for social commerce."
+      ],
+      [
+        "Do we own the code?",
+        "Yes. You own all code and data. Payment processing fees go to your payment provider, and hosting is billed by your cloud provider. We do not take a cut of transactions, and you are free to bring in another development team at any time."
+      ]
+    ],
+    "keywords": [
+      "escrow platform development",
+      "build escrow website",
+      "marketplace escrow software",
+      "escrow payment system",
+      "online escrow app development",
+      "fintech escrow platform"
+    ]
+  },
+  {
+    "slug": "payment-protection-app-for-social-sellers",
+    "sol": "web-application-development",
+    "project": "midpoint",
+    "title": "Payment Protection Apps for Social Commerce Sellers",
+    "description": "A web app that protects social commerce deals: shareable payment links, held funds until delivery, and order tracking. Web apps from $3,999, fixed price.",
+    "h1": "Payment Protection Apps for Social Commerce",
+    "lead": "Much social selling happens in chats, where trust is fragile. A simple app with protected payment links lets buyers pay with confidence and sellers get paid once they deliver.",
+    "audience": "social commerce businesses and seller communities",
+    "priceFrom": 3999,
+    "typical": "$6,600 to $9,000",
+    "weeks": "6 to 9 weeks",
+    "pains": [
+      [
+        "Buyers fear scams",
+        "Shoppers on social platforms hesitate to send money to a stranger, so many conversations never turn into sales."
+      ],
+      [
+        "Sellers lose to fake buyers",
+        "Sellers ship goods and then face chargebacks or claims that nothing arrived, with no proof."
+      ],
+      [
+        "Orders scattered across chats",
+        "Order details live in DMs, screenshots and voice notes, so it is hard to track what was agreed."
+      ],
+      [
+        "No shared record",
+        "When something goes wrong, neither side has a clear record of price, delivery date and condition."
+      ]
+    ],
+    "features": [
+      [
+        "Shareable payment links",
+        "Sellers create an order with price and terms, then share one link in any chat."
+      ],
+      [
+        "Protected payments",
+        "Funds are held through a regulated payment partner until the buyer confirms delivery or the time limit passes."
+      ],
+      [
+        "Order timeline",
+        "Both sides see each step: paid, shipped, delivered and released, with dates."
+      ],
+      [
+        "Delivery confirmation",
+        "Buyers confirm receipt in one tap, or raise an issue with photos."
+      ],
+      [
+        "Seller profiles",
+        "Completed orders build a visible track record that helps new buyers trust a seller."
+      ],
+      [
+        "Mobile-first design",
+        "Built for phones, because that is where social deals are made."
+      ]
+    ],
+    "body": [
+      "Start small and specific. Pick one seller community, such as fashion resellers or phone traders, and design around how they already sell. Watch how a deal happens in their chats: how price is agreed, how delivery works and where things go wrong. The app should mirror that flow with fewer risks, not force a new way of selling. A narrow first version that one community loves is easier to grow than a broad tool nobody adopts. Talk to ten sellers before you plan any screens.",
+      "Get payment and legal questions answered early. Holding funds for others is regulated in many countries, so most teams use a licensed payment partner that supports delayed payouts or split payments. Check which local payment methods your users prefer, such as cards, bank transfers or mobile money, and whether your partner supports them. Write clear terms that cover delivery deadlines, disputes and fees. Make sure the terms and the app logic say the same thing. A short legal review now costs far less than a rebuild.",
+      "Avoid heavy onboarding. Social sellers will not fill long forms before their first sale. Let them create an order with a phone number or email and complete identity checks only when your payment partner requires it, such as before the first payout. Keep the buyer side even lighter: open link, review order, pay. Also avoid hiding fees. Show the protection fee clearly before payment, because surprise charges destroy the trust the app is meant to build. Simple and honest beats clever every time."
+    ],
+    "projectNote": "Midpoint is an escrow platform we built for Nigeria that holds payment until buyers confirm delivery, making social-commerce deals safe. A payment protection app for social sellers applies the same idea in a lighter web app.",
+    "steps": [
+      [
+        "Study your sellers",
+        "We look at how your target community sells today and agree on the core flow."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline for the first version."
+      ],
+      [
+        "Build the core loop",
+        "We build order links, payments, delivery confirmation and seller profiles."
+      ],
+      [
+        "Pilot with real sellers",
+        "A small group of sellers tests the app before a wider launch."
+      ]
+    ],
+    "faqs": [
+      [
+        "How is this different from a regular payment link?",
+        "A regular payment link sends money to the seller right away. A protected link holds the funds through your payment partner until the buyer confirms delivery or a time limit passes. Both sides see the same order record, which helps settle disagreements fairly."
+      ],
+      [
+        "What does a payment protection app cost?",
+        "Web applications start at $3,999 for 8 screens. Adding payments ($650), user accounts ($500), an admin dashboard ($950) and alerts ($500) brings most first versions to between $6,600 and $9,000. The quote is fixed, and you approve it before we start."
+      ],
+      [
+        "Can we add a mobile app later?",
+        "Yes. We build the first version as a mobile-friendly web app so sellers can use it from any phone right away. When you are ready, a native iOS and Android app can be added for $4,800, using the same backend and data you already have."
+      ],
+      [
+        "Which payment methods can we support?",
+        "That depends on your payment partner and market. Cards are widely supported, and many providers also offer bank transfers or mobile money in specific countries. We integrate the methods your partner supports and your users prefer, and we check this during the quote."
+      ],
+      [
+        "Who handles disputes?",
+        "Your team does, using an admin dashboard that shows the full order history, messages and evidence from both sides. You set the rules, such as how long a buyer has to raise an issue. The system holds funds until a decision is made and records it."
+      ]
+    ],
+    "keywords": [
+      "social commerce payment protection",
+      "escrow app for social sellers",
+      "safe payment links",
+      "buyer protection app development",
+      "instagram seller payment app",
+      "whatsapp commerce escrow"
+    ]
+  },
+  {
+    "slug": "ecommerce-for-fashion-boutiques",
+    "sol": "ecommerce-development",
+    "project": "keshoriya",
+    "title": "E-commerce for Fashion Boutiques: Stores from $1,599",
+    "description": "An online store for fashion boutiques: editorial product pages, size guides, easy checkout and simple stock updates. Fixed-price builds from $1,599.",
+    "h1": "Online Stores for Fashion Boutiques",
+    "lead": "A boutique sells a look, not just a garment. Your store should feel like your shop floor, with product pages that show fit and style and a checkout that takes a minute.",
+    "audience": "fashion boutiques",
+    "priceFrom": 1599,
+    "typical": "$2,200 to $4,200",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Templates look like everyone else",
+        "Popular themes make small boutiques look identical to big chains, and your style gets lost."
+      ],
+      [
+        "Returns from poor fit",
+        "Shoppers who cannot judge size or fabric buy two sizes and send one back, which eats into margins."
+      ],
+      [
+        "Small runs, fast changes",
+        "Limited pieces sell out quickly, and keeping online stock in line with the shop floor is a daily chore."
+      ],
+      [
+        "Long checkouts lose sales",
+        "Forced account creation and extra steps cause shoppers to abandon carts on mobile."
+      ]
+    ],
+    "features": [
+      [
+        "Editorial product pages",
+        "Large photos, styling notes and outfit suggestions that sell the look the way your staff would in store."
+      ],
+      [
+        "Size guides and fit notes",
+        "Measurements per garment and notes on how it fits help shoppers choose the right size first time."
+      ],
+      [
+        "Quick checkout",
+        "Guest checkout and common payment options so a phone shopper can buy in a few taps."
+      ],
+      [
+        "Shared stock",
+        "One stock count for shop and online, updated when a sale happens in either place."
+      ],
+      [
+        "Collections and lookbooks",
+        "Group pieces by season, occasion or drop, so new arrivals get attention."
+      ],
+      [
+        "Easy product uploads",
+        "Add new pieces with photos, sizes and prices from a simple admin screen."
+      ]
+    ],
+    "body": [
+      "Plan your photography before your website. Fashion sells on images, so decide on a consistent setup: the same background, light and angles for every piece, plus at least one photo on a person. Note the model's height and the size they wear. These details answer the fit question that causes most returns. If budget is tight, shoot fewer pieces well rather than every item badly. Compressed modern image formats keep large photos sharp while still loading quickly on phones. Consistency matters more than expensive gear.",
+      "Write a clear returns and exchange policy and place it near the add to cart button, not only in the footer. Consumer laws on returns for online purchases vary by country and state, and some give buyers rights to cancel within a set period, so check your local rules. Decide how you handle final sale items and say so on those product pages. A fair, visible policy reduces hesitation more than discounts do, and it reduces support messages after delivery.",
+      "Avoid copying supplier descriptions word for word. They appear on many other sites and say little about fit or styling. Write two or three lines in your own voice about how the piece wears and what to pair it with, plus practical details like fabric and care. Also avoid launching with dozens of apps and plugins. Each one slows the store and adds a monthly cost. Start with the essentials, then add features such as wishlists or loyalty programs once sales show what customers want."
+    ],
+    "projectNote": "Keshoriya is a boutique fashion storefront we built with editorial product pages and an easy, quick checkout. This page describes the same approach for other fashion boutiques.",
+    "steps": [
+      [
+        "Plan collections and photos",
+        "We agree on categories, product page layout and your photo style."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before anything begins."
+      ],
+      [
+        "Build and load products",
+        "We build the store and help load your first collection."
+      ],
+      [
+        "Launch and train",
+        "We go live and show you how to add new pieces and manage orders."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a boutique online store cost?",
+        "E-commerce stores start at $1,599 with 5 product categories. Boutiques often add extra categories ($60 each), technical SEO ($350) and analytics ($800), which puts most projects between $2,200 and $4,200. The quote is fixed in writing before work begins, with no monthly fees from us."
+      ],
+      [
+        "Can online and in-store stock stay in sync?",
+        "Yes. With inventory and orders ($1,450), one stock count covers both channels and updates when a sale happens. If you already use a point-of-sale system, we can often connect it through an integration, so you do not update stock in two places by hand."
+      ],
+      [
+        "Can shoppers check out without an account?",
+        "Yes. Guest checkout is on by default, because forcing account creation loses sales on mobile. Shoppers can choose to create an account after paying if they want to track orders or save details for next time. Most boutiques see more completed orders this way."
+      ],
+      [
+        "Can I add new pieces myself?",
+        "Yes. You add products from a simple admin screen with photos, sizes, colors, prices and stock. New items can be grouped into a collection or a new drop. We show you the process before launch, and adding a piece takes a few minutes once photos are ready."
+      ],
+      [
+        "Do you help with size guides?",
+        "Yes. We set up a size guide format that can show measurements for each garment and a short fit note, such as runs small or relaxed fit. You provide the measurements, and we make sure the guide is easy to read on a phone, close to the size selector."
+      ]
+    ],
+    "keywords": [
+      "boutique ecommerce website",
+      "fashion boutique online store",
+      "clothing store website design",
+      "fashion ecommerce development",
+      "custom boutique online store",
+      "online store for clothing boutique"
+    ]
+  },
+  {
+    "slug": "ecommerce-for-jewelry-brands",
+    "sol": "ecommerce-development",
+    "project": "keshoriya",
+    "title": "E-commerce for Jewelry Brands: Online Stores from $1,599",
+    "description": "An online store for independent jewelry brands: detailed product pages, material info, ring sizing, gift options and a simple checkout. From $1,599.",
+    "h1": "Online Stores for Independent Jewelry Brands",
+    "lead": "Jewelry buyers look closely and ask careful questions about materials and sizing. A store with detailed product pages and clear policies earns the trust that higher-value purchases need.",
+    "audience": "independent jewelry brands",
+    "priceFrom": 1599,
+    "typical": "$2,300 to $4,000",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Small items, hard to photograph",
+        "Rings and pendants look tiny or blurry online, and shoppers cannot judge scale or finish."
+      ],
+      [
+        "Material questions slow the sale",
+        "Buyers want to know metal, plating, stones and allergy concerns before paying, and vague descriptions lose them."
+      ],
+      [
+        "Sizing worries",
+        "Ring and bracelet sizes cause hesitation and returns when there is no clear guide."
+      ],
+      [
+        "Gift buyers need help",
+        "Many purchases are gifts, and shoppers want packaging, notes and delivery dates before they commit."
+      ]
+    ],
+    "features": [
+      [
+        "Detailed product galleries",
+        "Close-up photos, an on-hand or on-body shot and zoom so buyers can see finish and scale."
+      ],
+      [
+        "Material and care section",
+        "Clear fields for metal, plating, stones and care, shown the same way on every product."
+      ],
+      [
+        "Ring and bracelet size guides",
+        "Printable or on-screen guides help buyers find their size at home."
+      ],
+      [
+        "Gift options",
+        "Gift wrap, a personal note and delivery date estimates at checkout."
+      ],
+      [
+        "Made-to-order support",
+        "Mark pieces as made to order with a lead time, so buyers know when to expect them."
+      ],
+      [
+        "Collections and drops",
+        "Launch new collections with a dedicated page that you can share on social media."
+      ]
+    ],
+    "body": [
+      "Describe materials accurately and consistently. In the United States, the FTC's Jewelry Guides set out how terms like gold, gold-filled, plated and vermeil should be used, along with rules for describing gemstones as natural, lab-grown or simulated. Other countries have their own rules and hallmarking schemes. Use precise wording for every piece and keep it in fixed product fields rather than free text, so nothing gets missed. Accurate descriptions protect you from complaints and help buyers with metal allergies choose safely.",
+      "Invest in a simple, repeatable photo setup. Jewelry needs soft, even light and a macro lens or a good phone with a close-up mode. Show each piece on a plain background, on a hand or neck for scale, and in its packaging if you sell gifts. Note the size of the piece in millimeters near the photos. These small details answer the questions that otherwise arrive by message and delay the sale, sometimes until the buyer moves on. A reference object like a coin can help too.",
+      "Avoid unclear policies for higher-value items. State how returns work for standard and personalized pieces, how long made-to-order items take and how you ship, including insurance or signature delivery if you use them. Check local consumer rules for returns on custom items. Keep checkout short, but reassure buyers with secure payment and clear delivery estimates. Also avoid discount banners on every page. For jewelry, consistent presentation and honest details usually build more trust than constant sales. Let the craftsmanship speak first."
+    ],
+    "projectNote": "Keshoriya is a boutique fashion storefront we built with editorial product pages and an easy checkout. Jewelry brands benefit from the same editorial approach, with extra attention to materials and sizing.",
+    "steps": [
+      [
+        "Plan products and details",
+        "We agree on product fields, photo layout, size guides and policies."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline before work starts."
+      ],
+      [
+        "Build and load collections",
+        "We build the store and help set up your first collections."
+      ],
+      [
+        "Launch and hand over",
+        "We go live and show you how to add pieces, update stock and manage orders."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a jewelry store website cost?",
+        "E-commerce stores start at $1,599 with 5 product categories. Jewelry brands often add extra categories ($60 each), technical SEO ($350) and some custom gift features, which puts most projects between $2,300 and $4,000. The price is fixed before we start any work."
+      ],
+      [
+        "Can buyers personalize pieces?",
+        "Yes. Product pages can include engraving text, initials, chain length or stone choices, with price changes where needed. Personalized orders can be marked as final sale or follow a separate returns policy, and the details appear clearly on each order in your dashboard."
+      ],
+      [
+        "How do you show material information?",
+        "Each product has fixed fields for metal, plating, stones, dimensions and care. They display the same way on every page, so buyers can compare pieces easily. We recommend following the FTC Jewelry Guides or your local rules when choosing the wording for these fields."
+      ],
+      [
+        "Can I sell made-to-order pieces?",
+        "Yes. Any piece can be marked as made to order with its own lead time, which shows on the product page and at checkout. Buyers know when to expect delivery before paying, and you can change lead times as your workload changes during busy seasons."
+      ],
+      [
+        "Can I accept international orders?",
+        "Yes. We can set up shipping zones and rates for other countries and show prices in more than one currency if your payment provider supports it. Duties and customs rules vary, so we add clear notes at checkout explaining who pays any import charges."
+      ]
+    ],
+    "keywords": [
+      "jewelry ecommerce website",
+      "online jewelry store design",
+      "jewelry brand website",
+      "handmade jewelry online store",
+      "jewelry shop ecommerce development",
+      "ring size guide website"
+    ]
+  },
+  {
+    "slug": "website-for-industrial-equipment-manufacturers",
+    "sol": "website-development",
+    "project": "fluidstream",
+    "title": "Websites for Industrial Equipment Manufacturers",
+    "description": "A technical B2B website for industrial equipment makers: product specs, case studies, datasheets and RFQ forms that engineers trust. From $1,199.",
+    "h1": "Websites for Industrial Equipment Manufacturers",
+    "lead": "Engineers and buyers judge you on technical clarity. A site with real specifications, case studies and a straightforward request-for-quote form gets you on the shortlist.",
+    "audience": "industrial equipment manufacturers",
+    "priceFrom": 1199,
+    "typical": "$2,400 to $4,500",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "Marketing copy without data",
+        "Engineers skip vague claims and look for specs, operating ranges and drawings. If they cannot find them, they move on."
+      ],
+      [
+        "Datasheets lost in email",
+        "Sales teams send the same PDFs again and again, and old versions keep circulating."
+      ],
+      [
+        "Long sales cycles",
+        "Industrial deals involve many people over months, and the site gives each of them little to work with."
+      ],
+      [
+        "Hard-to-explain technology",
+        "New or patented technology needs clear explanation, or buyers will not take the risk."
+      ]
+    ],
+    "features": [
+      [
+        "Product and specification pages",
+        "Structured pages with operating ranges, materials, dimensions and certifications."
+      ],
+      [
+        "Datasheet library",
+        "Current datasheets and manuals in one place, optionally gated behind a short form."
+      ],
+      [
+        "Case studies",
+        "Problem, solution and results pages that show your equipment working in real conditions."
+      ],
+      [
+        "Request for quote form",
+        "A form that collects application details, so sales can respond with a useful proposal."
+      ],
+      [
+        "Technology explainer",
+        "Diagrams and plain explanations of how your technology works and where it fits."
+      ],
+      [
+        "Multi-language option",
+        "Serve buyers in other regions with translated pages where you sell."
+      ]
+    ],
+    "body": [
+      "Lead with facts engineers need. For each product line, collect operating ranges, materials, dimensions, certifications and typical applications. Put the key specs on the page in text, not only in a PDF, because search engines and busy engineers both read the page first. Then offer the full datasheet for download. Keep one current version of every document and replace files rather than adding new ones with similar names, so nobody downloads an outdated specification sheet by mistake. Version dates on each file help a lot.",
+      "Case studies carry the most weight in industrial sales. A good one describes the site conditions, the problem, what was installed and what changed, using figures the customer has agreed to share. Get written approval before naming a customer or publishing their data, since many industrial clients have strict confidentiality rules. If a customer cannot be named, describe the application and region instead. Results that cannot be verified should be left out, because technical buyers often check claims with peers.",
+      "Avoid gating everything. Hiding every document behind a form frustrates engineers who are still comparing options. A common balance is open product pages and basic datasheets, with detailed drawings or engineering guides behind a short form. Also be careful with export-controlled technology: some technical data may have legal limits on sharing across borders, so check with your compliance team. Keep the design clean and fast, with readable tables, since many visitors read on a laptop between meetings or on site."
+    ],
+    "projectNote": "Fluidstream is a Canadian energy and industrial company. We built its technical B2B platform, which presents patented multiphase compression with case studies and measurable results. This page applies the same approach to other equipment manufacturers.",
+    "steps": [
+      [
+        "Collect specs and documents",
+        "We gather product data, datasheets, case studies and your sales process."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline for the pages and features."
+      ],
+      [
+        "Build and technical review",
+        "We build the site, and your engineers review specs and wording."
+      ],
+      [
+        "Launch and connect leads",
+        "We go live and route RFQs to the right sales contacts."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does an industrial equipment website cost?",
+        "Websites start at $1,199 for 5 pages. Manufacturers usually add product and case study pages ($100 each), content management ($550) and technical SEO ($350), and sometimes multi-language ($700). Most projects cost between $2,400 and $4,500, with a fixed quote before work starts."
+      ],
+      [
+        "Can we gate datasheets behind a form?",
+        "Yes. Each document can be open or gated. Gated documents ask for a name, company and email before download, and your sales team gets an alert. We usually recommend keeping basic specs open and gating detailed engineering documents, so serious buyers are not slowed down."
+      ],
+      [
+        "Can our team update specs and documents?",
+        "Yes. With content management, your team can edit product pages, upload new datasheets and add case studies without a developer. Replacing a file updates it everywhere it appears, which helps prevent outdated versions from circulating among customers and partners. Changes go live right away."
+      ],
+      [
+        "Can the site be in more than one language?",
+        "Yes. The multi-language module ($700) lets you publish translated pages for the regions where you sell. We recommend professional translation for technical content, since errors in specifications can cause real problems. Search engines then show the right language version to each visitor."
+      ],
+      [
+        "Can RFQs go to different sales teams?",
+        "Yes. The quote form can ask for region, product line or application, and route each request to the right team by email. If you use a CRM, we can send requests straight into it through an integration, with all the details the customer entered."
+      ]
+    ],
+    "keywords": [
+      "industrial equipment manufacturer website",
+      "b2b industrial website design",
+      "manufacturing company website",
+      "industrial product spec pages",
+      "rfq form for manufacturers",
+      "technical b2b website development"
+    ]
+  },
+  {
+    "slug": "website-for-energy-technology-companies",
+    "sol": "website-development",
+    "project": "fluidstream",
+    "title": "Websites for Energy Technology Companies, from $1,199",
+    "description": "A B2B website for energy technology companies: clear technology pages, field case studies, investor and partner info, and lead forms. From $1,199.",
+    "h1": "Websites for Energy Technology Companies",
+    "lead": "Operators, partners and investors all visit your site with different questions. A clear, technical site explains what your technology does, where it has worked and how to engage with you.",
+    "audience": "energy technology companies",
+    "priceFrom": 1199,
+    "typical": "$2,200 to $4,000",
+    "weeks": "3 to 5 weeks",
+    "pains": [
+      [
+        "One message for many audiences",
+        "Operators want field data, investors want the business case and partners want integration details. A single homepage pitch serves none of them well."
+      ],
+      [
+        "New technology meets cautious buyers",
+        "Energy operators are careful about safety and uptime, and they need evidence before they will trial something new."
+      ],
+      [
+        "Outdated site after each milestone",
+        "Pilots, patents and partnerships happen fast, but the website lags months behind."
+      ],
+      [
+        "Weak search presence",
+        "Technical terms are searched by a small but valuable audience, and thin pages never reach them."
+      ]
+    ],
+    "features": [
+      [
+        "Audience paths",
+        "Separate sections for operators, partners and investors, each with the content they look for."
+      ],
+      [
+        "Technology pages",
+        "Diagrams and plain explanations of how the system works, its operating range and benefits."
+      ],
+      [
+        "Field case studies",
+        "Documented deployments with conditions and results the customer has approved."
+      ],
+      [
+        "News and milestones",
+        "An easy-to-update section for patents, pilots and partnerships."
+      ],
+      [
+        "Contact and trial requests",
+        "Forms that ask about the application, so your team can qualify enquiries."
+      ],
+      [
+        "Technical SEO",
+        "Clean structure and page titles that help technical searches find the right page."
+      ]
+    ],
+    "body": [
+      "Sort your visitors before writing copy. List the three or four groups who matter most, such as operators, engineering firms, partners and investors, and write down the question each one brings. Then give each group a clear path from the homepage. Operators want case studies and specifications; investors want the market problem, team and progress. Keeping these apart lets you write directly to each reader instead of mixing everything into one long page that nobody finishes. Each path should end in one clear contact option.",
+      "Be precise with claims. Energy and industrial buyers often have engineering teams who will test every number. Use results from documented field deployments, state the conditions, and get approval from the customer before publishing. Emissions or efficiency claims deserve extra care; regulators in several countries have acted against misleading environmental claims, so keep wording factual and supported. If you are a public company or raising funds, ask your advisers which forward-looking statements need disclaimers. Careful wording protects your reputation with technical buyers.",
+      "Avoid letting the site go stale. Fast-moving energy companies reach new milestones often, and an outdated site suggests a stalled business. Build a simple news and milestones section your team can update in minutes. Also avoid heavy video backgrounds and animations that slow pages; many visitors read on site or on limited connections. Clear diagrams usually explain technology better than stock footage of pipelines or wind turbines, and they load faster too. Keep a short list of who updates what, and when."
+    ],
+    "projectNote": "Fluidstream is a Canadian energy and industrial company whose technical B2B platform we built to present patented multiphase compression with case studies and measurable results. This page describes the same approach for other energy technology companies.",
+    "steps": [
+      [
+        "Define audiences and messages",
+        "We agree on who the site serves and what each group needs to see."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You get a written price and timeline before work begins."
+      ],
+      [
+        "Build and review claims",
+        "We build pages, and your technical team checks every figure and statement."
+      ],
+      [
+        "Launch and train your team",
+        "We go live and show you how to post news and add case studies."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does an energy technology website cost?",
+        "Websites start at $1,199 for 5 pages. Energy companies often add extra pages for technology and case studies ($100 each), content management ($550) and technical SEO ($350), which puts most projects between $2,200 and $4,000. The quote is fixed in writing first."
+      ],
+      [
+        "Can we have a separate investor section?",
+        "Yes. We can build an investor area with company background, milestones, team and contact details. If you need private documents for investors, we can add user accounts ($500) so only approved people can log in and view them, with access you control."
+      ],
+      [
+        "How do you handle technical claims?",
+        "We write from the documents and data you provide, and your technical team reviews every figure before launch. We avoid wording that goes beyond the evidence. If a customer has not approved sharing results, we describe the application without the numbers or their name."
+      ],
+      [
+        "Can our staff post news themselves?",
+        "Yes. A simple editor lets your team publish news, milestones and new case studies without a developer. You can add images, links and downloadable documents. We set up templates so new posts look consistent with the rest of the site from the start."
+      ],
+      [
+        "Will the site load well on poor connections?",
+        "Yes. We keep pages light, compress images, avoid heavy background video and test on slower mobile connections. This matters for visitors on site at remote locations, where connections can be limited and slow pages often go unread. Fast pages also help search rankings."
+      ]
+    ],
+    "keywords": [
+      "energy technology company website",
+      "cleantech website design",
+      "oil and gas technology website",
+      "energy startup website",
+      "b2b energy website development",
+      "industrial technology case study website"
+    ]
+  },
+  {
+    "slug": "trend-intelligence-platform-development",
+    "sol": "web-application-development",
+    "project": "tiktokslang",
+    "title": "Trend Intelligence Platform Development, from $3,999",
+    "description": "Build a trend or data platform for marketers and creators: CMS-driven trend pages, dashboards, search and subscriptions. Web apps from $3,999.",
+    "h1": "Build a Trend Intelligence Platform",
+    "lead": "Marketers, creators and SEO teams pay for early signals. We build CMS-driven platforms that collect trend data, explain it clearly and let you publish insight pages at scale.",
+    "audience": "data, trend and content platform founders",
+    "priceFrom": 3999,
+    "typical": "$6,500 to $9,500",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Spreadsheets do not scale",
+        "Tracking trends in sheets works for a few dozen items, then becomes impossible to search, update or share."
+      ],
+      [
+        "Raw data is not insight",
+        "Users want to know what a trend means and whether to act on it, not just see a list of numbers."
+      ],
+      [
+        "Publishing is slow",
+        "Each new trend page takes hours to build by hand, so you fall behind faster competitors."
+      ],
+      [
+        "No clear way to charge",
+        "Free content draws traffic, but without accounts and plans there is no business model."
+      ]
+    ],
+    "features": [
+      [
+        "CMS-driven trend pages",
+        "Each trend gets its own page from structured data, so you publish many pages quickly and consistently."
+      ],
+      [
+        "Search and filters",
+        "Users find trends by topic, category, date or growth, which keeps them on the platform."
+      ],
+      [
+        "Dashboards and charts",
+        "Simple charts show how a trend has moved over time, so users can judge momentum."
+      ],
+      [
+        "Editor workflow",
+        "Your team adds context, examples and notes to each trend before it goes live."
+      ],
+      [
+        "Subscriptions and plans",
+        "Offer free and paid tiers, with deeper data or alerts for paying members."
+      ],
+      [
+        "AI-assisted summaries",
+        "Optional AI features draft trend summaries for your editors to review and approve."
+      ]
+    ],
+    "body": [
+      "Start with your data sources and their rules. Many trend platforms combine public pages, official APIs and their own research. Each source has terms of service, and some platforms forbid scraping or limit how data can be stored and shown. Use official APIs where they exist, respect rate limits and keep records of where each data point came from. A platform built on data you are not allowed to use can be shut down, so settle this before you invest in design.",
+      "Design the data model carefully. Decide what a trend record holds: name, category, first seen date, growth measures, examples, editor notes and status. A clean structure lets you generate thousands of consistent pages, build filters and charts, and add new fields later without rework. Plan for how stale data is handled too. A trend page that has not been updated in months should say so, or be archived, so users trust what they see and search engines do not index outdated content.",
+      "Avoid publishing thin automated pages. Search engines reward pages that add real value, and a page with only a name and a number rarely ranks for long. Have editors add context, examples and practical advice, using AI drafts as a starting point if helpful but always reviewing them. Also avoid launching paid plans before you know what users value. Watch which pages and filters people use most during a free period, then build paid features around that behavior. Real usage beats guesswork."
+    ],
+    "projectNote": "TiktokSlang is a CMS-driven trend intelligence platform we built to help creators, marketers and SEO teams spot emerging TikTok trends before they get competitive. This page describes how we approach similar data and trend platforms.",
+    "steps": [
+      [
+        "Define data and audience",
+        "We confirm your sources, data model, users and how you plan to charge."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline for the first version."
+      ],
+      [
+        "Build CMS and front end",
+        "We build the data model, editor tools, trend pages, search and charts."
+      ],
+      [
+        "Launch and iterate",
+        "We go live with a first set of trends, then add plans and features based on real usage."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a trend platform cost?",
+        "Web applications start at $3,999 for 8 screens. Trend platforms usually add content management ($550), analytics and reports ($800) and subscriptions ($1,200), with AI features ($2,000) as an option. Most projects cost between $6,500 and $9,500, quoted at a fixed price."
+      ],
+      [
+        "Can the platform publish pages automatically?",
+        "Yes. Each trend is a structured record, and the site generates a page for it using a consistent template. Editors can review and add context before a page goes live. We recommend human review, because thin automated pages tend to perform poorly in search over time."
+      ],
+      [
+        "Where does the trend data come from?",
+        "That depends on your plan. We can connect official APIs, import data your team collects or combine both. We do not build tools that break a platform's terms of service. Part of our planning is checking which sources you can legally use and store."
+      ],
+      [
+        "Can we charge for premium data?",
+        "Yes. With subscriptions and billing, you can offer free and paid tiers. Paid members might get full history, more filters, exports or alerts. Plans renew automatically, and the system handles failed payments and cancellations, so you do not manage billing by hand."
+      ],
+      [
+        "How do AI summaries work?",
+        "An AI model drafts a short summary for each trend from the data and examples you store. Editors review, edit and approve each summary before it is published. This speeds up writing without putting unchecked AI content on your site. It is an optional module."
+      ]
+    ],
+    "keywords": [
+      "trend intelligence platform",
+      "build a trend tracking website",
+      "data platform development",
+      "cms driven content platform",
+      "trend analytics dashboard",
+      "social media trend platform development"
+    ]
+  },
+  {
+    "slug": "3d-visualization-for-urban-planning",
+    "sol": "web-application-development",
+    "project": "trafficflow-3d",
+    "title": "3D Web Visualization for Urban Planning and Traffic",
+    "description": "Interactive 3D web apps for urban planning, traffic and smart city projects: city models, live simulation and analytics in the browser. From $3,999.",
+    "h1": "3D Web Visualization for Urban Planning",
+    "lead": "Plans and spreadsheets are hard for the public and decision makers to picture. An interactive 3D model in the browser shows how streets, traffic and changes would actually look and behave.",
+    "audience": "urban planners, traffic consultants and smart city teams",
+    "priceFrom": 3999,
+    "typical": "$5,500 to $9,000",
+    "weeks": "6 to 10 weeks",
+    "pains": [
+      [
+        "Reports nobody reads",
+        "Long PDF reports and static maps make it hard for councils and residents to understand a proposal."
+      ],
+      [
+        "Desktop tools are locked away",
+        "Professional simulation software runs on a few specialist machines, so stakeholders never see the results directly."
+      ],
+      [
+        "Hard to compare options",
+        "Showing the difference between two designs or signal plans often means separate videos or slides."
+      ],
+      [
+        "Performance problems",
+        "Detailed 3D scenes can be slow or crash on ordinary laptops and phones if not built carefully."
+      ]
+    ],
+    "features": [
+      [
+        "Browser-based 3D city view",
+        "A city grid or district rendered in 3D that anyone can open with a link, no installs needed."
+      ],
+      [
+        "Real-time simulation",
+        "Vehicles, signals and pedestrians move in real time, so viewers see how traffic behaves."
+      ],
+      [
+        "Congestion analytics",
+        "Live charts and heat views show queues, flow and delays as the simulation runs."
+      ],
+      [
+        "Scenario switching",
+        "Toggle between current and proposed layouts or signal timings to compare outcomes."
+      ],
+      [
+        "Camera presets and annotations",
+        "Guided views and labels help non-experts understand what they are looking at."
+      ],
+      [
+        "Performance tuning",
+        "Level of detail and efficient rendering keep the model usable on standard hardware."
+      ]
+    ],
+    "body": [
+      "Be clear about the purpose of the model. A visualization meant to explain a proposal to residents needs clarity and guided views, while a tool for analysts needs adjustable inputs and reliable numbers. Both are valid, but they lead to different designs. If the results will inform real decisions, decide whether the simulation needs to be validated against observed traffic data or whether it is illustrative. Say which it is on screen, so nobody mistakes a demonstration for an engineering study.",
+      "Gather your data early. Street layouts often come from GIS files or open map data, building outlines from city datasets and traffic volumes from counts or existing models. Check the license on every dataset, since open data often requires attribution and some city data has usage limits. Agree on the level of detail you need: modeling every building in a city is rarely necessary, and simplified blocks often communicate better and keep the scene fast on ordinary devices. Credit sources inside the app.",
+      "Avoid building for the most powerful machine in the office. Stakeholders will open the link on older laptops, tablets and phones, often in a meeting room with a projector. Test on modest hardware from the start and set a performance budget for the scene. Also think about accessibility: provide a written summary and key figures alongside the 3D view for people who cannot use it. Finally, plan how the model will be updated if the proposal changes during consultation. Small edits should be quick."
+    ],
+    "projectNote": "TrafficFlow 3D is an interactive 3D traffic simulation we built with Three.js. It renders a living city grid in the browser, with real-time vehicles, signals and congestion analytics. This page describes how the same approach applies to planning and traffic projects.",
+    "steps": [
+      [
+        "Define audience and data",
+        "We confirm who will use the model, which data is available and what it must show."
+      ],
+      [
+        "Fixed quote in 24 hours",
+        "You receive a written price and timeline before work begins."
+      ],
+      [
+        "Build and tune",
+        "We build the scene, simulation and analytics, testing performance on ordinary devices."
+      ],
+      [
+        "Launch and share",
+        "We host the app and give you a link for consultations, meetings and reports."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much does a 3D traffic or city visualization cost?",
+        "Web applications start at $3,999 for 8 screens. 3D projects usually add analytics and reports ($800) and extra screens or views ($200 each), and sometimes data migration or integrations. Most projects cost between $5,500 and $9,000, quoted at a fixed price."
+      ],
+      [
+        "Does it run on phones and tablets?",
+        "Yes, within limits. We build with performance in mind, using simplified geometry and level of detail so the model works on standard laptops, tablets and recent phones. Very large or detailed scenes may need a lighter mobile view, which we plan for from the start."
+      ],
+      [
+        "Can it use our GIS or traffic data?",
+        "Usually, yes. We can import street networks and building outlines from common GIS formats and use traffic counts or model outputs you provide. We check data formats and licenses during planning, so you know what can be shown before work starts."
+      ],
+      [
+        "Is the simulation accurate enough for engineering decisions?",
+        "That depends on the scope. We can build an illustrative model that explains a proposal clearly, or connect to validated outputs from your traffic modeling software. We label the model clearly so viewers know whether it is a demonstration or based on validated data."
+      ],
+      [
+        "Can viewers compare different scenarios?",
+        "Yes. We can add scenario switching so viewers toggle between current conditions and one or more proposals, such as new signal timing or a lane change. Analytics update for each scenario, which makes differences easy to see in meetings or public consultations."
+      ]
+    ],
+    "keywords": [
+      "3d urban planning visualization",
+      "traffic simulation web app",
+      "three.js city visualization",
+      "smart city 3d dashboard",
+      "interactive traffic model",
+      "3d visualization for planners",
+      "browser based traffic simulation"
+    ]
+  }
+]

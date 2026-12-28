@@ -1,4 +1,6 @@
-custom-erp-for-swiss-smes|Country Guides|erp-development|Custom ERP for Swiss SMEs: A Modular Path for Manufacturers and Traders|Custom ERP for Swiss SMEs: A 2027 Modular Rollout Guide|Custom ERP for Swiss SMEs: modular rollout, QR-bill and multilingual needs, traceability, costs from $7,999 and how to avoid a failed migration.|custom ERP Switzerland;ERP for Swiss SMEs;ERP for manufacturers Switzerland;ERP cost Switzerland;modular ERP development;ERP with QR-bill
+custom-erp-for-swiss-smes|Country Guides|erp-development|Custom ERP for Swiss SMEs: A Modular Path for Manufacturers and Traders|Custom ERP in Switzerland: Modular Rollout Guide for SMEs|Custom ERP for Swiss SMEs: modular rollout, QR-bill and multilingual needs, traceability, costs from $7,999 and how to avoid a failed migration.|custom ERP Switzerland;ERP for Swiss SMEs;ERP for manufacturers Switzerland;ERP cost Switzerland;modular ERP development;ERP with QR-bill
+TLDR: A custom ERP suits a Swiss SME whose margins depend on a process that packaged software forces into the wrong shape. Build it in modules, connect it to proven accounting tools and release the first part within a few months instead of one large switch. ERP starts at $7,999, with each module around $1,750.
+
 A custom ERP suits a Swiss SME whose margins depend on a process that packaged software forces into the wrong shape. Build it in modules, connect it to proven accounting tools and release the first part within a few months rather than attempting one large switch.
 
 ## Where packaged ERP struggles

@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "prebuild": "node scripts/blog-index.mjs",
+    "prebuild": "node scripts/blog-index.mjs && node scripts/route-slugs.mjs",
     "dev": "vite",
     "api": "php -S 127.0.0.1:8099 -t public",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",

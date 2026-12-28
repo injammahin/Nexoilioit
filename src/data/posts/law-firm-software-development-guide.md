@@ -1,4 +1,6 @@
 law-firm-software-development-guide|Industry Guides|custom-software-development|Law Firm Software Development: Intake, Matters and Client Portals|Law Firm Software Development: Intake and Client Portals|Law firm software development: client intake, matter tracking, document automation, secure portals and confidentiality controls, with costs.|law firm software development;legal client portal development;custom case management software;legal intake automation;law firm website with intake;document automation for lawyers
+TLDR: Law firm software development most often delivers faster client intake, clearer matter tracking and a secure portal for documents and updates. A focused build typically costs $3,999 to $20,000, and confidentiality and access control must be designed in from day one. Practice management products are mature, so build only where they leave a real gap.
+
 Law firm software development most often delivers three things: faster client intake, clearer matter tracking and a secure portal for documents and updates. A focused build typically costs $3,999 to $20,000. Confidentiality and access control must be designed in from the first day.
 
 Legal practice management products are mature, so build only where they leave a real gap.

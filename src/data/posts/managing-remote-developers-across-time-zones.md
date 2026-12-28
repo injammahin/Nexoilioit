@@ -1,4 +1,6 @@
 managing-remote-developers-across-time-zones|Hiring & Outsourcing|web-application-development|Managing Remote Developers Across Time Zones|Managing Remote Developers Across Time Zones: A Guide|Managing remote developers across time zones: overlap hours, written handoffs, meeting rhythm, tools and urgent issue rules that keep work moving.|managing remote developers across time zones;remote development team best practices;offshore team communication;async communication for developers;time zone overlap outsourcing;how to work with developers in another country
+TLDR: Managing remote developers across time zones works when you agree a small daily or weekly overlap, write tasks that can be done without a call, show working software regularly and decide in advance how urgent problems are handled. Done well, work continues while you sleep. Done badly, every question costs a full day. Dedicated developers start at $2,200 monthly.
+
 Managing remote developers across time zones works when you agree a small daily or weekly overlap, write tasks so they can be done without a call, show working software regularly and decide in advance how urgent problems are handled. Done well, the time difference lets work continue while you sleep. Done badly, every question costs a full day.
 
 The habits are simple and worth setting up before the first task.

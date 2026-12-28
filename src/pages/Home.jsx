@@ -3,7 +3,6 @@ import Icon from '@/components/Icon';
 import { Link } from 'react-router-dom';
 import Seo from '@/components/Seo';
 import HeroGlobe from '@/components/HeroGlobe';
-import Rotator from '@/components/Rotator';
 import Reviews from '@/components/Reviews';
 import Platforms from '@/components/Platforms';
 import WorkShowcase from '@/components/WorkShowcase';
@@ -11,7 +10,7 @@ import Ribbons from '@/components/Ribbons';
 import { SOLUTIONS } from '@/data/solutions';
 import { Btn, Head, Cta, Products } from '@/components/Ui';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { FAQS, PROCESS, SERVICES, SITE, STACK, STATS } from '@/data/site';
+import { FAQS, PROCESS, SERVICES, SITE, STACK, STATS, WORK } from '@/data/site';
 import { PACKAGE, FROM } from '@/data/pricing';
 
 const faqSchema = {
@@ -22,7 +21,7 @@ const faqSchema = {
 export default function Home() {
   return (
     <>
-      <Seo title="Custom Software & Website Development Company" description="Custom software and web development for growing businesses: websites, web apps, SaaS, ERP, e-commerce and AI automation. Fixed prices, reply within 24 hours." schema={faqSchema} />
+      <Seo title="Custom Software & Websites for a Fixed Price" description="Custom software and websites built for a fixed price: web apps, SaaS, LMS, e-commerce and AI. See your estimate in 60 seconds, exact quote in 24 hours." schema={faqSchema} />
 
       {/* HERO */}
       <section className="hero-x relative overflow-hidden">
@@ -33,14 +32,14 @@ export default function Home() {
         <div className="shell relative pt-36 text-center lg:pt-44">
           <Link to="/products" className="pill mx-auto" data-reveal><span className="pill-dot" /> New: Velo AI builds online shops from your voice <Icon className="fa-solid fa-chevron-right text-[9px] text-slate" /></Link>
           <h1 className="h1 mx-auto mt-8 max-w-5xl !text-[clamp(2.4rem,6.2vw,5rem)]" data-reveal>
-            Custom software and web development<br className="hidden sm:block" /> <span className="text-grad">for growing businesses.</span>
+            Custom software and websites,<br className="hidden sm:block" /> <span className="text-grad">built for a fixed price.</span>
           </h1>
           <p className="lead mx-auto mt-7 max-w-2xl" data-reveal>
-            We design and engineer <Rotator words={['high-converting websites', 'SaaS platforms', 'AI automation', 'e-commerce stores', 'real-time 3D apps']} /><br className="hidden sm:block" /> for ambitious teams in the USA, UK, Canada, Nigeria and beyond.
+            See your estimate in 60 seconds.<br className="hidden sm:block" /> Get an exact quote within 24 hours.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-3" data-reveal>
-            <Btn to="/contact" arrow className="h-12 px-7 text-base">Get a fixed price in 24 hours</Btn>
-            <Btn href={`https://wa.me/${SITE.whatsapp}`} variant="ghost" className="h-12 px-7 text-base"><Icon className="fa-brands fa-whatsapp" /> WhatsApp us</Btn>
+            <Btn to="/pricing" arrow className="h-12 px-7 text-base">Get my price</Btn>
+            <Btn to="/work" variant="ghost" className="h-12 px-7 text-base">See our work</Btn>
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate" data-reveal>
             <span className="flex items-center gap-1.5"><span className="flex text-amber-400">{[...Array(5)].map((_, i) => <Icon key={i} className="fa-star text-xs" />)}</span><span className="font-medium text-ink">5.0</span> client rating</span>
@@ -56,8 +55,19 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CLIENTS */}
+      <section className="shell py-8" aria-label="Clients and projects">
+        <p className="text-center text-sm text-slate">Websites and software we have built for</p>
+        <ul className="client-strip mt-5">
+          {WORK.filter((w) => !/concept|preview/i.test(w.status || '') && w.slug !== 'bd3schools').map((w) => <li key={w.slug}><Link to={`/work/${w.slug}`} title={`${w.title} case study`}>{w.logo ? <img src={w.logo} alt={w.title} height="28" loading="lazy" decoding="async" /> : <span>{w.title}</span>}</Link></li>)}
+        </ul>
+      </section>
+
       {/* PLATFORMS */}
       <Platforms />
+
+      {/* WORK: strongest projects first */}
+      <WorkShowcase />
 
 
       {/* STATS */}
@@ -146,8 +156,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* WORK */}
-      <WorkShowcase />
 
       {/* REVIEWS */}
       <section className="section border-t bg-mist">

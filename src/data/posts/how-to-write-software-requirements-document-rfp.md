@@ -1,4 +1,6 @@
 how-to-write-software-requirements-document-rfp|Hiring & Outsourcing|custom-software-development|How to Write a Software Requirements Document or RFP|How to Write a Software Requirements Document and RFP|How to write a software requirements document or RFP that gets accurate quotes: structure, examples, user stories and the mistakes that cost money.|how to write a software requirements document;software rfp template sections;requirements document for developers;write a project brief for software;software specification example;rfp for web development
+TLDR: A software requirements document should explain the problem, the users, what each user must be able to do, the systems to connect, constraints such as budget and deadline, and how success will be judged. It needs no technical language. Three to eight clear pages usually win better quotes than a fifty-page document nobody reads.
+
 A software requirements document should explain the problem, the users, what each user must be able to do, the systems to connect, constraints such as budget and deadline, and how success will be judged. It does not need technical language. Three to eight clear pages usually get better quotes than a fifty-page document nobody reads.
 
 Write what you need and why, and let vendors propose how.

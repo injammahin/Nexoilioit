@@ -1,0 +1,341 @@
+[
+  {
+    "slug": "what-can-i-build-for-2000",
+    "budget": 2000,
+    "title": "What Can I Build for $2,000? Real Options and Prices",
+    "description": "What $2,000 buys in custom software: a business website with booking, a small store, an AI chatbot or a landing page, with real prices and timelines.",
+    "h1": "What can I build for $2,000?",
+    "lead": "A $2,000 budget is enough for a solid website, a small online store or a focused AI chatbot. It is not enough for a custom web app, but it can be the first step toward one.",
+    "short": "For about $2,000 you can get a business website with online booking ($2,099), a small online store with SEO setup ($1,949), a WordPress site in two languages ($1,899), an AI chatbot trained on your content, or a high-converting landing page. Expect 1 to 4 weeks. Custom web apps start at $3,999.",
+    "options": [
+      {
+        "name": "Business website with online booking",
+        "sol": "website-development",
+        "price": "$2,099",
+        "math": "Business website $1,199 + booking and scheduling $900 = $2,099",
+        "weeks": "3 weeks",
+        "features": [
+          "5 custom-designed pages",
+          "Online booking with available time slots",
+          "Booking confirmations by email",
+          "Mobile-friendly layout",
+          "Contact form that sends leads to your inbox"
+        ],
+        "example": "monty-tutor"
+      },
+      {
+        "name": "Small online store",
+        "sol": "ecommerce-development",
+        "price": "$1,949",
+        "math": "E-commerce store $1,599 + technical SEO setup $350 = $1,949",
+        "weeks": "3 to 4 weeks",
+        "features": [
+          "Up to 5 product categories",
+          "Product pages, cart and checkout",
+          "Order emails for you and your customers",
+          "Technical SEO setup so products can be found in search",
+          "Simple product and order management"
+        ],
+        "example": "keshoriya"
+      },
+      {
+        "name": "WordPress site in two languages",
+        "sol": "cms-development",
+        "price": "$1,899",
+        "math": "CMS / WordPress site $1,199 + multi-language $700 = $1,899",
+        "weeks": "3 weeks",
+        "features": [
+          "5 page templates you can reuse",
+          "Edit text, images and posts yourself",
+          "Second language with a language switcher",
+          "Blog or news section",
+          "Basic training on how to update the site"
+        ],
+        "example": null
+      },
+      {
+        "name": "AI chatbot for your website",
+        "sol": "ai-automation",
+        "price": "$1,699",
+        "math": "AI chatbot $1,199 + email, SMS and WhatsApp alerts $500 = $1,699",
+        "weeks": "2 weeks",
+        "features": [
+          "Answers questions from 2 knowledge sources, such as your FAQ and documents",
+          "Hands over to a person when it cannot answer",
+          "Alerts your team when a lead leaves contact details",
+          "Works on your existing website",
+          "Conversation history you can review"
+        ],
+        "example": null
+      },
+      {
+        "name": "High-converting landing page",
+        "sol": "landing-page-design",
+        "price": "$1,449",
+        "math": "Landing page $399 + conversion copywriting $300 + premium animations $400 + technical SEO setup $350 = $1,449",
+        "weeks": "2 to 3 weeks",
+        "features": [
+          "6 sections designed around one offer",
+          "Copy written to turn visitors into leads",
+          "Smooth animations that do not slow the page down",
+          "Lead form connected to your email",
+          "Technical SEO and fast loading"
+        ],
+        "example": "greg-deskin"
+      }
+    ],
+    "notPossible": [
+      "A custom web app with user accounts and a dashboard. Web applications start at $3,999 for about 8 screens.",
+      "A native iOS and Android app. Mobile apps start at $4,799 for about 10 screens.",
+      "A multi-vendor marketplace where other sellers list products. That needs a store plus the marketplace module ($1,599 + $2,400 = $3,999) before payments and admin features.",
+      "A SaaS product with subscriptions and billing. SaaS products start at $6,399."
+    ],
+    "tips": [
+      ["Pick one goal", "Decide whether the project is for leads, bookings or sales. A $2,000 build works best when every page serves that one goal."],
+      ["Write your own content first", "Have your service list, prices and photos ready. This keeps the project on time and leaves budget for features instead of copywriting."],
+      ["Plan for the next step", "Ask for a build that can grow. A website with booking today can become a client portal later without starting from zero."],
+      ["Keep a small buffer", "Hold back about 10 percent for hosting, a domain and small changes after launch."]
+    ],
+    "faqs": [
+      ["Is $2,000 enough for a custom website?", "Yes. Our business website starts at $1,199 for 5 custom pages, and with online booking it comes to $2,099. You get a fixed-price quote within 24 hours, so you know the total before work starts. You own all the code when the project is done."],
+      ["Can I get an online store for $2,000?", "Yes, a small one. Our e-commerce store starts at $1,599 with up to 5 product categories, cart and checkout. Adding technical SEO setup brings it to $1,949. Extra categories cost $60 each. A larger catalog or inventory tracking will push the price above $2,000."],
+      ["How do payments work on a $2,000 project?", "You pay in three parts: 30 percent to start, 40 percent at the midway point and 30 percent at launch. On a $2,099 website with booking, that is about $630 to start, $840 midway and $629 at launch. There are no hidden fees in the quote, and the total is fixed before work starts."],
+      ["What if I need more features later?", "Every add-on has a published price, so you can plan ahead. For example, user accounts cost $500 and online payments cost $650. We build so that later features can be added without rebuilding what you already have, so a small first project is never wasted."]
+    ],
+    "keywords": [
+      "what can i build for 2000 dollars",
+      "website cost 2000",
+      "small business website budget",
+      "online store under 2000",
+      "ai chatbot cost",
+      "fixed price website development",
+      "budget web development"
+    ]
+  },
+  {
+    "slug": "what-can-i-build-for-5000",
+    "budget": 5000,
+    "title": "What Can I Build for $5,000? Apps, Stores and Tools",
+    "description": "What $5,000 buys: a web app MVP, an online store with inventory, a website with booking and CRM, or an AI automation. Real prices, timelines and examples.",
+    "h1": "What can I build for $5,000?",
+    "lead": "A $5,000 budget moves you from websites into real software. You can launch a focused web app, a store with inventory, or an automation that saves your team hours each week.",
+    "short": "For about $5,000 you can build a web app MVP with payments ($4,649), an online store with inventory and two languages ($4,599), a website with booking and a CRM ($4,699), an AI automation with two workflows ($4,309) or a custom internal tool. Expect 4 to 7 weeks.",
+    "options": [
+      {
+        "name": "Web app MVP with payments",
+        "sol": "web-application-development",
+        "price": "$4,649",
+        "math": "Web application $3,999 + online payments $650 = $4,649",
+        "weeks": "6 weeks",
+        "features": [
+          "About 8 screens built around your core workflow",
+          "User sign-up and login",
+          "Online payments",
+          "Simple admin view for your team",
+          "Ready to test with real users"
+        ],
+        "example": "midpoint"
+      },
+      {
+        "name": "Online store with inventory",
+        "sol": "ecommerce-development",
+        "price": "$4,599",
+        "math": "E-commerce store $1,599 + inventory and orders $1,450 + multi-language $700 + email, SMS and WhatsApp alerts $500 + technical SEO setup $350 = $4,599",
+        "weeks": "6 to 7 weeks",
+        "features": [
+          "Up to 5 product categories",
+          "Stock tracking and order management",
+          "Store in two languages",
+          "Order alerts by email, SMS or WhatsApp",
+          "Technical SEO setup"
+        ],
+        "example": "mega-carpets"
+      },
+      {
+        "name": "Website with booking and CRM",
+        "sol": "website-development",
+        "price": "$4,699",
+        "math": "Business website $1,199 + user accounts $500 + booking and scheduling $900 + CRM and sales pipeline $1,600 + email, SMS and WhatsApp alerts $500 = $4,699",
+        "weeks": "5 to 6 weeks",
+        "features": [
+          "5 custom pages",
+          "Online booking with reminders",
+          "Client accounts to view their bookings",
+          "CRM to track leads from first contact to sale",
+          "Alerts for new bookings and leads"
+        ],
+        "example": "monty-tutor"
+      },
+      {
+        "name": "AI automation for your team",
+        "sol": "ai-automation",
+        "price": "$4,309",
+        "math": "AI software and automation $2,399 (1 workflow) + 1 extra workflow $960 + third-party integrations $950 = $4,309",
+        "weeks": "4 to 5 weeks",
+        "features": [
+          "2 automated workflows, such as sorting emails and drafting replies",
+          "Connected to tools you already use",
+          "A person reviews AI output where it matters",
+          "Logs of what the automation did",
+          "Handover guide for your team"
+        ],
+        "example": null
+      },
+      {
+        "name": "Custom internal tool",
+        "sol": "custom-software-development",
+        "price": "$4,699",
+        "math": "Custom software $3,999 + roles and permissions $700 = $4,699",
+        "weeks": "6 weeks",
+        "features": [
+          "About 8 screens built around how your team works",
+          "Different access for staff, managers and admins",
+          "Replaces spreadsheets with one shared system",
+          "Search and filters for your records",
+          "Export to spreadsheet"
+        ],
+        "example": null
+      }
+    ],
+    "notPossible": [
+      "A full SaaS product with subscriptions and billing. SaaS products start at $6,399, and subscriptions add $1,200.",
+      "A web app and a native mobile app together. A web application ($3,999) plus an iOS and Android app ($4,800) comes to $8,799.",
+      "A complete online school with courses and exams. An LMS starts at $6,399 before course and exam modules.",
+      "An ERP that covers several departments. ERP systems start at $7,999 for 3 modules."
+    ],
+    "tips": [
+      ["Build the MVP, not the whole vision", "List every feature, then keep only what users need on day one. The rest becomes phase two once you have feedback."],
+      ["Spend on the workflow, not the extras", "Animations and extra pages can wait. Put the budget into the screens your users touch every day."],
+      ["Ask for the math", "Every quote should show base price plus each add-on. If a feature is not on the list, it is not in the price."],
+      ["Test with real users early", "At the midway point, put the work in front of a few real users. Changes are cheaper before launch than after."]
+    ],
+    "faqs": [
+      ["Can I build an MVP for $5,000?", "Yes, if it is focused. Our web application starts at $3,999 for about 8 screens, and adding online payments brings it to $4,649. That covers sign-up, the core workflow and payments. Features like chat ($1,100) or analytics ($800) would push it past $5,000, so most clients add them in phase two."],
+      ["How long does a $5,000 project take?", "Most $5,000 projects take 4 to 7 weeks. A web app MVP takes about 6 weeks, an AI automation 4 to 5 weeks and a store with inventory 6 to 7 weeks. The timeline is in your fixed-price quote, which you get within 24 hours."],
+      ["How are payments split?", "You pay 30 percent to start, 40 percent at the midway point and 30 percent at launch. On a $4,649 web app, that is about $1,395 to start, $1,860 midway and $1,394 at launch. You own all the code once the project is paid."],
+      ["Can a $5,000 project grow into something bigger?", "Yes. We build so that new modules can be added later. A web app MVP can add subscriptions ($1,200), an admin dashboard ($950) or a mobile app ($4,800) when you are ready, without rebuilding what already works. Each add-on has a published price, so you can plan the next phase."]
+    ],
+    "keywords": [
+      "what can i build for 5000 dollars",
+      "mvp development cost",
+      "web app for 5000",
+      "custom software budget",
+      "ecommerce with inventory cost",
+      "ai automation cost",
+      "fixed price app development"
+    ]
+  },
+  {
+    "slug": "what-can-i-build-for-10000",
+    "budget": 10000,
+    "title": "What Can I Build for $10,000? SaaS, LMS, ERP and Apps",
+    "description": "What $10,000 buys: a SaaS MVP with billing, an online course platform, a starter ERP, a mobile app or a marketplace. Real prices, timelines and examples.",
+    "h1": "What can I build for $10,000?",
+    "lead": "A $10,000 budget is enough for a real product that people pay to use. You can launch a SaaS, an online school, a mobile app or a starter ERP for your business.",
+    "short": "For about $10,000 you can build a SaaS MVP with subscriptions ($9,349), an online course platform with exams ($9,549), a starter ERP with 3 modules ($9,399), a mobile app with admin and payments ($7,399) or a marketplace ($8,499). Expect 8 to 11 weeks.",
+    "options": [
+      {
+        "name": "SaaS MVP with subscriptions",
+        "sol": "saas-development",
+        "price": "$9,349",
+        "math": "SaaS product $6,399 + subscriptions and billing $1,200 + admin dashboard $950 + analytics and reports $800 = $9,349",
+        "weeks": "10 to 11 weeks",
+        "features": [
+          "About 10 screens for your core product",
+          "Monthly or yearly plans with automatic billing",
+          "Admin dashboard to manage customers",
+          "Usage and revenue reports",
+          "Accounts for each customer team"
+        ],
+        "example": "tiktokslang"
+      },
+      {
+        "name": "Online course platform",
+        "sol": "lms-development",
+        "price": "$9,549",
+        "math": "LMS / e-learning $6,399 + courses and lessons $1,200 + exams and certificates $1,300 + online payments $650 = $9,549",
+        "weeks": "10 to 11 weeks",
+        "features": [
+          "About 10 screens for students, teachers and admins",
+          "Courses with video and text lessons",
+          "Quizzes, exams and certificates",
+          "Paid enrollment with online payments",
+          "Progress tracking for each student"
+        ],
+        "example": "vuy"
+      },
+      {
+        "name": "Starter ERP for your business",
+        "sol": "erp-development",
+        "price": "$9,399",
+        "math": "ERP system $7,999 (3 modules) + data migration $700 + roles and permissions $700 = $9,399",
+        "weeks": "10 weeks",
+        "features": [
+          "3 modules, such as inventory, sales and accounting",
+          "Your existing data moved in from spreadsheets",
+          "Access levels for each team",
+          "One shared system instead of separate tools",
+          "Reports across modules"
+        ],
+        "example": null
+      },
+      {
+        "name": "Mobile app with admin and payments",
+        "sol": "web-application-development",
+        "price": "$7,399",
+        "math": "Mobile app $4,799 + user accounts $500 + online payments $650 + admin dashboard $950 + email, SMS and WhatsApp alerts $500 = $7,399",
+        "weeks": "9 to 10 weeks",
+        "features": [
+          "About 10 screens for iOS and Android",
+          "Sign-up and login",
+          "In-app payments",
+          "Admin dashboard to manage users and content",
+          "Email, SMS or WhatsApp alerts"
+        ],
+        "example": null
+      },
+      {
+        "name": "Marketplace web app",
+        "sol": "web-application-development",
+        "price": "$8,499",
+        "math": "Web application $3,999 + multi-vendor marketplace $2,400 + online payments $650 + admin dashboard $950 + email, SMS and WhatsApp alerts $500 = $8,499",
+        "weeks": "10 to 11 weeks",
+        "features": [
+          "Seller and buyer accounts",
+          "Sellers list and manage their own items",
+          "Online payments",
+          "Admin dashboard to approve sellers and handle disputes",
+          "Order alerts for buyers and sellers"
+        ],
+        "example": "midpoint"
+      }
+    ],
+    "notPossible": [
+      "A SaaS and native mobile apps in one go. A SaaS product ($6,399) plus an iOS and Android app ($4,800) is $11,199 before any add-ons.",
+      "A full ERP with HR, payroll, accounting and inventory. ERP starts at $7,999 for 3 modules and each extra module costs $1,760, so 6 modules is about $13,279.",
+      "A SaaS with AI agents built in. SaaS ($6,399) plus subscriptions ($1,200) plus AI agents ($2,800) is $10,399 before admin and reports.",
+      "A complete school platform with live classes, exams, parent accounts and a mobile app. That kind of build usually goes well past $15,000."
+    ],
+    "tips": [
+      ["Decide who pays and how", "Know whether users pay per month, per course or per order before you start. Billing logic shapes the whole build."],
+      ["Launch in phases", "Ship the core product at $10,000, then add mobile apps, AI or extra modules once real customers are using it."],
+      ["Budget for running costs", "Plan for hosting, email and payment fees each month. These are separate from the build price and you pay them directly."],
+      ["Use the midway review", "The 40 percent midway payment comes with a working build. Use it to test with real users and adjust before launch."]
+    ],
+    "faqs": [
+      ["Can I build a SaaS for $10,000?", "Yes, a focused one. Our SaaS product starts at $6,399 for about 10 screens. Adding subscriptions and billing ($1,200), an admin dashboard ($950) and analytics ($800) brings it to $9,349. That is enough to launch and charge customers. Extra screens cost $220 each."],
+      ["Is $10,000 enough for a mobile app?", "Yes. Our mobile app starts at $4,799 for about 10 screens on iOS and Android. With user accounts, payments, an admin dashboard and alerts, it comes to $7,399. That leaves room for a few extra screens or a feature like real-time chat ($1,100)."],
+      ["How are payments split on a $10,000 project?", "You pay 30 percent to start, 40 percent at the midway point and 30 percent at launch. On a $9,349 SaaS, that is about $2,805 to start, $3,740 midway and $2,804 at launch. The price is fixed in the quote, and you own all the code."],
+      ["Do you have examples of projects this size?", "Yes. Virtual University of Yahweh is a complete online school where admins, teachers, staff, students and parents each get their own experience. Midpoint is an escrow platform that holds payment until buyers confirm delivery. You can read both case studies on our work page."]
+    ],
+    "keywords": [
+      "what can i build for 10000 dollars",
+      "saas mvp cost",
+      "lms development cost",
+      "erp for small business cost",
+      "mobile app budget",
+      "marketplace development cost",
+      "fixed price software development"
+    ]
+  }
+]

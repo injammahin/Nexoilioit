@@ -1,4 +1,6 @@
 ai-chatbot-for-canadian-businesses|Country Guides|ai-automation|AI Chatbot for Canadian Businesses: Bilingual, Private and Useful|AI Chatbot for Canadian Businesses: 2027 Buyer Guide|AI chatbot for Canadian businesses: bilingual support, PIPEDA-aware design, real costs from $1,199 and a rollout plan that captures more leads.|AI chatbot for Canadian businesses;bilingual chatbot English French Canada;AI customer service Canada;chatbot development cost Canada;PIPEDA compliant chatbot;AI automation company Canada
+TLDR: An AI chatbot can answer routine questions, qualify leads and book appointments for a Canadian business around the clock in English and French. A custom chatbot typically costs $1,199 to $8,000 to build. Its value depends on the quality of the information you give it and how cleanly it hands conversations over to a person.
+
 An AI chatbot can answer routine questions, qualify leads and book appointments for a Canadian business around the clock, in English and French. A custom one typically costs $1,199 to $8,000 to build, and its value depends on the quality of the information you give it and how cleanly it hands over to a person.
 
 ## Jobs a chatbot does well for Canadian companies

@@ -1,4 +1,6 @@
 validate-saas-idea-before-building|Web Development|saas-development|How to Validate a SaaS Idea Before You Build It|How to Validate a SaaS Idea Before You Spend on Building|Validate your SaaS idea before writing code: problem interviews, landing page tests, pre-sales, concierge MVPs and clear signals that it is time to build.|how to validate a saas idea;saas idea validation;validate startup idea before building;pre-sell saas;landing page test for startup;customer discovery interviews;is my saas idea good
+TLDR: To validate a SaaS idea, prove that a specific group has the problem, cares enough to change how they work and will pay for a solution. Use problem interviews, a landing page with a clear offer, pre-sales or letters of intent and a manual concierge version. Real validation means committed money or time. A landing page costs from $399.
+
 To validate a SaaS idea, prove three things before building much software: a specific group of people has the problem, they care enough to change how they work, and they will pay for a solution. Use problem interviews, a landing page with a clear offer, pre-sales or letters of intent, and a manual or concierge version of the service. When people commit money or significant time, you have real validation; compliments and survey ticks are not enough.
 
 ## Why validation matters

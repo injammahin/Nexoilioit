@@ -1,4 +1,6 @@
 how-much-does-a-website-cost-2027|Cost & Pricing|website-development|How Much Does a Website Cost in 2027? A Clear Price Guide|How Much Does a Website Cost in 2027? Real Price Guide|How much does a website cost in 2027? See real price ranges by website type, the features that raise the bill and how to budget before you request quotes.|how much does a website cost;website cost 2027;website design price;business website cost;how much to build a website;small business website budget;website development pricing
+TLDR: Most professionally built business websites in 2027 cost $1,199 to $6,500 and take two to three weeks. A single landing page costs $399 to $2,000 and takes about a week, and an online store costs $1,599 to $12,000. Custom web applications start around $3,999. Price depends far more on what the site must do than on page count.
+
 Most professionally built business websites in 2027 cost between $1,199 and $6,500, while a single landing page runs from $399 to $2,000 and an online store from $1,599 to $12,000. The number depends far more on what the site has to do than on how many pages it has. Custom web applications sit in a different bracket and start around $3,999.
 
 ## Website cost by type in 2027

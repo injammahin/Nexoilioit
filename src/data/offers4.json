@@ -1,0 +1,1005 @@
+[
+  {
+    "slug": "restaurant-ordering-website",
+    "sol": "ecommerce-development",
+    "project": null,
+    "related": [
+      "restaurant-online-ordering-system-development",
+      "how-to-build-a-food-delivery-app",
+      "add-online-payments-to-website-cost"
+    ],
+    "title": "Restaurant Ordering Website, No Commission, from $2,749",
+    "description": "Take orders on your own site with no marketplace commission. Menu, modifiers, delivery zones, online payment and kitchen alerts. Fixed price from $2,749.",
+    "eyebrow": "Direct online ordering",
+    "h1": "A restaurant ordering website with no marketplace commission",
+    "lead": "Customers order and pay on your own website, and the money goes to your account instead of a marketplace. You get a menu you can edit, delivery and pickup rules, and alerts that reach the kitchen the moment an order lands.",
+    "price": "From $2,749",
+    "priceNote": "E-commerce base $1,599 plus online payments $650 plus email, SMS and WhatsApp alerts $500.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Marketplace fees eat your margin",
+        "Every order through an app carries a fee, and on busy weeks that adds up to a real share of your profit."
+      ],
+      [
+        "You do not own your customer list",
+        "The marketplace keeps the names, emails and order history, so you cannot invite regulars back or run your own offers."
+      ],
+      [
+        "Phone orders get written down wrong",
+        "Missed modifiers, wrong addresses and unclear totals cost you remakes and refunds during the rush."
+      ],
+      [
+        "Your menu changes faster than your listings",
+        "Sold out items, daily specials and price changes are slow to update across several apps."
+      ]
+    ],
+    "includes": [
+      "Mobile friendly menu with categories, photos and item modifiers such as size, extras and spice level",
+      "Pickup and delivery with zones, minimum order and delivery fee per zone",
+      "Online card payment straight to your own payment account",
+      "Order screen for the kitchen or counter with accept, ready and completed states",
+      "New order alerts by email, SMS or WhatsApp, plus printer friendly order tickets",
+      "Opening hours, holiday closures and a pause button for busy nights",
+      "Customer accounts with order history and reorder",
+      "Admin area to edit items, prices and availability without a developer"
+    ],
+    "steps": [
+      [
+        "Menu and rules",
+        "We collect your menu, modifiers, zones and opening hours, then confirm a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the ordering site around your brand and test it with real menu data on phones first."
+      ],
+      [
+        "Payment and alerts",
+        "We connect your payment account and set up order alerts to the people and devices you choose."
+      ],
+      [
+        "Launch and handover",
+        "We go live, train your team on the order screen, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Before you compare quotes, decide how orders will reach the kitchen. Some restaurants want a tablet on the counter, some want a printed ticket, and some just want a WhatsApp message to the manager. Each choice changes the setup, so pick one main channel and one backup. Also write down who accepts orders, who marks them ready, and what happens when the kitchen is too busy. A good ordering system mirrors how your staff already work instead of forcing a new routine on a Friday night. If your team cannot see a new order within seconds, the rest of the features will not matter much.",
+      "Delivery rules deserve real thought. List the areas you actually serve, the fee for each, and the minimum order that makes a trip worth it. Zones drawn by postcode or distance are easier to manage than a single radius, because roads and traffic are never round. If you use your own drivers, decide how they get the address and phone number. If you only offer pickup at first, that is fine and keeps the first version simpler. You can add delivery later without rebuilding, as long as the menu and order data are set up cleanly from the start.",
+      "Moving customers from marketplaces to your own site takes a little work. Put your ordering link on your Google Business Profile, your social pages, receipts and the bags you hand out. Give regulars a reason to order direct, such as a small discount or a free side, which costs less than a marketplace fee. Keep your marketplace listings running while direct orders grow, then decide later. Ask for the customer list export and admin access in writing, and make sure the code and payment account are in your name. That way the channel you build stays yours."
+    ],
+    "faqs": [
+      [
+        "Do you take a cut of each order?",
+        "No. We charge a fixed price to build the site, paid 30% at the start, 40% midway and 30% at launch. After that, the only per order cost is the normal card fee from your payment provider. There is no commission from us and no marketplace in the middle, and you own the code."
+      ],
+      [
+        "Can customers choose extras and sizes?",
+        "Yes. Each item can have modifiers such as size, extra toppings, sauces or cooking notes, with prices that adjust the total automatically. You can mark some choices as required and limit how many extras can be picked, so the kitchen gets complete, clear orders."
+      ],
+      [
+        "How does the kitchen know about new orders?",
+        "New orders appear on an order screen that runs on any tablet or computer, with a sound alert. We can also send each order by email, SMS or WhatsApp and format tickets for printing. Most restaurants pick one main channel and keep one as a backup."
+      ],
+      [
+        "Can I update the menu myself?",
+        "Yes. The admin area lets you add items, change prices, upload photos and mark dishes as sold out in a few clicks. You can also set opening hours, holiday closures and pause online orders when the kitchen is full. Changes show on the site straight away."
+      ],
+      [
+        "How long does it take to launch?",
+        "A typical build takes around four to five weeks once we have your menu, photos and delivery rules. The e-commerce base takes about three weeks, and payments and alerts add roughly a week and a half. We confirm the timeline with your fixed quote within 24 hours."
+      ]
+    ],
+    "keywords": [
+      "restaurant ordering website",
+      "online ordering system for restaurants",
+      "commission free food ordering",
+      "restaurant website with online payment",
+      "direct online ordering",
+      "restaurant delivery zones",
+      "kitchen order screen"
+    ]
+  },
+  {
+    "slug": "property-listing-website",
+    "sol": "website-development",
+    "project": "greg-deskin",
+    "related": [
+      "real-estate-agency-website-2027",
+      "real-estate-portal-development-guide",
+      "maps-location-features-app-cost"
+    ],
+    "title": "Property Listing Website with Enquiry Tracking from $3,299",
+    "description": "A property listing website with search filters, map view, agent dashboard and an enquiry pipeline so no lead is lost. Fixed price from $3,299. You own it.",
+    "eyebrow": "Property websites",
+    "h1": "A property listing website that tracks every enquiry",
+    "lead": "Buyers and tenants search your listings by price, area and type, then send an enquiry that lands in a pipeline your agents can follow up. You see which listings get interest and which enquiries are still waiting for a reply.",
+    "price": "From $3,299",
+    "priceNote": "Business website base $1,199 plus CRM and enquiry pipeline $1,600 plus email and WhatsApp alerts $500.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Enquiries sit in an inbox",
+        "Messages from the website, portals and WhatsApp end up in different places, and some never get a reply."
+      ],
+      [
+        "You cannot tell which agent followed up",
+        "There is no shared view of who called whom, when, and what was promised."
+      ],
+      [
+        "Listings are hard to keep current",
+        "Sold or let properties stay online for weeks because updating the site needs a developer."
+      ],
+      [
+        "Visitors cannot find the right property",
+        "Without filters and a map, people scroll, give up and go back to the big portals."
+      ]
+    ],
+    "includes": [
+      "Listing pages with photos, floor plans, features and location",
+      "Search filters for price, area, bedrooms, property type and sale or rent",
+      "Map view showing listings by location",
+      "Agent dashboard to add, edit and archive listings",
+      "Enquiry pipeline with stages such as new, contacted, viewing booked and closed",
+      "Email and WhatsApp alerts to the right agent when an enquiry arrives",
+      "Enquiry source tracking so you know which listing and page brought the lead",
+      "Technical setup for fast pages and search friendly listing URLs"
+    ],
+    "steps": [
+      [
+        "Listings and workflow",
+        "We map your property types, filters and how enquiries should move between agents, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the listing pages, search and map, and load a sample of your real properties for testing."
+      ],
+      [
+        "Pipeline and alerts",
+        "We set up the enquiry stages, agent assignment and alerts, and test them with your team."
+      ],
+      [
+        "Launch and training",
+        "We go live, train agents on the dashboard, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Start by listing the filters your buyers actually use. Price, area and number of bedrooms cover most searches, but your market may care about parking, pets, furnished or not, or distance to a school. Too many filters make the page slow and confusing, so pick the five or six that matter and leave the rest as listing details. Then think about how listings get added. If agents upload properties themselves, the form needs to be quick on a phone, with photo upload that handles large files. If one office manager does it all, a simpler form works fine and costs less to build.",
+      "The enquiry pipeline is where a listing site pays for itself. Decide what stages an enquiry goes through, who owns it at each stage, and how long it can wait before someone is reminded. A short list of stages, such as new, contacted, viewing booked and closed, is easier for agents to keep up to date than a long one. Make sure every enquiry records the listing it came from and the page or campaign that brought the visitor. After a few months, that data shows which properties and channels bring serious buyers, which helps you spend marketing money with more confidence.",
+      "If you also list on the big property portals, ask how listings will stay in sync. Some portals accept a feed, others need manual entry, and that affects both cost and workload. Plan for sold and let properties too: you may want to keep them online with a clear label, because they show your track record and still attract searches. Check that each listing has its own clean URL and title, since those pages are what people find on Google. Finally, confirm that you own the domain, hosting account and code, so you can change providers later without losing your listings."
+    ],
+    "faqs": [
+      [
+        "Can agents add listings themselves?",
+        "Yes. Each agent can log in to a dashboard, add a property with photos and details, and mark it as available, under offer, sold or let. You can limit what each agent can edit, so only managers can delete listings or change other agents' properties."
+      ],
+      [
+        "How do enquiries reach the right agent?",
+        "Each listing has an assigned agent. When someone enquires, the enquiry goes into the pipeline under that agent and an alert goes out by email or WhatsApp. If a listing has no agent, it can go to a shared office queue for a manager to assign."
+      ],
+      [
+        "Will the site show a map of properties?",
+        "Yes. Listings appear on a map so visitors can browse by location, and each listing page can show its own map. We use a standard mapping service, which may have its own usage fees at high traffic, and we explain those before you decide."
+      ],
+      [
+        "Have you built property or real estate sites before?",
+        "We built a lead focused website for Greg Deskin, a mortgage broker in California, with pre-approval flows and loan guides. You can read the case study on our work page. A listing site uses the same lead capture thinking, with search, listings and an enquiry pipeline added."
+      ],
+      [
+        "How is payment handled?",
+        "You get a fixed price before we start. You pay 30% to begin, 40% at the midway review and 30% at launch. There are no hourly surprises, and you own all the code, the domain and the content when the project is done."
+      ]
+    ],
+    "keywords": [
+      "property listing website",
+      "real estate website with enquiry tracking",
+      "property website with map search",
+      "real estate agent dashboard",
+      "property enquiry management",
+      "real estate lead pipeline"
+    ]
+  },
+  {
+    "slug": "quote-calculator-for-business",
+    "sol": "web-application-development",
+    "project": null,
+    "related": [
+      "ai-quote-generator-for-service-businesses",
+      "lead-capture-form-best-practices",
+      "web-app-development-cost-by-feature"
+    ],
+    "title": "Instant Quote Calculator for Your Website from $4,499",
+    "description": "Let visitors price their own job with an instant quote calculator: options, pricing rules, lead capture and an emailed quote. Fixed price from $4,499.",
+    "eyebrow": "Instant quotes",
+    "h1": "An instant quote calculator for your business",
+    "lead": "Visitors pick the service and options they need and see a price straight away, like the calculator on our own pricing page. You get the lead with every choice they made, and they get the quote by email.",
+    "price": "From $4,499",
+    "priceNote": "Web application base $3,999 plus email, SMS and WhatsApp alerts $500 for quote emails and new lead alerts.",
+    "cta": "Price my calculator",
+    "signs": [
+      [
+        "You answer the same pricing question all day",
+        "Most enquiries start with how much, and your team spends hours writing quotes for people who never reply."
+      ],
+      [
+        "Visitors leave without contacting you",
+        "People want a rough number before they talk to anyone, and a contact form alone does not give them one."
+      ],
+      [
+        "Quotes vary depending on who writes them",
+        "Different staff use different rates and forget extras, so prices are inconsistent and margins slip."
+      ],
+      [
+        "You cannot tell which services people want",
+        "Without a record of what visitors priced, you are guessing about demand."
+      ]
+    ],
+    "includes": [
+      "Step by step calculator with services, options, quantities and add-ons",
+      "Pricing rules you control, such as minimums, bundles, rush fees and per unit rates",
+      "Live price that updates as visitors change their choices",
+      "Lead capture form that saves every option the visitor selected",
+      "Branded quote emailed to the visitor and a new lead alert to your team",
+      "Admin area to change prices and options without a developer",
+      "Lead list with export, so you can follow up or move leads to your CRM",
+      "Embeddable on your existing website or as its own page"
+    ],
+    "steps": [
+      [
+        "Pricing logic",
+        "We turn your price list and rules into a clear spec, check edge cases with you, and send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the calculator screens and pricing engine, then test them against quotes you have already sent."
+      ],
+      [
+        "Emails and leads",
+        "We set up the emailed quote, team alerts and lead list, and connect your website."
+      ],
+      [
+        "Launch and handover",
+        "We go live, show you how to update prices, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "The hard part of a quote calculator is not the screens. It is writing down your pricing so a computer can follow it. Gather five or ten real quotes you have sent and look at how you reached each number. Note the base price, what changes it, and the cases where you add a minimum or a rush fee. If a price depends on a site visit or a judgment call, say so. Those items can show a range or a starting price instead of an exact figure. Being honest about what can be priced online keeps the calculator useful without overpromising.",
+      "Decide when to ask for contact details. If you ask before showing any price, many visitors leave. If you never ask, you get no leads. A common middle ground is to show the price as people choose options, then ask for an email to send the full quote with a breakdown. Keep the form short: name, email and phone are usually enough, because the calculator already captured the details of the job. Make sure every quote lands somewhere your team checks daily, with every option saved, so follow up calls start from facts instead of from scratch.",
+      "Plan who will keep the prices current. Costs change, and a calculator showing last year's rates creates awkward calls. An admin screen where you edit prices and options yourself is worth it if you change prices more than once or twice a year. Also think about where the calculator lives. It can sit on your existing website as an embedded widget or run as its own page that you link to from ads and emails. Either way, track how many visitors start it, how many finish, and which options they choose. That shows where people drop off and what to simplify."
+    ],
+    "faqs": [
+      [
+        "Is this like the calculator on your pricing page?",
+        "Yes, the idea is the same. On our pricing page you pick a service and modules and see a price straight away. We build the same kind of tool for your business, with your services, options and pricing rules, and your branding."
+      ],
+      [
+        "Can it handle complicated pricing?",
+        "Most pricing can be written as rules: per unit rates, tiers, minimums, bundles, discounts and fees. We work through your real quotes with you first. If some items need a site visit or a judgment call, the calculator can show a starting price or a range for those parts."
+      ],
+      [
+        "Can I change prices later without a developer?",
+        "Yes. The admin area lets you edit prices, options and rules, and turn services on or off. Changes show on the calculator straight away. Larger changes, such as a new type of pricing rule, may need a small development update, and we would quote that separately."
+      ],
+      [
+        "Does it work with my current website?",
+        "Usually yes. The calculator can be embedded on most websites, including WordPress and custom sites, or run as its own page that you link to. Leads can be exported, and connecting them directly to a CRM can be added as an integration."
+      ],
+      [
+        "How do payments and ownership work?",
+        "You get a fixed price before work starts. You pay 30% to begin, 40% midway and 30% at launch. You own all the code, so you can host it where you like and change developers later if you ever need to."
+      ]
+    ],
+    "keywords": [
+      "quote calculator for website",
+      "instant quote calculator",
+      "online price calculator for business",
+      "quote builder software",
+      "service pricing calculator",
+      "lead capture calculator",
+      "custom quote form"
+    ]
+  },
+  {
+    "slug": "booking-deposit-system",
+    "sol": "web-application-development",
+    "project": "monty-tutor",
+    "related": [
+      "booking-app-development-cost",
+      "salon-and-spa-website-booking-2027",
+      "tutoring-centre-website-2027"
+    ],
+    "title": "Online Booking and Deposit System from $6,049",
+    "description": "Online booking with deposits for salons, tutors and trainers: staff calendars, Stripe deposits, reminders and no-show rules. Fixed price from $6,049.",
+    "eyebrow": "Bookings and deposits",
+    "h1": "An online booking and deposit system for salons, tutors and trainers",
+    "lead": "Clients pick a service, a staff member and a time, then pay a deposit to secure the slot. Reminders go out automatically, and your no-show rules decide what happens to the deposit.",
+    "price": "From $6,049",
+    "priceNote": "Web application base $3,999 plus booking and scheduling $900 plus online payments $650 plus reminders and alerts $500.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "No-shows cost you paid hours",
+        "An empty chair or a missed session is time you cannot sell again, and without a deposit there is no cost to the client for skipping."
+      ],
+      [
+        "Booking happens in messages",
+        "Back and forth on WhatsApp or Instagram to find a time wastes hours each week and leads to double bookings."
+      ],
+      [
+        "Staff calendars do not match",
+        "Each person keeps their own diary, so the front desk cannot see who is free."
+      ],
+      [
+        "Booking tools do not fit your rules",
+        "Off the shelf apps force their own deposit, cancellation or package rules on your business."
+      ]
+    ],
+    "includes": [
+      "Service menu with duration, price and deposit amount per service",
+      "Staff calendars with working hours, breaks and time off",
+      "Online booking that only shows real free slots",
+      "Deposits or full payment through Stripe at the time of booking",
+      "Email and SMS reminders before each appointment",
+      "Cancellation and no-show rules, such as keeping the deposit inside a set window",
+      "Client accounts with booking history and easy rescheduling",
+      "Admin view of all bookings, payments and staff schedules"
+    ],
+    "steps": [
+      [
+        "Services and rules",
+        "We list your services, staff, deposits and cancellation rules, then confirm a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the booking flow and staff calendars and test them with your real services and hours."
+      ],
+      [
+        "Payments and reminders",
+        "We connect Stripe, set up reminders, and run test bookings, cancellations and no-shows."
+      ],
+      [
+        "Launch and handover",
+        "We go live, train your staff, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Write your deposit and cancellation rules down before you look at any software. How much is the deposit for each service? Is it a fixed amount or a percentage? How late can a client cancel and still get it back, and does rescheduling count as cancelling? What happens if you cancel? Clear rules shown at the moment of booking reduce arguments later, because the client agreed to them when they paid. Keep the rules simple enough to fit in two sentences. If you need exceptions for loyal clients, give staff a way to refund or waive a deposit by hand.",
+      "Next, think about how your calendar really works. A salon may have services that need a specific stylist or a room. A tutor may offer packages of ten sessions paid upfront. A trainer may run small group classes with a maximum number of spots. Each of these changes how free slots are worked out, so list them early. Also decide whether clients can pick a staff member or just a time. Letting people choose a favorite person helps loyalty, while showing any available person fills more of the calendar. Many businesses offer both, with any available as the default.",
+      "Reminders do a lot of the work of reducing no-shows. A message a day before and another a few hours before, with a link to reschedule, catches many people who simply forgot. SMS reaches people faster than email but costs a small amount per message, so ask how those costs are passed on. Check that Stripe payouts go to your own account and that refunds can be issued from the admin screen. Finally, make sure you can export your client list and booking history at any time. Your client data is one of the most valuable things your business owns."
+    ],
+    "faqs": [
+      [
+        "Can each service have a different deposit?",
+        "Yes. Each service can have its own deposit, either a fixed amount or a percentage, or require full payment upfront. Some services can be free to book. Deposits are taken through Stripe at the time of booking and paid into your own Stripe account."
+      ],
+      [
+        "What happens when a client does not show up?",
+        "You set the rules. A common setup keeps the deposit if a client cancels inside a set window or does not show, and refunds it if they cancel earlier. Staff can mark a booking as a no-show, and they can still waive or refund a deposit by hand when needed."
+      ],
+      [
+        "Does it work for group classes and packages?",
+        "Yes, with some planning. Group classes can have a maximum number of spots, and packages can let clients buy a set number of sessions and book them over time. These rules affect how the calendar works, so we include them in the spec and the fixed price from the start."
+      ],
+      [
+        "Have you built booking systems before?",
+        "Yes. We built Monty Tutor, a tutoring brand with packages and online booking. You can read the case study on our work page. This system uses the same booking approach, with staff calendars, deposits and no-show rules added for salons, tutors and trainers."
+      ],
+      [
+        "How do payment and ownership work?",
+        "You get a fixed price before we start. You pay 30% at the start, 40% midway and 30% at launch. Stripe charges its normal card fees on deposits, and SMS reminders have a small per message cost. You own the code and all your client data."
+      ]
+    ],
+    "keywords": [
+      "online booking system with deposits",
+      "salon booking software",
+      "tutor booking system",
+      "personal trainer booking app",
+      "Stripe deposit booking",
+      "no-show protection",
+      "appointment reminders"
+    ]
+  },
+  {
+    "slug": "wholesale-stock-invoice-software",
+    "sol": "erp-development",
+    "project": null,
+    "related": [
+      "inventory-management-software-development-cost",
+      "b2b-wholesale-ordering-portal-development",
+      "crm-vs-erp-which-does-your-business-need"
+    ],
+    "title": "Stock and Invoice Software for Wholesalers from $7,999",
+    "description": "Stock and invoice software for wholesalers: batches, multiple warehouses, purchase orders, invoices, credit limits and statements. Fixed price from $7,999.",
+    "eyebrow": "Wholesale software",
+    "h1": "Stock and invoice software for wholesalers",
+    "lead": "One system tracks what you have in each warehouse, what you have ordered from suppliers and what every customer owes. Invoices, credit limits and statements come from the same stock data, so the numbers agree.",
+    "price": "From $7,999",
+    "priceNote": "ERP base $7,999 includes three modules: stock and warehouses, purchasing, and invoicing with customer accounts.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Stock counts never match the system",
+        "Spreadsheets and memory disagree, so you sell items you do not have or reorder items you already have."
+      ],
+      [
+        "You cannot tell which batch went where",
+        "Without batch or expiry tracking, recalls and returns turn into a day of searching."
+      ],
+      [
+        "Customers go over their credit",
+        "Orders keep shipping to accounts that are already late paying, and no one notices until month end."
+      ],
+      [
+        "Statements take days to prepare",
+        "Pulling invoices, payments and credits together for each customer is slow and error prone."
+      ]
+    ],
+    "includes": [
+      "Product catalog with units, pack sizes, price lists and customer specific prices",
+      "Stock by warehouse with transfers, adjustments and stock counts",
+      "Batch and expiry tracking from receiving to delivery",
+      "Purchase orders, supplier receiving and reorder alerts",
+      "Sales orders, delivery notes and invoices from the same record",
+      "Customer credit limits with warnings or blocks on new orders",
+      "Customer statements, payments received and aging of overdue balances",
+      "Roles so warehouse, sales and accounts staff see what they need"
+    ],
+    "steps": [
+      [
+        "Process review",
+        "We walk through how stock, orders and payments move today, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the stock, purchasing and invoicing modules and review them with you at each milestone."
+      ],
+      [
+        "Data and testing",
+        "We import your products, customers and opening stock, then run real orders through the system with your team."
+      ],
+      [
+        "Launch and handover",
+        "We go live, train each team, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Start with the stock you hold, not the screens you want. List how you count products: by unit, case, carton or pallet, and whether you sell in mixed units. Note which products need batch numbers or expiry dates, and which do not. Write down every warehouse or storage area and how stock moves between them. These details shape the database, and getting them right early is much cheaper than changing them later. If your team already uses product codes, keep them. Staff who recognize the codes will trust the new system faster and make fewer mistakes during the switch.",
+      "Credit control is often where wholesalers lose the most money quietly. Decide what should happen when a customer reaches their limit or has invoices past due. Some businesses show a warning and let a manager approve the order. Others block new orders until payment arrives. Either works, as long as the rule is written down and applied the same way every time. Statements should show invoices, payments, credit notes and the age of each balance, so your accounts team can chase the oldest money first. If you use separate accounting software, ask early how invoices and payments will sync, or whether you will export them.",
+      "Plan the switch over carefully. Pick a quiet week, do a full stock count, and load those figures as opening stock. Import customers with their current balances and credit limits, and suppliers with their open purchase orders. Run old and new systems side by side for a short time if you can, so you can compare totals. Train each team on the screens they use, not the whole system. Finally, check that you own the code and the data, and that you can export everything. A system that runs your stock and money should never be locked to one vendor."
+    ],
+    "faqs": [
+      [
+        "Can it handle several warehouses?",
+        "Yes. Stock is tracked per warehouse or storage location, with transfers between them, adjustments and stock counts. Each order can ship from a chosen warehouse, and reports show stock levels across all locations or one at a time. Low stock alerts can also be set per warehouse."
+      ],
+      [
+        "Do you track batches and expiry dates?",
+        "Yes, for the products that need it. Batch numbers and expiry dates are recorded when stock is received and followed through to the delivery note and invoice. That lets you see which customers received a batch if you ever need to handle a return or recall."
+      ],
+      [
+        "What happens when a customer goes over their credit limit?",
+        "You choose the rule. The system can warn the sales team and ask for a manager to approve, or block new orders until the balance is paid. Overdue invoices can count toward the limit, so customers who are late paying are caught early."
+      ],
+      [
+        "Can it work with our accounting software?",
+        "Often yes. Invoices and payments can be exported in a format your accountant can import, and a direct connection can be added as a third party integration if your accounting software has an API. We confirm the right approach during the process review."
+      ],
+      [
+        "How are payments and ownership handled?",
+        "You get a fixed price before we start. You pay 30% at the start, 40% midway and 30% at launch. The ERP base includes three modules, and more modules can be added later. You own all the code and your data."
+      ]
+    ],
+    "keywords": [
+      "wholesale inventory software",
+      "stock and invoice software",
+      "wholesale distribution software",
+      "multi warehouse inventory system",
+      "batch and expiry tracking",
+      "customer credit limit software",
+      "customer statements software"
+    ]
+  },
+  {
+    "slug": "staff-attendance-leave-system",
+    "sol": "erp-development",
+    "project": null,
+    "related": [
+      "hr-payroll-software-development-cost",
+      "crm-vs-erp-which-does-your-business-need",
+      "offline-mode-app-development-cost"
+    ],
+    "title": "Staff Attendance and Leave System for Small Companies",
+    "description": "Staff check in by phone with location or QR, managers approve leave, and monthly reports export to payroll. Fixed price from $7,999, and you own the code.",
+    "eyebrow": "Attendance and leave",
+    "h1": "A staff attendance and leave system for small companies",
+    "lead": "Staff check in from their phone using location or a QR code, request leave in a few taps, and managers approve it from one screen. At the end of the month you get attendance reports and a file ready for payroll.",
+    "price": "From $7,999",
+    "priceNote": "ERP base $7,999 includes three modules: attendance and shifts, leave and approvals, and reports with payroll export.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Attendance lives on paper or WhatsApp",
+        "Sign in sheets and messages are easy to fake and hard to total at month end."
+      ],
+      [
+        "Leave requests get lost",
+        "Requests arrive by message or email, and no one is sure who approved what or how many days are left."
+      ],
+      [
+        "Payroll takes days to prepare",
+        "Someone has to collect late arrivals, overtime and leave by hand before salaries can be worked out."
+      ],
+      [
+        "Shifts change and no one knows",
+        "Rotas are shared as images, so staff come in at the wrong time or not at all."
+      ]
+    ],
+    "includes": [
+      "Check in and check out by phone with location check or QR code at the site",
+      "Shift and rota planning with late arrival and early leave rules",
+      "Leave types, balances and carry over rules for each staff member",
+      "Leave requests and approvals with notifications to managers and staff",
+      "Manager view of who is in, late, absent or on leave today",
+      "Monthly attendance reports by person, team and site",
+      "Payroll export with worked days, overtime and unpaid leave",
+      "Roles for staff, managers and HR or admin"
+    ],
+    "steps": [
+      [
+        "Policy review",
+        "We go through your shifts, leave policy and payroll needs, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the check in, shifts, leave and reports modules, with milestone reviews along the way."
+      ],
+      [
+        "Pilot",
+        "We run the system with one team or site first, fix what they find, and load all staff."
+      ],
+      [
+        "Launch and handover",
+        "We roll out to everyone, train managers, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Write your attendance and leave policy down in plain rules before building anything. How late is late? Is there a grace period? How is overtime counted, and does it need approval? What leave types do you offer, how many days does each person get, and do unused days carry over? Many small companies discover that their policy was never fully written down, and different managers apply it differently. Getting the rules agreed first is the most useful part of the project, because the software can only be as fair and consistent as the rules you give it.",
+      "Choose the check in method that fits your workplace. Location check in works well when staff arrive at a known site and carry smartphones, but it needs a reasonable radius, because phone location can drift indoors. A QR code at the entrance is simple and harder to fake from home, as long as the code changes or is checked against location. For field staff who start at customer sites, location at check in with a note may be enough. Ask what happens when a phone has no signal, and whether a manager can correct a missed check in with a reason recorded.",
+      "Think about payroll from the start. Find out exactly what your payroll process or accountant needs each month: worked days, hours, overtime, late deductions and unpaid leave, in a specific file layout. Building the export to match saves hours every month. Also consider privacy. Staff should know what is recorded, such as location only at check in and not all day, and who can see it. Keep access limited by role, so managers see their own team. Finally, make sure you own the data and can export it, because attendance records may be needed for disputes or audits years later."
+    ],
+    "faqs": [
+      [
+        "How do staff check in?",
+        "Staff open the system on their phone and check in. You can require their location to be within a set distance of the workplace, scan a QR code at the site, or both. There is no app store download needed for the mobile web version, which keeps rollout simple."
+      ],
+      [
+        "Does it track location all day?",
+        "No. By default, location is recorded only at the moment of check in and check out, to confirm the person is at the right site. We recommend telling staff clearly what is recorded and who can see it, and we can show that notice inside the system."
+      ],
+      [
+        "Can it handle different shifts and sites?",
+        "Yes. You can set up shifts, rotas and several work sites, each with its own location or QR code. Late arrival, early leave and overtime rules apply per shift, and managers see who is in, late or absent at each site."
+      ],
+      [
+        "Will it connect to our payroll?",
+        "The system produces a monthly payroll export with worked days, overtime and leave, laid out to match what your payroll process or accountant needs. If you want full salary calculation and payslips inside the system, an HR and payroll module can be added and quoted separately."
+      ],
+      [
+        "How do payments and ownership work?",
+        "You get a fixed price before we start, paid 30% at the start, 40% midway and 30% at launch. The ERP base includes three modules. You own all the code and the attendance data, and you can host it wherever you prefer."
+      ]
+    ],
+    "keywords": [
+      "staff attendance system",
+      "leave management system",
+      "employee attendance app",
+      "QR code attendance",
+      "GPS check in for staff",
+      "leave approval software",
+      "attendance payroll export"
+    ]
+  },
+  {
+    "slug": "membership-website-monthly-payments",
+    "sol": "saas-development",
+    "project": null,
+    "related": [
+      "how-to-build-a-membership-website",
+      "subscription-billing-feature-cost",
+      "gym-website-membership-signups-2027"
+    ],
+    "title": "Membership Website with Monthly Payments from $7,599",
+    "description": "A membership website with plans, Stripe subscriptions, member-only content, free trials, cancellations and failed payment emails. Fixed price from $7,599.",
+    "eyebrow": "Paid memberships",
+    "h1": "A membership website with monthly payments",
+    "lead": "Members choose a plan, pay monthly or yearly through Stripe, and get access to the content and features their plan includes. Trials, upgrades, cancellations and failed payments are handled without you chasing anyone by hand.",
+    "price": "From $7,599",
+    "priceNote": "SaaS product base $6,399 plus subscriptions and billing $1,200.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "You collect payments by hand",
+        "Bank transfers and payment links each month mean reminders, mismatched names and members who quietly stop paying."
+      ],
+      [
+        "Plugins keep breaking",
+        "A stack of membership, payment and content plugins fights itself after every update."
+      ],
+      [
+        "Platform fees grow with you",
+        "Hosted membership platforms take a share or charge more as your member count rises."
+      ],
+      [
+        "You cannot offer the plans you want",
+        "Your tool does not support the mix of trials, tiers, yearly plans or team memberships your members ask for."
+      ]
+    ],
+    "includes": [
+      "Plans and tiers with monthly and yearly pricing",
+      "Stripe subscriptions with card payments and automatic renewals",
+      "Free trials and coupon codes",
+      "Member-only content and features locked by plan",
+      "Member account area to upgrade, downgrade, update cards and cancel",
+      "Failed payment emails and retries before access is paused",
+      "Admin dashboard with members, plans, revenue and cancellations",
+      "Welcome, renewal and cancellation emails"
+    ],
+    "steps": [
+      [
+        "Plans and access",
+        "We map your plans, what each one unlocks, and your trial and cancellation rules, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the member area, content access and admin dashboard, with milestone reviews."
+      ],
+      [
+        "Billing and emails",
+        "We connect Stripe, set up trials, renewals and failed payment emails, and test every billing case."
+      ],
+      [
+        "Launch and handover",
+        "We go live, help move existing members over, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Before building, be clear about what members are paying for. Is it content such as videos, articles and downloads, access to a community, tools, or a mix? Each plan should unlock something easy to explain in one line. Two or three plans are usually enough to start, with yearly pricing as an option for people who want to commit. Write down what happens when someone upgrades or downgrades mid month, because Stripe can handle prorating, but you need to choose the rule. Simple plans are easier to sell, easier to support and cheaper to build.",
+      "Failed payments are the quiet reason many memberships shrink. Cards expire, banks decline charges and people forget to update details. A good setup retries the payment a few times, emails the member with a link to update their card, and only pauses access after a grace period you choose. Cancellations deserve the same care. Let members cancel themselves, without having to email you, and ask one short question about why. Their answers tell you what to fix. You can also offer a pause option, which some members prefer to cancelling outright, and which keeps them easier to win back.",
+      "If you already have members on another platform or on manual payments, plan the move. Existing Stripe subscriptions can often be kept, while members paying by other means will need to sign up again with a card. Give them notice, a clear link and a reason to switch, such as keeping their current price. Check what your current platform lets you export, including member lists and content. Make sure the Stripe account is in your business name, so revenue and customer records stay yours. Finally, confirm you own the code, so your membership business is not tied to a single provider."
+    ],
+    "faqs": [
+      [
+        "Do you take a share of membership revenue?",
+        "No. You pay a fixed price for the build, 30% at the start, 40% midway and 30% at launch. Payments go to your own Stripe account, and the only per payment cost is Stripe's normal fee. There is no revenue share and you own the code."
+      ],
+      [
+        "Can I offer free trials and coupons?",
+        "Yes. Plans can include a free trial of a set number of days, with or without a card upfront. Coupon codes can give a percentage or fixed discount for a first payment, a few months or the life of the subscription."
+      ],
+      [
+        "What happens when a payment fails?",
+        "Stripe retries the charge on a schedule, and the member gets an email with a link to update their card. If the payment still fails after the grace period you choose, access is paused until they pay. You see all failed payments in the admin dashboard."
+      ],
+      [
+        "Can members cancel without contacting me?",
+        "Yes. Members can cancel, change plans or update their card from their account area. When they cancel, access can continue until the end of the period they paid for. You can ask a short reason for cancelling and offer a pause option instead."
+      ],
+      [
+        "Can you move my existing members?",
+        "Usually yes. Member lists and content can be imported, and existing Stripe subscriptions can often be kept as they are. Members on other payment methods will need to add a card. Data migration is a separate module, and we include it in the quote if you need it."
+      ]
+    ],
+    "keywords": [
+      "membership website with monthly payments",
+      "Stripe subscription website",
+      "paid membership site",
+      "member only content website",
+      "recurring billing website",
+      "membership site development",
+      "subscription website builder alternative"
+    ]
+  },
+  {
+    "slug": "online-exam-certificate-system",
+    "sol": "lms-development",
+    "project": "bd3schools",
+    "related": [
+      "lms-development-cost",
+      "how-to-build-online-course-platform",
+      "school-management-system-development-cost"
+    ],
+    "title": "Online Exam and Certificate System from $7,699",
+    "description": "Online exams and verifiable certificates for training centers: question banks, timed exams, auto-grading and QR code certificates. Fixed price from $7,699.",
+    "eyebrow": "Exams and certificates",
+    "h1": "An online exam and certificate system for training centers",
+    "lead": "Build question banks, run timed exams online and grade them automatically. Students who pass get a certificate with a QR code that anyone can scan to check it is real.",
+    "price": "From $7,699",
+    "priceNote": "LMS base $6,399 plus exams and certificates $1,300.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Marking takes your trainers days",
+        "Paper or emailed exams are marked by hand, and results reach students late."
+      ],
+      [
+        "Certificates are easy to fake",
+        "A PDF with a signature can be edited, and employers have no quick way to check it."
+      ],
+      [
+        "Exam papers repeat",
+        "Every group sees the same questions, so answers get shared between cohorts."
+      ],
+      [
+        "Results are scattered",
+        "Scores sit in spreadsheets, and pulling a report for an auditor or partner takes hours."
+      ]
+    ],
+    "includes": [
+      "Question banks by course and topic, with multiple choice, true or false and short answer questions",
+      "Exams that draw random questions from the bank for each student",
+      "Timed exams with start windows, attempt limits and auto submit",
+      "Automatic grading with pass marks and instant or delayed results",
+      "Manual marking screen for written answers",
+      "Certificates generated on pass with a unique ID and QR code",
+      "Public verification page that confirms a certificate is genuine",
+      "Results reports by student, course, cohort and question"
+    ],
+    "steps": [
+      [
+        "Exam rules",
+        "We go through your courses, question types, pass marks and certificate design, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build question banks, exams, grading and certificates, with milestone reviews."
+      ],
+      [
+        "Pilot exam",
+        "We load real questions and run a pilot exam with a small group to check timing and grading."
+      ],
+      [
+        "Launch and handover",
+        "We go live, train your staff, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Start with your question bank. Gather the questions you already use and tag each one by course, topic and difficulty. A bank that is three or four times larger than one exam lets the system draw a different paper for each student, which makes sharing answers much less useful. Decide which question types you need. Multiple choice and true or false can be graded automatically, while written answers need a trainer to mark them. If your exams are regulated by an outside body, check their rules on question formats, time limits and retakes before you design anything.",
+      "Think honestly about exam security. Online exams cannot be made impossible to cheat, but they can be made harder. Random questions, shuffled answers, a strict time limit and a fixed start window cover most needs. Some centers also require exams to be taken at the center on their computers, which is the simplest way to control conditions. Webcam proctoring exists, but it adds cost, raises privacy concerns and frustrates students with weak connections, so only add it if your accreditation requires it. Write down your retake policy too, including how many attempts are allowed and how long students must wait between them.",
+      "Certificates are only valuable if people trust them. Each certificate should carry a unique ID and a QR code that opens a verification page on your own domain, showing the name, course, date and status. If you ever need to revoke a certificate, the page should show that clearly. Decide what data the verification page shows, because it is public. For reporting, list the questions you get asked by auditors, partners and employers, such as pass rates by course or cohort, and make sure those reports are built in. Finally, confirm that you own the code and the student records."
+    ],
+    "faqs": [
+      [
+        "How do certificates get verified?",
+        "Each certificate has a unique ID and a QR code. Scanning the code or entering the ID opens a verification page on your website that shows the student name, course, date and whether the certificate is valid. If you revoke a certificate, the page shows that it is no longer valid."
+      ],
+      [
+        "Can each student get different questions?",
+        "Yes. Exams can draw a set number of random questions from each topic in the bank, and shuffle answer order. For this to work well, your bank should hold several times more questions than one exam uses. We can help you import your existing questions."
+      ],
+      [
+        "Can trainers mark written answers?",
+        "Yes. Multiple choice and true or false questions are graded automatically. Short answer and written questions go to a marking screen where trainers score them and add feedback. The final result and certificate are issued once all marking is done."
+      ],
+      [
+        "Have you built education platforms before?",
+        "Yes. We built the Virtual University of Yahweh, a full online school with separate experiences for admins, teachers, staff, students and parents, and a site for Ascent Training Center, a CNA and home health training school in New York. Both case studies are on our work page."
+      ],
+      [
+        "How do payments and ownership work?",
+        "You get a fixed price before we start, paid 30% at the start, 40% midway and 30% at launch. You own all the code, the question banks and the student records, and you can host the system wherever you choose."
+      ],
+      [
+        "Have you built an exam system before?",
+        "Yes. bd3schools is our own exam platform in Bangladesh: a large question bank, scheduled live exams, instant auto-grading, national ranking and personal analytics. We build and run it ourselves, so the exam engine your training centre gets is already tested by real learners every day."
+      ]
+    ],
+    "keywords": [
+      "online exam system",
+      "certificate verification system",
+      "QR code certificates",
+      "online exam software for training centers",
+      "auto graded exams",
+      "question bank software",
+      "training center certification software"
+    ]
+  },
+  {
+    "slug": "courier-delivery-tracking-system",
+    "sol": "web-application-development",
+    "project": "beyond-borders",
+    "related": [
+      "logistics-fleet-management-software-development",
+      "ai-for-logistics-dispatch-planning",
+      "maps-location-features-app-cost"
+    ],
+    "title": "Delivery Tracking System for Local Couriers from $4,499",
+    "description": "Delivery tracking for local couriers: order intake, a rider web app, live status links, proof of delivery and COD reconciliation. Fixed price from $4,499.",
+    "eyebrow": "Courier software",
+    "h1": "A delivery tracking system for local couriers",
+    "lead": "Take orders from merchants, assign them to riders, and send customers a link that shows live status. Riders capture proof of delivery and cash collected, so you can settle with merchants and pay riders from the same records.",
+    "price": "From $4,499",
+    "priceNote": "Web application base $3,999 plus email, SMS and WhatsApp alerts $500 for customer status updates.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "Customers keep calling to ask where their parcel is",
+        "Your team spends the day answering status calls instead of moving parcels."
+      ],
+      [
+        "Cash on delivery does not add up",
+        "Riders hand in cash at the end of the day, and matching it to orders is slow and disputed."
+      ],
+      [
+        "Delivery disputes have no proof",
+        "When a customer says a parcel never arrived, you have nothing to show."
+      ],
+      [
+        "Orders arrive in every format",
+        "Merchants send orders by WhatsApp, phone and spreadsheet, and someone retypes them all."
+      ]
+    ],
+    "includes": [
+      "Order intake by merchant portal, bulk upload or your own staff",
+      "Dispatch board to assign orders to riders by area",
+      "Rider mobile web app for pickups, deliveries and status updates",
+      "Live status links for customers by SMS, WhatsApp or email",
+      "Proof of delivery with photo, signature or delivery code",
+      "Cash on delivery tracking per order and per rider",
+      "Daily cash reconciliation and merchant settlement reports",
+      "Rider payout reports by delivery count, distance band or fixed rate"
+    ],
+    "steps": [
+      [
+        "Operations review",
+        "We map how orders, riders, cash and payouts move today, then send a fixed price within 24 hours."
+      ],
+      [
+        "Design and build",
+        "We build the merchant, dispatch and rider screens, testing the rider app on low cost phones."
+      ],
+      [
+        "Pilot",
+        "We run the system with a few riders and merchants, fix what they find, and adjust status messages."
+      ],
+      [
+        "Launch and handover",
+        "We roll out to all riders, train your dispatch team, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "Start with your riders, because the system only works if they use it on the road. Most local couriers do well with a mobile web app that opens in the phone browser, needs no app store install, and works on low cost phones. Keep the rider screens to a few big buttons: picked up, out for delivery, delivered, failed with a reason. Every extra field slows them down. Ask what happens when signal drops, and make sure status updates are saved and sent once the phone reconnects. A short pilot with a handful of riders will show more problems than any planning meeting.",
+      "Cash on delivery is usually where the money leaks. Each order should record the amount to collect, the amount the rider marks as collected, and the rider who collected it. At the end of the day, the system should show what each rider owes, so handover is a quick check instead of an argument. From the same data, you can produce merchant settlement reports showing collected amounts, your fees and the balance to pay out. Decide how often you settle with merchants and riders, and what deductions apply, so those rules can be built in from the start.",
+      "Customer status links reduce support calls, but only if the statuses mean something. Pick a small set, such as order received, picked up, out for delivery, delivered or failed, and send a message at the moments customers care about. SMS and WhatsApp messages carry a small cost each, so choose which updates are worth sending. Live map tracking of riders is possible, but it uses more battery and data and raises privacy questions, so many couriers start with status updates and add maps later. Finally, make sure merchants can see their own orders, and that you own the code and data."
+    ],
+    "faqs": [
+      [
+        "Do riders need to install an app?",
+        "Not for the first version. The rider app runs in the phone browser as a mobile web app, so riders open a link and log in. It works on low cost Android phones. A native iOS and Android app can be added later if you need features such as background location."
+      ],
+      [
+        "How does proof of delivery work?",
+        "When a rider marks an order delivered, they can take a photo, collect a signature on screen, or enter a code the customer received. The proof is stored with the order, with the time, so your team can answer disputes quickly."
+      ],
+      [
+        "Can it handle cash on delivery?",
+        "Yes. Each order records the amount to collect and what the rider marked as collected. Daily reports show how much cash each rider should hand in, and merchant settlement reports show collections, your fees and the balance due to each merchant."
+      ],
+      [
+        "Have you built logistics software before?",
+        "We built Beyond Borders and Cargo, a concept site for a truck delivery company with a booking widget and a shipment tracking page. It is a concept build, not a live client, and you can see it on our work page. A courier system adds riders, proof of delivery and cash handling."
+      ],
+      [
+        "How do payments and ownership work?",
+        "You get a fixed price before we start, paid 30% at the start, 40% midway and 30% at launch. SMS and WhatsApp messages have small per message costs from the provider. You own all the code and the order data."
+      ]
+    ],
+    "keywords": [
+      "courier delivery tracking system",
+      "local courier software",
+      "rider app for deliveries",
+      "proof of delivery app",
+      "cash on delivery reconciliation",
+      "delivery status tracking link",
+      "courier management software"
+    ]
+  },
+  {
+    "slug": "ai-assistant-company-documents",
+    "sol": "ai-automation",
+    "project": null,
+    "related": [
+      "build-rag-chatbot-on-company-documents",
+      "prompting-rag-or-fine-tuning-project-budget",
+      "ai-chatbot-for-website-cost-2027"
+    ],
+    "title": "AI Assistant Trained on Your Company Documents from $1,899",
+    "description": "An AI assistant that answers from your PDFs, Docs and Notion with sources, team access control and human handover. Running costs explained. From $1,899.",
+    "eyebrow": "Internal AI assistant",
+    "h1": "An AI assistant trained on your company documents",
+    "lead": "Your team asks questions in plain language and gets answers drawn from your own PDFs, Google Docs and Notion pages, with links to the source. Each team only sees answers from the documents it is allowed to read.",
+    "price": "From $1,899",
+    "priceNote": "AI chatbot base $1,199 with two knowledge sources plus roles and permissions $700 for team access control.",
+    "cta": "Get my fixed price",
+    "signs": [
+      [
+        "The same questions reach the same people",
+        "Senior staff answer policy, process and product questions all day instead of doing their own work."
+      ],
+      [
+        "Nobody can find the latest version",
+        "Documents live in shared drives, Notion and email, and people use whichever copy they find first."
+      ],
+      [
+        "New staff take months to get up to speed",
+        "Knowledge sits in people's heads and scattered files, so onboarding depends on who has time to explain."
+      ],
+      [
+        "Public AI tools are not an option",
+        "You cannot paste internal documents into a public chatbot, and its answers do not cite your sources."
+      ]
+    ],
+    "includes": [
+      "Connection to two knowledge sources, such as uploaded PDFs, Google Docs or Notion",
+      "Answers that link to the exact source documents they came from",
+      "Access control by team, so each group only searches documents it may see",
+      "Clear I do not know answers when the documents do not cover a question",
+      "Human handover that sends unanswered questions to the right person",
+      "Admin screen to add, update and remove documents",
+      "Usage log of questions asked and documents used",
+      "Plain written estimate of monthly AI running costs before launch"
+    ],
+    "steps": [
+      [
+        "Documents and access",
+        "We review which documents to include, who may see what, and how questions should be handed over, then send a fixed price within 24 hours."
+      ],
+      [
+        "Build and connect",
+        "We connect your sources, set up search and access rules, and build the chat screen."
+      ],
+      [
+        "Test with real questions",
+        "We test with questions your team actually asks, check every answer against its source, and tune it."
+      ],
+      [
+        "Launch and handover",
+        "We roll out to your team, explain running costs, and hand over the code, which you own."
+      ]
+    ],
+    "body": [
+      "An assistant is only as good as the documents behind it. Before building, pick the sources that are current and trusted, such as your policy handbook, product guides and process documents. Remove or archive old versions, because the assistant cannot tell which of two conflicting documents is right. Start with one or two sources and one team, then expand once answers are reliable. Ask that every answer links to the source it used. That lets staff check the answer in seconds and shows you quickly which documents need updating. An assistant that admits it does not know is far more useful than one that guesses.",
+      "Access control matters more than most teams expect. If HR files, finance reports and sales playbooks all sit in the same index, someone will eventually get an answer drawn from a document they should not see. Group documents by team or sensitivity, and make the assistant search only the groups each user is allowed to read. Tie this to the logins your company already uses where possible. Also decide where questions go when the assistant cannot answer, such as a named person or a shared channel. Those unanswered questions are a useful list of gaps in your documentation.",
+      "Ask for running costs in writing before you commit. Most assistants pay an AI provider per question, based on how much text is read and written, plus a small amount for storing and searching documents. Costs depend on how many people use it and how long the documents are, so a good estimate is based on your team size and real usage. Also ask which AI provider is used, where your data is processed, and whether it is used to train their models. Make sure the code is yours, so you can switch providers later if prices or terms change."
+    ],
+    "faqs": [
+      [
+        "Is the AI trained on our documents?",
+        "Not in the sense of changing the AI model itself. Your documents are indexed so the assistant can search them and use the relevant passages to answer each question. That means you can add, update or remove documents at any time, and answers change straight away without retraining."
+      ],
+      [
+        "Will it make things up?",
+        "It is set up to answer only from your documents and to say when it cannot find an answer, instead of guessing. Every answer links to its sources so staff can check. No AI system is perfect, which is why we test with your real questions before launch and keep a log of answers."
+      ],
+      [
+        "Can different teams see different documents?",
+        "Yes. Documents are grouped by team or access level, and each user only gets answers from the groups they are allowed to read. Roles and permissions are part of the starting price, and we can connect them to the logins your company already uses."
+      ],
+      [
+        "What does it cost to run each month?",
+        "Running costs come from the AI provider, charged per question based on the amount of text processed, plus hosting and document search. We give you a written estimate based on your team size and expected usage before launch, and the usage log helps you track real costs."
+      ],
+      [
+        "How do payments and ownership work?",
+        "You get a fixed price before we start, paid 30% at the start, 40% midway and 30% at launch. The base includes two knowledge sources, and each extra source is $200. You own all the code and your documents stay yours."
+      ]
+    ],
+    "keywords": [
+      "AI assistant for company documents",
+      "internal knowledge base chatbot",
+      "RAG chatbot for business",
+      "AI search for company documents",
+      "Notion AI assistant alternative",
+      "private AI assistant for teams",
+      "chatbot trained on PDFs"
+    ]
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "slug": "ai-integration-services",
+    "sol": "ai-automation",
+    "project": null,
+    "related": [],
+    "title": "AI Integration Services: Add AI to Your Existing Software",
+    "description": "Add AI search, summaries, classification or chat on your own data to the software you already run, through a clean API. Fixed price from $2,000.",
+    "eyebrow": "AI integration",
+    "h1": "AI integration services: add AI to your existing software",
+    "lead": "You do not need a new product to use AI. We add search, summaries, classification or chat on your own data inside the app your team and customers already use, connected through an API.",
+    "price": "From $2,000",
+    "priceNote": "The $2,000 covers one well defined AI feature built into your current app; model usage is billed by the provider to your own account.",
+    "cta": "Get a fixed-price quote",
+    "signs": [
+      ["Your team searches for answers by hand", "Staff dig through documents, tickets or old records to answer the same questions. AI search over your own data can return the right passage in seconds."],
+      ["Long text slows people down", "Reports, call notes, contracts or customer messages take too long to read. Automatic summaries let people see the key points and decide faster."],
+      ["Incoming items need sorting", "Support tickets, leads, invoices or form entries are tagged and routed manually. Classification with AI can sort them and flag the ones that need a person."],
+      ["Customers ask the same questions", "Your help pages exist but people still email. A chat that answers from your own content, with links to the source, can handle the routine questions."]
+    ],
+    "includes": [
+      "A short discovery call and a written scope for one AI feature",
+      "Model and provider choice explained in plain terms, with expected running costs",
+      "Backend integration with your existing app through a secure API",
+      "Retrieval setup so answers come from your own documents or database",
+      "User interface for the feature inside your current screens",
+      "Basic guardrails: input limits, logging and a fallback when the model is unsure",
+      "A test set of real examples to check answer quality before launch",
+      "Handover notes and full ownership of all code"
+    ],
+    "steps": [
+      ["Pick one job", "We agree on a single task the AI should do, who uses it and how you will judge if it works."],
+      ["Check your data", "We look at the documents, records or APIs the feature needs and confirm access, format and privacy rules."],
+      ["Build and test", "We build the feature into your app and test it against real examples, adjusting prompts and retrieval until results are reliable."],
+      ["Launch and measure", "We release it to your users, watch the logs and costs for the first weeks and fix anything that comes up."]
+    ],
+    "body": [
+      "Upwork reported strong growth in demand for AI integration skills in 2025 hiring, and it is easy to see why. Most businesses already have software that works: a CRM, a booking system, a customer portal or an internal tool. Replacing it to get AI is slow and risky. Adding AI to it is usually faster and cheaper, because the data, the users and the workflows are already there. The useful question is not which model to use but which repeated task costs your team the most time, and whether a language model can do a first draft of that task well enough for a person to check.",
+      "The four features we are asked for most are search, summaries, classification and chat on your own data. Search lets users ask a question in plain words and get the matching passage from your documents. Summaries shorten long text into the points that matter. Classification reads incoming items and assigns a category, priority or owner. Chat combines these so people can ask follow up questions. All four rely on the same building blocks: a way to fetch the right data, a prompt that tells the model what to do, and checks on the output. Getting the data retrieval right matters more than the choice of model.",
+      "Running costs are part of the plan from day one. Model providers charge per use, so we estimate monthly costs from your expected volume before we build, and we add caching and limits so a busy day does not produce a surprise bill. We also log inputs and outputs so you can review what the AI is doing, and we design a fallback for cases where it should hand over to a person. You get a fixed price for the build, paid 30% at the start, 40% at a midpoint milestone and 30% on delivery, and you own all the code."
+    ],
+    "faqs": [
+      ["Do we need to rebuild our software to add AI?", "No. In most cases we connect to your existing app through its API or database and add the AI feature as a new service. Your current system keeps running as it does today. If your app has no API, we can add a small one as part of the work and include it in the fixed price."],
+      ["Which AI model will you use?", "We choose based on the task, your budget and your privacy needs. Hosted models from major providers suit most projects. If your data cannot leave certain regions, we look at providers and settings that respect that. We explain the trade offs in plain terms and you make the final choice before we start."],
+      ["What will the AI cost to run each month?", "That depends on how often the feature is used and how much text it reads. Before we build, we estimate the monthly cost from your expected volume. Usage is billed by the model provider to your own account, so you see the real numbers, and we add limits and caching to keep costs predictable."],
+      ["Is our data safe?", "We send the model only the data needed for each request, use provider settings that do not train on your data where available, and keep access keys on the server, never in the browser. We also log what is sent so you can audit it. If you have specific compliance rules, tell us during scoping."],
+      ["How long does an AI integration take?", "A single feature such as search or summaries usually takes about two weeks of build time once access to your app and data is ready. Larger scopes take longer. You get a fixed price and timeline in writing within 24 hours of our scoping call."]
+    ],
+    "keywords": ["AI integration services", "add AI to existing software", "AI search on company data", "LLM integration", "AI document summaries", "AI classification", "chat with your data"]
+  },
+  {
+    "slug": "hire-ai-agent-developer",
+    "sol": "ai-automation",
+    "project": null,
+    "related": [],
+    "title": "Hire an AI Agent Developer for One Clear Job | Nexolio IT",
+    "description": "Hire an AI agent developer to automate one measurable job, such as answering support emails with human approval. Fixed price from $2,800, you own the code.",
+    "eyebrow": "AI agent development",
+    "h1": "Hire an AI agent developer for one clear job",
+    "lead": "We build AI agents that do one specific job well, such as drafting replies to support emails that a person approves before they are sent. We start small, measure the result, and only then add more.",
+    "price": "From $2,800",
+    "priceNote": "The $2,800 covers one agent workflow with its tools, approval step and logging; model usage is billed to your own provider account.",
+    "cta": "Scope my AI agent",
+    "signs": [
+      ["The same emails arrive every day", "Order status, refunds, booking changes and password questions fill your inbox. An agent can draft the reply using your systems and policies for a person to approve."],
+      ["Work moves between several tools", "Someone copies data from email into a CRM, then a spreadsheet, then a message. An agent can read, look up and update those tools in one flow."],
+      ["You tried a chatbot and it fell short", "A chat window that only answers questions is not enough when the real work is checking an order or updating a record. Agents can take actions with your rules."],
+      ["You want AI but need to keep control", "You are not ready to let software act alone. A human approval step lets you review every action until you trust the results."]
+    ],
+    "includes": [
+      "A written definition of the agent's one job and how success is measured",
+      "Connections to the tools it needs, such as email, help desk, CRM or database",
+      "Clear rules on what the agent may and may not do",
+      "A human approval step before emails are sent or records change",
+      "Logs of every decision and action for review",
+      "A test set of real past cases to check accuracy before launch",
+      "A simple dashboard showing volume, approvals and edits",
+      "Handover notes and full ownership of the code"
+    ],
+    "steps": [
+      ["Define the job", "We pick one task, write down the inputs, the allowed actions and the measure of success, such as the share of drafts approved without edits."],
+      ["Connect the tools", "We give the agent safe, limited access to the systems it needs, using separate keys and the smallest permissions that work."],
+      ["Test on real cases", "We run the agent on past examples, compare its output with what your team did, and fix the gaps before anyone relies on it."],
+      ["Launch with approval", "The agent goes live with a person approving its work. Once the numbers are good, you decide whether to relax the approval for some cases."]
+    ],
+    "body": [
+      "An AI agent is software that uses a language model to decide what to do next and then does it with tools you allow: reading an email, looking up an order, drafting a reply, updating a record. That makes agents more useful than a plain chatbot, and also easier to get wrong. Industry analysts such as Gartner have warned that a large share of agentic AI projects may be cancelled by 2027, often because costs grow and the value is unclear. In our view the most common cause is vague scope. An agent asked to handle customer service in general has no clear finish line. An agent asked to draft replies to refund requests does.",
+      "So we start with one measurable job. A good first agent handles a task that happens often, follows rules you can write down, and has a clear right answer most of the time. Answering support emails with human approval is a strong example. The agent reads the message, checks your order system or knowledge base, drafts a reply in your tone and puts it in a queue. A person approves, edits or rejects it. Every edit is logged, so you can see where the agent is weak and improve it. After a few weeks you have real numbers on time saved and quality.",
+      "Safety and cost are designed in, not added later. The agent gets its own limited credentials, so it can only touch the data and actions its job needs. Spending limits and rate limits stop a loop from running up a large model bill. Logs show every step it took and why. If the first job works, adding a second job reuses most of the same setup, so it costs less. You get a fixed price, paid 30% at the start, 40% at a midpoint milestone and 30% on delivery, and you own all the code and prompts."
+    ],
+    "faqs": [
+      ["What is the difference between an AI agent and a chatbot?", "A chatbot answers questions in a chat window. An agent can also take actions, such as looking up an order, drafting an email or updating a record, using tools you allow. That is why agents need clearer rules, limited permissions and logging. We often start with an approval step so a person checks each action."],
+      ["Why do you insist on one job first?", "Because vague scope is a common reason agent projects stall. With one job you can define what good looks like, test it on real past cases and measure the result. Once that works and you trust it, adding a second job is faster and cheaper because the tools, logging and approval setup already exist."],
+      ["Can the agent send emails without a person checking?", "It can, but we do not recommend starting that way. We launch with human approval, track how often drafts are approved without edits, and then you decide whether some simple cases can go out automatically. You can switch approval back on at any time."],
+      ["Which tools can the agent connect to?", "Most help desks, email providers, CRMs, databases and spreadsheets with an API. During scoping we check the exact systems you use and confirm the access we need. If a tool has no API, we look for a safe alternative, such as a shared inbox or export, and tell you the limits plainly."],
+      ["What does it cost to run?", "The build is a fixed price from $2,800. Running costs depend on volume, mainly model usage billed by the provider to your account, plus hosting. We estimate the monthly figure from your expected volume before we start, and set spending limits so costs stay predictable."]
+    ],
+    "keywords": ["hire AI agent developer", "AI agent development", "AI agent for support emails", "agentic AI", "AI workflow automation", "AI agent with human approval"]
+  },
+  {
+    "slug": "ai-saas-development",
+    "sol": "saas-development",
+    "project": "tiktokslang",
+    "related": [],
+    "title": "AI SaaS Development: Build a SaaS Product With AI Core",
+    "description": "Build a SaaS product with AI at its core: accounts, billing, model integration, guardrails and evaluation. Fixed price from $6,399 plus AI features.",
+    "eyebrow": "AI SaaS development",
+    "h1": "AI SaaS development",
+    "lead": "We build SaaS products where AI does the core work, with the accounts, billing and admin tools a real product needs around it. You get a fixed price, a clear plan for model costs, and full ownership of the code.",
+    "price": "From $6,399 plus AI features",
+    "priceNote": "The SaaS base starts at $6,399 for 10 screens; AI features start at $2,000 and AI agents at $2,800, quoted together as one fixed price.",
+    "cta": "Plan my AI SaaS",
+    "signs": [
+      ["You have a working prompt but no product", "Your idea works in a chat window, but customers need sign up, saved history, team accounts and a way to pay. That is the product around the AI."],
+      ["You are unsure what it will cost to run", "Model usage grows with every customer. You need pricing that covers your costs and limits that protect your margin."],
+      ["Output quality changes from day to day", "Answers look good in a demo and poor with real users. A product needs evaluation tests so quality can be checked before each release."],
+      ["You need to raise or sell soon", "Investors and early customers want a working product they can log into, not slides. A focused first version gets you there."]
+    ],
+    "includes": [
+      "Product scope for a first version focused on the core AI job",
+      "User accounts, teams and roles",
+      "Subscription billing with usage limits per plan",
+      "Model integration with prompt management and retrieval where needed",
+      "Guardrails: input checks, output checks, rate limits and spending caps",
+      "An evaluation set and test runner to check quality before releases",
+      "Admin dashboard with users, usage and model cost per account",
+      "Deployment, monitoring and full code ownership"
+    ],
+    "steps": [
+      ["Shape the first version", "We agree on the one AI job that makes the product worth paying for and cut everything else to a later phase."],
+      ["Prove the AI part", "We build the model workflow and an evaluation set first, so we know quality and cost per use before the rest is built."],
+      ["Build the product", "We add accounts, billing, usage limits, admin and the user interface around the proven core."],
+      ["Launch and watch", "We deploy, monitor quality, errors and model costs, and tune prompts and limits with real usage."]
+    ],
+    "body": [
+      "An AI SaaS product is two things at once: an AI workflow that produces something valuable, and a normal software product around it. The second part is often underestimated. Customers still need to sign up, invite colleagues, pay, see their history and get help. Our SaaS base from $6,399 covers that foundation with 10 screens, and the AI work is priced on top, from $2,000 for AI features or $2,800 for agent workflows. We have built data platforms such as TiktokSlang, a CMS driven trend intelligence platform, so we know how the product and data sides fit together.",
+      "Model costs shape your pricing. Every request to a model provider costs money, and heavy users can cost far more than light ones. We measure the cost per typical action early, then design plans with usage limits, caching for repeated requests and cheaper models for simple steps. The admin dashboard shows model cost per account, so you can see which customers are profitable. Without this, a SaaS can grow its user count and lose money at the same time. We also set spending caps per account, so one heavy user or a bug in a loop cannot run up a large bill before anyone notices.",
+      "Guardrails and evaluation keep quality steady. Guardrails check inputs and outputs, block misuse and stop runaway costs. Evaluation means keeping a set of real example inputs with known good answers and running them whenever prompts, models or code change. That turns quality from a feeling into a number you can track. Models are updated by providers over time, so this test set protects you when something shifts. You get a fixed price for the build, paid 30% at the start, 40% at a midpoint milestone and 30% on delivery, and you own all the code, prompts and test data."
+    ],
+    "faqs": [
+      ["How much does it cost to build an AI SaaS product?", "Our SaaS base starts at $6,399 for 10 screens with accounts and core features. AI features start at $2,000 and AI agent workflows at $2,800. Subscriptions and billing are $1,200. Most first versions combine these, and we give you one fixed price in writing within 24 hours of a scoping call."],
+      ["Who pays for the AI model usage?", "You do, through your own account with the model provider, so you see the real costs and keep control. We estimate cost per user action early and help you set plan limits and prices that cover it. Your customers then pay you through the subscription billing we build."],
+      ["What are guardrails and why do I need them?", "Guardrails are checks around the model: limits on input size, filters for misuse, checks on output format and spending caps per account. They stop a single user or a bug from running up a large bill and reduce the chance of the product returning harmful or broken output."],
+      ["What does evaluation mean in practice?", "We collect real example inputs with good expected outputs and build a small test runner. Before each release, or when a model changes, we run the set and compare scores. If quality drops, we see it before customers do. You keep the test set and can extend it as the product grows."],
+      ["Can you switch AI models later?", "Yes. We keep the model calls behind a small internal layer, so changing provider or model is mostly a configuration change plus a run of the evaluation set. That gives you room to move to cheaper or better models as they appear without rebuilding the product."]
+    ],
+    "keywords": ["AI SaaS development", "build AI SaaS", "AI SaaS developer", "AI product development", "LLM SaaS", "AI guardrails", "AI evaluation"]
+  },
+  {
+    "slug": "fix-my-lovable-app",
+    "sol": "saas-development",
+    "project": null,
+    "related": [],
+    "title": "Fix My Lovable App: $249 Audit and Fixed-Price Repairs",
+    "description": "Lovable app stuck on auth, Supabase security, broken flows, payments or deploys? Get a $249 audit with a written fix list, then a fixed price for repairs.",
+    "eyebrow": "Lovable app fixes",
+    "h1": "Fix my Lovable app",
+    "lead": "You built an app with Lovable and it got you far, but now login, data security, payments or deploys are stuck. We audit the code and Supabase setup, give you a written fix list, and quote a fixed price to repair it.",
+    "price": "$249 audit",
+    "priceNote": "The $249 audit includes a written report and fix list, and it is credited against the repair if you go ahead with us.",
+    "cta": "Book my Lovable audit",
+    "signs": [
+      ["Users can see each other's data", "Supabase tables without row level security, or with policies that are too open, can let any signed in user read or change other users' records."],
+      ["Login works sometimes", "Sign up emails do not arrive, sessions drop, password reset loops, or protected pages load for people who are not logged in."],
+      ["Prompts keep breaking working parts", "Each new prompt fixes one screen and breaks another, and you are no longer sure which version of a flow is the right one."],
+      ["Payments or going live fail", "Stripe checkout works in test mode but not live, webhooks are missing, or the app runs in the Lovable preview but fails on your own domain."]
+    ],
+    "includes": [
+      "Review of your Lovable project code exported to GitHub",
+      "Supabase check: row level security policies, roles, storage buckets and edge functions",
+      "Authentication review: sign up, login, sessions, password reset and protected routes",
+      "Walkthrough of key user flows with a list of what breaks",
+      "Payment check, including Stripe webhooks and live mode settings",
+      "Deployment review for your own domain, environment variables and builds",
+      "A written report ranked by risk, with a fixed price for each fix",
+      "A call to go through the findings"
+    ],
+    "steps": [
+      ["Share access", "You connect the project to GitHub and give us read access to the repository and your Supabase project."],
+      ["Audit", "We review the code, database rules, auth and payment setup, and test the main flows as different users."],
+      ["Report and quote", "You get a written report within a few working days, ranked by risk, with a fixed price to fix each item."],
+      ["Fix and hand back", "We repair what you approve, keep the project compatible with your workflow where possible, and document the changes."]
+    ],
+    "body": [
+      "Lovable is good at turning a description into a working React app connected to Supabase. The problems usually appear when real users arrive. The most serious is data security. Supabase relies on row level security policies to decide who can read or change each row. If a table has policies turned off, or a policy that allows any logged in user, your app may look fine while every user can query everyone else's data with the public key found in the browser. We test this directly by signing in as different users and trying to read and write records that should be private.",
+      "The next most common issues are authentication and broken flows. Email confirmation may not be configured with a real email sender, redirect URLs may point at the preview domain, and pages may hide content in the browser without checking permissions on the server. Flows such as onboarding, checkout or booking often have edge cases the prompts never covered: going back a step, refreshing, or submitting twice. Over many prompt iterations, code also gets duplicated, so the same logic lives in three places and only one gets fixed. We map these flows and show where the real logic lives.",
+      "Payments and deploys are where many projects stall. Stripe needs webhooks to confirm a payment on the server, not only a redirect to a success page, and live keys must be kept out of the browser. Moving to your own domain means setting environment variables, auth redirect URLs and build settings correctly. Our $249 audit covers all of this in a written report, ranked by risk, with a fixed price per fix. The audit fee is credited if we do the repairs. Larger repairs are paid 30% at the start, 40% at a milestone and 30% on delivery, and you keep full ownership of the code."
+    ],
+    "faqs": [
+      ["Can I keep using Lovable after you fix the app?", "Often yes. We work in the GitHub repository that Lovable syncs with, and we try to keep the structure familiar. We will tell you if a fix makes further prompting risky, for example if we move logic to the server, and explain which parts are safe to keep editing with prompts."],
+      ["What is row level security and why does it matter?", "Row level security is the Supabase feature that decides which rows each user may read, add, change or delete. Your app uses a public key in the browser, so without correct policies anyone with that key can query your tables directly. It is the first thing we check in every Lovable audit."],
+      ["What do I need to give you for the audit?", "Read access to the GitHub repository connected to your Lovable project, access to your Supabase project, and, if you take payments, view access to your Stripe account. A short list of the flows that matter most to you also helps. We do not need your Lovable login."],
+      ["How long does the audit take?", "Most Lovable audits are finished and written up within a few working days of getting access. Larger apps with many tables or integrations can take a little longer, and we tell you the date before we start. Urgent security problems are reported to you straight away, not saved for the report."],
+      ["What if the app needs a rebuild?", "Sometimes the fastest route is to keep the screens and rebuild the data layer and auth properly. If that is the case, the report says so plainly and gives a fixed price for both options so you can choose. We never assume a rebuild is needed just because the code was generated."]
+    ],
+    "keywords": ["fix Lovable app", "Lovable app developer", "Lovable Supabase security", "Supabase row level security fix", "Lovable app audit", "Lovable app production"]
+  },
+  {
+    "slug": "bolt-app-security-check",
+    "sol": "saas-development",
+    "project": null,
+    "related": [],
+    "title": "Bolt App Security Check: $249 Review With Written Report",
+    "description": "Built your app with Bolt.new? Get a $249 security check for exposed keys, missing auth checks, database rules, input validation and risky dependencies.",
+    "eyebrow": "Bolt security check",
+    "h1": "Bolt app security check",
+    "lead": "Bolt.new can build a full stack app in an afternoon, but it does not check whether that app is safe to put in front of customers. We review it for the common security gaps and give you a written report with clear fixes.",
+    "price": "$249 with written report",
+    "priceNote": "The $249 covers the review and written report; any fixes are quoted at a fixed price and the fee is credited if we do them.",
+    "cta": "Book my security check",
+    "signs": [
+      ["API keys are in your frontend code", "Keys for OpenAI, Stripe, Supabase service roles or email services placed in browser code can be copied by anyone who opens the developer tools."],
+      ["Pages hide things but the server does not check", "An admin page that is only hidden in the menu, or an API route that does not check who is calling, can be used by anyone who finds it."],
+      ["Your database rules were never reviewed", "Supabase, Firebase or other hosted databases need explicit rules. Defaults or quick fixes during building often leave data open."],
+      ["You are about to launch or take payments", "Before real users, real data or real money arrive is the cheapest moment to find and fix security problems."]
+    ],
+    "includes": [
+      "Scan of the code and build output for exposed secrets and API keys",
+      "Review of authentication and authorization on every page and API route",
+      "Database rules check, such as Supabase row level security or Firebase rules",
+      "Input validation review for forms, uploads and API endpoints",
+      "Dependency check for known vulnerable or abandoned packages",
+      "Review of environment variables and hosting settings",
+      "A written report ranked by severity, in plain language, with a fix for each item",
+      "A call to walk through the findings and answer questions"
+    ],
+    "steps": [
+      ["Share the project", "You download the project from Bolt or push it to GitHub and give us read access, plus access to your database console."],
+      ["Review", "We check the code, run automated scans, and test the app as an anonymous visitor, a normal user and an admin."],
+      ["Written report", "You receive a report ranked by severity, with what we found, why it matters and how to fix it."],
+      ["Fix if you want", "You can fix the items yourself or with Bolt, or ask us for a fixed price to repair them."]
+    ],
+    "body": [
+      "Bolt.new runs a full development environment in the browser and can generate both the frontend and the backend of an app from prompts. That speed is useful, but the model building your app is focused on making features work, not on who else can use them. The most frequent problem we look for is secrets in the wrong place. If an API key for a paid service or a database service role key is in code that runs in the browser, anyone can extract it and use it at your expense or read your data. We search both the source and the built files, because keys sometimes appear only after the build.",
+      "The second area is access control. Many generated apps check permissions only in the user interface: a button is hidden, or a page redirects if you are not an admin. That does nothing to stop someone calling the API route or database directly. We test each route and table as an anonymous visitor, a normal user and an admin, and note anything that answers when it should refuse. For apps using Supabase or Firebase, we read the database rules line by line, since these are the real gate in front of your data.",
+      "Finally we look at input validation and dependencies. Forms and uploads should check type, size and content on the server, otherwise users can store scripts, huge files or bad data. Generated projects often pull in many packages, and some may have known vulnerabilities or be unmaintained. You get a written report in plain language, ranked by severity, with a specific fix for each item. You can hand it to Bolt as prompts, fix it yourself, or ask us to do it at a fixed price paid 30% at the start, 40% at a milestone and 30% on delivery."
+    ],
+    "faqs": [
+      ["Is a Bolt.new app insecure by default?", "Not always, but security is not checked automatically. Whether an app is safe depends on where keys are stored, how routes check permissions and how the database rules are written. These details are easy to get wrong when building quickly with prompts, which is why a review before launch is worth doing."],
+      ["What exactly do I get for $249?", "A review of your code, database rules, auth, input handling and dependencies, plus a written report ranked by severity with a clear fix for each issue, and a call to go through it. If we find something urgent, such as a live key exposed in the browser, we tell you immediately."],
+      ["Do you need my Bolt account?", "No. We need the project code, either downloaded or in a GitHub repository, and access to your database console and hosting settings. If you use Stripe or other services, view access helps us confirm keys and webhooks are set up safely."],
+      ["Is this a full penetration test?", "No. It is a focused code and configuration review for the issues most common in apps built with AI tools, plus hands on testing of access control. It suits early stage apps before launch. If you handle sensitive data or need a formal certificate, we can tell you when a specialist test is worth adding."],
+      ["Can you fix the problems you find?", "Yes. Each item in the report comes with a fixed price to fix it, and the $249 is credited against the work if you go ahead. You can also fix them yourself, since the report explains what to change in plain terms."]
+    ],
+    "keywords": ["Bolt app security check", "Bolt.new security", "Bolt.new app review", "exposed API keys", "Supabase rules review", "AI generated app security"]
+  },
+  {
+    "slug": "move-v0-app-to-production",
+    "sol": "saas-development",
+    "project": null,
+    "related": [],
+    "title": "Move My v0 App to Production: Backend, Auth, Payments",
+    "description": "Turn your v0 by Vercel UI into a production app with backend, database, auth, payments, testing and hosting. Fixed price from $1,999, you own the code.",
+    "eyebrow": "v0 to production",
+    "h1": "Move my v0 app to production",
+    "lead": "v0 gives you a polished interface quickly, but a set of screens is not yet a product. We add the backend, database, login, payments, tests and hosting so real customers can use it.",
+    "price": "From $1,999",
+    "priceNote": "The $1,999 covers a small app with a database, user accounts and deployment; payments, admin and other modules are quoted at fixed prices on top.",
+    "cta": "Get my production quote",
+    "signs": [
+      ["Your screens use sample data", "The UI looks finished, but lists, dashboards and profiles are filled with placeholder data and nothing is saved."],
+      ["There is no real login", "Sign in forms exist but do not create accounts, protect pages or keep different users' data apart."],
+      ["Buttons do not do anything yet", "Checkout, booking, invite and save buttons look right but are not connected to a server, database or payment provider."],
+      ["You do not know how to host it properly", "You can preview it, but you are unsure about environment variables, a custom domain, backups and what happens when traffic grows."]
+    ],
+    "includes": [
+      "Review of your v0 generated components and a written production plan",
+      "Database design and setup, with migrations and backups",
+      "Backend logic using Next.js server actions or API routes",
+      "User accounts, login and protected pages with server side checks",
+      "Online payments with webhooks, if needed",
+      "Form validation and error handling across the app",
+      "Automated tests for the main user flows",
+      "Deployment to Vercel or your chosen host, with custom domain and monitoring"
+    ],
+    "steps": [
+      ["Review the UI", "We go through your v0 project, list every screen and action, and agree what each one must do with real data."],
+      ["Design the data", "We design the database and the rules for who can see and change what, then wire the screens to it."],
+      ["Add the business logic", "We build login, payments and other flows on the server, with validation, error states and tests."],
+      ["Launch", "We deploy to production with your domain, environment settings, backups and monitoring, and hand over the code."]
+    ],
+    "body": [
+      "v0 by Vercel generates React and Next.js components styled with Tailwind and shadcn/ui, which makes it one of the fastest ways to get a clean, modern interface. What it produces is mostly the front of the app: layouts, forms, tables and dashboards, often using sample data. Moving to production means answering the questions behind each screen. Where is this data stored? Who is allowed to see it? What happens when the form is submitted twice, the payment fails or the user loses connection? Our first step is a written plan that lists every screen and action and what it needs to do for real.",
+      "The core of the work is the backend. Because v0 code is already Next.js, we usually keep it and add server actions or API routes, a database such as Postgres, and authentication with checks on the server, not only in the browser. If you take payments, we add a provider such as Stripe with webhooks, so orders are confirmed by the server. We keep your v0 components where they work well and only change them where they need to handle loading, empty and error states. That keeps the design you liked while making it reliable.",
+      "Production also means tests and hosting you can trust. We write automated tests for the flows that matter most, such as sign up, checkout or booking, so later changes do not silently break them. We deploy to Vercel or another host you prefer, set up your domain, environment variables, database backups and error monitoring, and document how it all fits together. The price starts at $1,999 for a small app with a database, accounts and deployment, with modules such as payments from $650 quoted on top. Payment is 30% at the start, 40% at a milestone and 30% on delivery, and you own all the code."
+    ],
+    "faqs": [
+      ["Will you keep the design I made in v0?", "Yes, in most cases. v0 output is standard Next.js with Tailwind and shadcn/ui, which we work with directly. We keep your components and layouts and add the missing states, such as loading and errors. If a component cannot handle real data well, we tell you before changing it."],
+      ["Do I have to host on Vercel?", "No. Vercel is the natural fit for v0 projects and is often the simplest choice, but Next.js apps can also run on other platforms or your own server. We explain the trade offs in cost and maintenance, and set up whichever you choose."],
+      ["Which database do you use?", "Usually Postgres, either through a managed provider or one you already use. The choice depends on your data, budget and any existing systems. We design the tables, set up migrations so changes are tracked, and configure backups as part of the work."],
+      ["What does the $1,999 include?", "A small app moved to production: a database for your core data, user accounts with protected pages, backend logic for the main screens, basic tests and deployment with your domain. Payments are $650, an admin dashboard $950 and other modules are priced separately, all agreed in writing before we start."],
+      ["How long does it take?", "A small v0 project usually takes two to four weeks, depending on the number of screens and integrations. You get a fixed price and a timeline in writing within 24 hours of a scoping call, and we share progress on a staging link as we go."]
+    ],
+    "keywords": ["v0 app to production", "v0 by Vercel developer", "v0 backend", "Next.js production app", "v0 app database and auth", "deploy v0 app"]
+  },
+  {
+    "slug": "e-invoicing-integration",
+    "sol": "erp-development",
+    "project": null,
+    "related": [],
+    "title": "E-invoicing Integration for ERP and Custom Software",
+    "description": "Connect your ERP or custom software to approved e-invoicing providers and networks such as Peppol and ZATCA. Fixed price from $950 per integration.",
+    "eyebrow": "E-invoicing integration",
+    "h1": "E-invoicing integration for ERP and custom software",
+    "lead": "E-invoicing rules are arriving in several countries, and your invoices may soon need to leave your system in a structured format through an approved provider. We build that connection between your ERP or custom software and the provider you choose.",
+    "price": "From $950 per integration",
+    "priceNote": "Each provider or network integration starts at $950; if you need a new ERP to issue invoices from, our ERP base starts at $7,999.",
+    "cta": "Plan my e-invoicing integration",
+    "signs": [
+      ["Your invoices are PDFs from custom software", "A PDF sent by email may no longer count as an e-invoice in some countries. Your system may need to produce structured data instead."],
+      ["You trade with Germany, France, the UAE or Saudi Arabia", "These countries have introduced or announced e-invoicing requirements with phased dates, so your customers or tax authority may start asking."],
+      ["Your provider needs an API connection", "You have chosen or been offered an e-invoicing provider or Peppol access point, but your software cannot talk to it yet."],
+      ["Incoming e-invoices pile up", "Suppliers send structured invoices that your team retypes by hand instead of importing them into your system."]
+    ],
+    "includes": [
+      "Review of your current invoice data, numbering and tax fields",
+      "Mapping of your invoice data to the format your provider requires",
+      "API integration with your chosen e-invoicing provider or Peppol access point",
+      "Sending invoices and credit notes, with status updates back in your system",
+      "Receiving incoming e-invoices and importing them for approval",
+      "Error handling and a log of every invoice sent and received",
+      "Testing in the provider's test environment before going live",
+      "Documentation of the integration and full code ownership"
+    ],
+    "steps": [
+      ["Confirm your obligations", "You confirm with your tax adviser which rules and dates apply to you, and choose an approved provider or network."],
+      ["Map the data", "We compare your invoice data with the required format and fix gaps such as missing tax IDs or unit codes."],
+      ["Build and test", "We connect your system to the provider's API and test sending and receiving in their test environment."],
+      ["Go live", "We switch to production, watch the first invoices through, and hand over documentation and logs."]
+    ],
+    "body": [
+      "We are software developers, not tax advisers. Rules and dates change and depend on your company size, sector and where you trade, so please confirm your obligations with a local tax adviser before acting. With that said, several deadlines are close. In Germany, businesses have had to be able to receive e-invoices since 2025, and issuing them becomes mandatory in phases, with larger companies with turnover above EUR 800,000 required from 1 January 2027. The UAE plans to introduce e-invoicing in phases from 2026 to 2027, starting with larger businesses. France phases in from September 2026 for large companies and September 2027 for smaller ones.",
+      "In most of these systems your software does not send invoices to the tax authority by itself. Instead it connects to an approved provider or network. Peppol is a widely used network across Europe and beyond, accessed through certified access points. Saudi Arabia's ZATCA system has its own technical requirements for invoice data and integration. France uses approved platforms. Our job is to connect your ERP or custom software to the provider you choose, map your invoice data to the format it expects, and handle the responses. We do not pick the provider for you on legal grounds, but we can compare technical fit and API quality.",
+      "Data quality is usually the hardest part. Structured e-invoices need fields that a PDF never checked: valid tax IDs, correct tax category codes, unit codes and consistent numbering. We review your existing invoices, list the gaps and fix them at the source, so every invoice passes the provider's checks. Each integration starts at $950, and if you do not have a system that can produce invoices, our ERP base starts at $7,999. Work is paid 30% at the start, 40% at a milestone and 30% on delivery. You own the code and receive documentation for your accountant and future developers."
+    ],
+    "faqs": [
+      ["Can you tell us whether e-invoicing applies to our company?", "No. We are developers, not tax advisers, so we cannot give tax or legal advice. Rules depend on your country, size and sector and they change over time. Please confirm your obligations and dates with a local tax adviser. Once you know what applies, we build the technical connection."],
+      ["Which providers and networks can you connect to?", "We can integrate with e-invoicing providers and Peppol access points that offer an API, and with ZATCA requirements through your chosen solution provider or direct integration where suitable. During scoping we read the provider's technical documentation and confirm what the integration involves before giving you a fixed price."],
+      ["Do we need to replace our ERP?", "Usually not. If your ERP or custom software holds the invoice data, we can add a connection to the provider. If your current system cannot produce the required data at all, or you invoice from spreadsheets, a new ERP may be the better route, starting at $7,999."],
+      ["What does the $950 cover?", "One integration with one provider or network: data mapping, sending invoices and credit notes, receiving status updates, error handling, logging and testing in the provider's test environment. Receiving and importing incoming invoices, extra document types or several countries may add to the scope, all quoted in writing first."],
+      ["How long does an integration take?", "A single provider integration often takes one to three weeks, depending on how clean your invoice data is and how quickly the provider grants test access. Starting well before your deadline leaves time for testing and for fixing data gaps without pressure."]
+    ],
+    "keywords": ["e-invoicing integration", "ERP e-invoicing", "Peppol integration", "ZATCA integration", "Germany e-invoicing 2027", "France e-invoicing", "UAE e-invoicing"]
+  },
+  {
+    "slug": "ai-shopping-ready-store",
+    "sol": "ecommerce-development",
+    "project": "mega-carpets",
+    "related": [],
+    "title": "Make Your Online Store Ready for AI Shopping | Nexolio IT",
+    "description": "Help AI assistants such as ChatGPT find your products: clean product data, feeds, schema markup, fast pages and a simple checkout. From $650.",
+    "eyebrow": "AI shopping ready",
+    "h1": "Make your online store ready for AI shopping",
+    "lead": "More shoppers are starting their search by asking an AI assistant what to buy. We get your product data, pages and checkout into shape so those assistants can understand your products and send buyers to your store.",
+    "price": "From $650",
+    "priceNote": "The $650 covers technical SEO setup ($350) plus product feed and structured data work on an existing store; a new store starts at $1,599.",
+    "cta": "Get my store ready",
+    "signs": [
+      ["Your product data is thin", "Titles are vague, descriptions are short or copied from suppliers, and sizes, materials or prices are missing. An assistant cannot recommend what it cannot understand."],
+      ["You have no product feed or schema", "Your store does not publish structured product data or a clean feed, so machines have to guess at prices, stock and variants."],
+      ["Pages are slow on mobile", "Heavy images and scripts make product pages slow, which hurts both shoppers and any system that reads your pages."],
+      ["Checkout has too many steps", "Forced accounts, surprise fees or long forms lose the buyers that an assistant sends to you."]
+    ],
+    "includes": [
+      "Audit of your product data, pages and checkout",
+      "Cleaned product titles, attributes and variant structure",
+      "Product schema markup with price, availability, reviews where real, and identifiers",
+      "Product feed set up and validated for merchant channels",
+      "Technical SEO setup: sitemaps, canonical tags and crawl settings",
+      "Speed improvements for product and category pages",
+      "Checkout review with fixes to reduce steps and surprises",
+      "A short guide for keeping product data accurate as you add items"
+    ],
+    "steps": [
+      ["Audit", "We review a sample of products, your feeds, schema, page speed and checkout, and list the gaps by impact."],
+      ["Fix the data", "We clean up titles and attributes, set up structured data and publish a validated product feed."],
+      ["Speed and checkout", "We make product pages faster and remove friction from checkout."],
+      ["Check and hand over", "We validate everything with testing tools and give you a simple routine for keeping data current."]
+    ],
+    "body": [
+      "Shopping is starting to happen inside AI assistants. Shopify has announced that shoppers will be able to discover products in ChatGPT and complete their purchase on the merchant's own store, and other platforms are moving in a similar direction. Nobody outside these companies knows exactly how products are chosen, and we will not promise rankings. What is clear is that assistants work from structured, accurate information. A store with clear product data, valid schema, a clean feed and a fast, simple checkout gives them the best chance of understanding what you sell and sending buyers to you.",
+      "Product data is the foundation. An assistant answering a question like a wool rug under a certain price for a living room needs your titles, materials, dimensions, colors, prices and stock to be explicit, not buried in images or vague copy. We clean up titles and attributes, organize variants properly, and add product schema markup so price, availability and identifiers are machine readable. We also set up a validated product feed for merchant channels. This work helps ordinary search engines and comparison sites too, so it is useful even before AI shopping becomes common in your market.",
+      "Then the visit has to convert. Buyers arriving from an assistant already know what they want, so a slow page or a long checkout wastes that intent. We speed up product pages, compress images and reduce scripts, and we review checkout for forced accounts, hidden fees and unnecessary fields. We have built storefronts such as Mega Carpets, a flooring retailer with a shoppable catalogue, so we know how catalogue structure affects this. Work on an existing store starts at $650, and a new store starts at $1,599. Payment is 30% at the start, 40% at a milestone and 30% on delivery."
+    ],
+    "faqs": [
+      ["Can you guarantee my products will appear in ChatGPT?", "No. Nobody outside the AI companies controls how products are selected, and anyone promising placement is guessing. What we can do is make your product information complete, accurate and machine readable, and make your store fast and easy to buy from, which gives assistants and search engines the best material to work with."],
+      ["Does this work for Shopify, WooCommerce and custom stores?", "Yes. On Shopify we work with your theme, product data and apps for feeds and schema. On WooCommerce we use the platform's settings and suitable plugins or custom code. On a custom store we add the schema and feed directly. The audit tells you which route fits your setup."],
+      ["What is product schema markup?", "It is structured data added to your product pages that states clearly, in a format machines read, the product name, price, currency, availability, brand and identifiers. Search engines and other systems use it to understand the page without guessing. We add it and check it with validation tools."],
+      ["What does the $650 include?", "Technical SEO setup ($350) plus product data cleanup, schema markup and a validated feed for an existing store with a typical catalogue. Very large catalogues, speed work on heavy themes or checkout changes may add to the scope. You get a fixed price in writing after the audit."],
+      ["Should I build a new store instead?", "Only if your current platform blocks the basics, such as editing product attributes, adding schema or simplifying checkout. In that case a new store starting at $1,599 for 5 product categories may cost less than working around the limits. The audit will say which option makes sense."]
+    ],
+    "keywords": ["AI shopping ready store", "ChatGPT shopping", "product schema markup", "product feed optimization", "ecommerce SEO for AI", "agentic commerce", "online store product data"]
+  }
+]
